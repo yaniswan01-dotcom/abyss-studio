@@ -1,0 +1,4 @@
+bighorn: "BigHorn Animated Cel Shading 3D Model" by WildMesh_3D, CC Attribution, https://sketchfab.com/3d-models/af8f7d0ad22e4bebbf14772e54a74523
+bull: "Bull" by stealth86, CC Attribution, https://sketchfab.com/3d-models/d0f2ff31252a4c9cb084b1ac3a2e4d8b
+tortoise: "Desert Tortoise" by Nyilonelycompany, CC Attribution, https://sketchfab.com/3d-models/03ef6aec70d14fb6a0b7850d1615dd32
+dilophosaurus: "Dilophosaurus" by mschanz, CC Attribution, https://sketchfab.com/3d-models/d09b3aa874db4e1cbf29a14797ca351f (rigged and animated by us)

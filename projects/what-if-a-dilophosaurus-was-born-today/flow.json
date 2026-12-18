@@ -1,0 +1,24 @@
+{
+ "stage": "script_review",
+ "setup": {"resolution": "1080p", "aspect": "16:9", "duration": "~10 min", "cta": "comment question + next-animal vote + subscribe", "style": "abyss 3D", "fps": 24, "captions": false},
+ "voice": {"engine": "kokoro-onnx", "voice": "bm_george", "lang": "en-gb", "speed": 0.95},
+ "models": "Sketchfab API (CC0/CC BY only); no model -> licensed full-body image cut-out, animated",
+ "title": {"text": "What If a Dilophosaurus Was Born Today?", "format": "What If", "habitat": "Prehistoric & extinct", "animal": "Dilophosaurus wetherilli", "place": "St. George, Utah",
+  "uniqueness": "Same title exists: Land Beasts (12.6K views), Extinct Newborn (145). Not blocking; user chose the plain title."},
+ "game": "score: fisher vs hunter (draw 2-2)",
+ "cast": {"witness": "Tessa Holt (9 -> 14)", "doubter": "her grandpa ('escaped emu')", "rival": "Old Crook, desert bighorn ram, broken left horn tip", "mark": "notch in left crest", "fixed_prop": "minivan"},
+ "facts": [
+  ["~7 m, ~400 kg (estimates vary 6-7 m, 300-400 kg); largest land animal in N. America in the Early Jurassic", "https://www.nhm.ac.uk/discover/dino-directory/Dilophosaurus.html"],
+  ["No frill, no venom: movie fiction; 2020 Marsh & Rowe: crests reinforced by air pockets, strong jaws", "https://www.nationalgeographic.com/science/article/jurassic-park-got-almost-everything-wrong-about-iconic-dinosaur-dilophosaurus"],
+  ["2020 redescription, University of Texas", "https://www.jsg.utexas.edu/news/2020/07/famous-jurassic-park-dinosaur-is-less-lizard-more-bird/"],
+  ["Found 1940 by Jesse Williams (Navajo) near Tuba City AZ, collected 1942, genus named 1970", "https://ucmp.berkeley.edu/dilophosaur/discovery.html"],
+  ["St. George site found Feb 2000 by Sheldon Johnson; museum 2005", "https://geology.utah.gov/map-pub/survey-notes/the-st-george-dinosaur-tracksite/"],
+  ["Sitting trace ~198 Mya, Eubrontes maker similar to Dilophosaurus", "https://pmc.ncbi.nlm.nih.gov/articles/PMC2645690"],
+  ["Lake Dixie swim tracks, thousands of fish fossils, Semionotus up to ~4 ft", "https://geology.utah.gov/map-pub/survey-notes/fishing-dinosaurs-at-johnson-farm/"],
+  ["Gila monsters in Washington County, Utah", "https://wildlife.utah.gov/pdf/gila_monster_brochure.pdf"],
+  ["Desert tortoise threatened 1990; Red Cliffs Desert Reserve north of St. George", "https://wildlife.utah.gov/news/utah-wildlife-news/1115-habitat-acquired-desert-tortoise.html"],
+  ["Jan 2005 Santa Clara River flood, rain-on-snow, ~30 homes lost", "https://www.fox13now.com/2015/01/12/s-utah-residents-recall-destruction-of-massive-flood-10-years-ago"],
+  ["2025 salvage dig: 1,000+ fossils; city lifeline for the site", "https://geology.utah.gov/map-pub/survey-notes/a-race-against-time-st-george-dinosaur-discovery-site-unearths-over-one-thousand-fossils-in-historic-salvage-effort/"],
+  ["City leaders' last-minute lifeline (2025)", "https://www.ksl.com/article/51306131"]
+ ]
+}
