@@ -1,0 +1,15 @@
+{
+  "name": "abyss-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Abyss Studio: code-rendered ocean-creature explainer videos (cartoon cut-out creatures, layered underwater sets, infographic overlays), rendered frame-by-frame",
+  "dependencies": {
+    "@fontsource/fredoka": "5.1.0",
+    "@fontsource/montserrat": "5.1.0",
+    "@fontsource/nunito": "5.1.0",
+    "@fontsource/playfair-display": "5.1.0",
+    "playwright": "1.56.0",
+    "three": "0.169.0"
+  }
+}

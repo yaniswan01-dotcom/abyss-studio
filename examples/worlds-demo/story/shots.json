@@ -1,0 +1,103 @@
+{
+ "title": "Worlds Demo",
+ "duration": 30,
+ "shots": [
+  {
+   "id": "w01",
+   "start": 0.0,
+   "end": 2.5,
+   "line": "JUNGLE wide",
+   "scene": "JUNGLE wide: layered misty canopy, light shafts, explorer walking, vines + blurred leaves in front",
+   "type": "jungle"
+  },
+  {
+   "id": "w02",
+   "start": 2.5,
+   "end": 5.0,
+   "line": "JUNGLE NIGHT",
+   "scene": "JUNGLE NIGHT: dark canopy, fireflies, explorer with torch",
+   "type": "jungleNight"
+  },
+  {
+   "id": "w03",
+   "start": 5.0,
+   "end": 7.5,
+   "line": "SKY",
+   "scene": "SKY: above the cloud sea, eagle gliding, near cloud passes the lens",
+   "type": "sky"
+  },
+  {
+   "id": "w04",
+   "start": 7.5,
+   "end": 10.0,
+   "line": "SKY SUNSET",
+   "scene": "SKY SUNSET: plane-height clouds, pilot figure for scale, warm light",
+   "type": "skySunset"
+  },
+  {
+   "id": "w05",
+   "start": 10.0,
+   "end": 12.5,
+   "line": "CITY STREET dusk",
+   "scene": "CITY STREET dusk: lamps, traffic, city kid walking",
+   "type": "cityDusk"
+  },
+  {
+   "id": "w06",
+   "start": 12.5,
+   "end": 15.0,
+   "line": "CITY SKYLINE night",
+   "scene": "CITY SKYLINE night: rooftops, lit windows, moon, era title",
+   "type": "cityNight"
+  },
+  {
+   "id": "w07",
+   "start": 15.0,
+   "end": 17.5,
+   "line": "DESERT",
+   "scene": "DESERT: dune layers, heat haze dust, explorer walking",
+   "type": "desert"
+  },
+  {
+   "id": "w08",
+   "start": 17.5,
+   "end": 20.0,
+   "line": "SAVANNA",
+   "scene": "SAVANNA: acacias, swaying grass, low sun, birds",
+   "type": "savanna"
+  },
+  {
+   "id": "w09",
+   "start": 20.0,
+   "end": 22.5,
+   "line": "SNOW PEAKS",
+   "scene": "SNOW PEAKS: snowfall, arctic outfit, size label",
+   "type": "snow"
+  },
+  {
+   "id": "w10",
+   "start": 22.5,
+   "end": 25.0,
+   "line": "CAVE",
+   "scene": "CAVE: stalactites, glow-worms, light from the mouth, explorer silhouette",
+   "type": "cave"
+  },
+  {
+   "id": "w11",
+   "start": 25.0,
+   "end": 27.5,
+   "line": "SPACE",
+   "scene": "SPACE: nebula, ringed planet, astronaut floating",
+   "type": "space"
+  },
+  {
+   "id": "w12",
+   "start": 27.5,
+   "end": 30.0,
+   "line": "CITY STREET day",
+   "scene": "CITY STREET day: bright, traffic, stat label",
+   "type": "cityDay"
+  }
+ ],
+ "music": []
+}

@@ -1,0 +1,1 @@
+{ "title": "Worlds Demo", "aspect": "16:9", "resolution": "1080p", "fps": 24, "style": "abyss", "voiceover": null, "script": null, "duration": 30, "captions": false, "bars": "none", "fadeIn": 0.4, "fadeOut": 0.6, "music": {"enabled": false}, "sfx": {"enabled": false}, "loudness": -14 }

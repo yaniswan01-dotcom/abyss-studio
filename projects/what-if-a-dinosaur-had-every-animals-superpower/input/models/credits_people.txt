@@ -1,0 +1,6 @@
+Ruby at 9 and 14 (rubyteen.glb) — Reggie Idle 02 — matanalindor — https://sketchfab.com/3d-models/b7c69dfa718646c6b27e847c47b94806 — CC BY 4.0
+Uncle Dale (dale.glb) — Western Cowboy (Rigged) — human being — https://sketchfab.com/3d-models/160bf043b71c458984c81c717b7483c9 — CC BY 4.0
+The scientist (paleo.glb) — V2 — miladaslani1991 — https://sketchfab.com/3d-models/027e1e3c21d7477d93a2189283b9c910 — CC BY 4.0
+The pickup (pickup.glb) — F150 — David_Holiday — https://sketchfab.com/3d-models/9b951f7723264c0a9daa51785898b08f — CC BY 4.0
+The stock trailer (stocktrailer.glb) — ht — isodet313 — https://sketchfab.com/3d-models/d0cce25246594dfc90d7be4d290e4a4d — CC BY 4.0
+Trail camera — built in scenes/people.js (no model)

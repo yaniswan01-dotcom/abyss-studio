@@ -1,0 +1,15 @@
+{ "title": "Ocean Demo", "duration": 40,
+  "shots": [
+  {"id":"s01","start":0,"end":3,"line":"Imagine drifting on a quiet, sunlit sea.","scene":"SPLIT LEVEL wide: sky + sun above, diver floating on the surface, rays below, slow push-in","type":"splitLevel","in":{"type":"fade","dur":0.4}},
+  {"id":"s02","start":3,"end":6,"line":"The water is warm and perfectly still.","scene":"TOP-DOWN: diver spread-eagle on teal water, ripple rings, slow rotate","type":"topDown"},
+  {"id":"s03","start":6,"end":9,"line":"Nothing seems to be down there.","scene":"UNDERWATER looking up: diver silhouette at the surface, god rays, marine snow","type":"underwaterUp"},
+  {"id":"s04","start":9,"end":12,"line":"Eighty million years ago, this was an open ocean.","scene":"ERA TITLE over a calm sea horizon, tiny diver, sun","type":"eraTitle"},
+  {"id":"s05","start":12,"end":15,"line":"And somewhere below you, something is moving.","scene":"TOP-DOWN: huge mosasaur shadow glides under the tiny diver","type":"topDownShadow"},
+  {"id":"s06","start":15,"end":18,"line":"A mosasaur, a marine lizard built to hunt.","scene":"CLOSE PASS: mosasaur head crosses frame, red glowing eye, push-in","type":"creatureClose"},
+  {"id":"s07","start":18,"end":22,"line":"About twelve metres long, longer than a city bus.","scene":"SIZE COMPARE on grid: YOU, mosasaur, bus outline, gold measure line","type":"sizeCompare"},
+  {"id":"s08","start":22,"end":25,"line":"It needs air, just like you.","scene":"SPLIT LEVEL: diver treading water, mosasaur breaches with open jaws, splash","type":"breach"},
+  {"id":"s09","start":25,"end":28,"line":"Hold that thought. We'll come back to it.","scene":"FREEZE → POLAROID pinned on the dark board","type":"polaroid"},
+  {"id":"s10","start":28,"end":32,"line":"Now go deeper, where the light gives out.","scene":"THE DEEP: diver with torch beam, Greenland shark emerges from the dark","type":"deepTorch","in":{"type":"dip","dur":0.6}},
+  {"id":"s11","start":32,"end":36,"line":"Its bite was stronger than any land predator alive today.","scene":"BAR CHART on grid: bite force, coral bar vs blue bar","type":"barChart"},
+  {"id":"s12","start":36,"end":40,"line":"And the story goes back much further than that.","scene":"TIMELINE on grid: marker slides to 360 MILLION YEARS AGO","type":"timeline"}
+  ], "music": [] }

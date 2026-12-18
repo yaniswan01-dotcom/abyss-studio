@@ -1,0 +1,6 @@
+node_modules/
+projects/*/build/
+projects/*/out/
+*.mp4
+*.mov
+voice_silent.wav

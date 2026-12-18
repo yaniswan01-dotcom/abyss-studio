@@ -1,0 +1,21 @@
+{
+  "name": "abyss-studio",
+  "version": "0.3.0",
+  "description": "Ocean-creature explainer videos in the deep-sea documentary format: cartoon cut-out creatures with ink outlines, a scuba diver as 'you', split-level surface shots, torch-lit deep sea, grid boards (size comparisons, bar charts, timelines), era titles and polaroid freeze-frames. Also jungle, sky, city, desert, savanna, snow, cave and space worlds with outfit kits. Shot timing measured second-by-second from a reference channel; code-rendered 16:9 or 9:16 up to 4K with generated music and SFX. Includes realistic 3D animals rendered in Blender (abyss-blender-animals), the dark teal \"creature in the dark\" thumbnail prompt (thumbnail-prompt) and the house rules from the video study.",
+  "author": {
+    "name": "Abyss Studio"
+  },
+  "keywords": [
+    "video",
+    "animation",
+    "ocean",
+    "sharks",
+    "prehistoric",
+    "explainer",
+    "faceless youtube",
+    "documentary",
+    "thumbnail",
+    "blender",
+    "3d"
+  ]
+}

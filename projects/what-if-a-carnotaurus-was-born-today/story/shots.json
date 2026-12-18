@@ -1,0 +1,2299 @@
+{
+ "title": "What If a Carnotaurus Was Born Today?",
+ "duration": 486.21,
+ "shots": [
+  {
+   "id": "c01",
+   "start": 0.0,
+   "end": 2.9,
+   "line": "Right now, in the dry hills of Chubut, in southern Argentina,",
+   "scene": "map pin",
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 1.85,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "start": 2.9,
+   "end": 7.2,
+   "line": "a sheep farmer is fixing a fence in the wind.",
+   "scene": "farmer fence",
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -18
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -18
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "start": 7.2,
+   "end": 9.2,
+   "line": "Guanacos graze on the slope.",
+   "scene": "guanacos",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "start": 9.2,
+   "end": 11.6,
+   "line": "A fox trots along the ditch.",
+   "scene": "fox plant",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   },
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -14,
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "start": 11.6,
+   "end": 14.3,
+   "line": "Nobody here worries about dinosaurs.",
+   "scene": "thought bubble X",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "start": 14.3,
+   "end": 18.6,
+   "line": "Everyone knows how that story ended. Sixty-six million years ago.",
+   "scene": "asteroid night",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -14,
+     "dur": 4.0
+    },
+    {
+     "at": 1.7,
+     "name": "counter",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "start": 18.6,
+   "end": 19.98,
+   "line": "Finished.",
+   "scene": "impact flash",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "start": 19.98,
+   "end": 22.4,
+   "scene": "warm rocks",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Then, under a pile of warm rock,"
+  },
+  {
+   "id": "h02",
+   "start": 22.4,
+   "end": 24.2,
+   "scene": "egg taps",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "hit",
+     "gain": -12
+    },
+    {
+     "at": 0.95,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "line": "something taps."
+  },
+  {
+   "id": "h03",
+   "start": 24.2,
+   "end": 27.8,
+   "scene": "hatch",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -8
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "A shell splits. And out comes you."
+  },
+  {
+   "id": "h04",
+   "start": 27.8,
+   "end": 31.6,
+   "scene": "wobbly",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "line": "Wet, wobbly, and about seventy million years late."
+  },
+  {
+   "id": "h05",
+   "start": 31.6,
+   "end": 34.3,
+   "scene": "horn bumps",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Two little bumps sit above your eyes."
+  },
+  {
+   "id": "h06",
+   "start": 34.3,
+   "end": 40.2,
+   "scene": "tiny arms fall",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.25,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 4.85,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "line": "Your arms are so tiny you can't push yourself up, so you fall on your face. Twice."
+  },
+  {
+   "id": "h07",
+   "start": 40.2,
+   "end": 43.3,
+   "scene": "fox watches",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "The fox stops in the ditch and watches."
+  },
+  {
+   "id": "h08",
+   "start": 43.3,
+   "end": 46.1,
+   "scene": "remember fox",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Keep an eye on that fox. You'll meet again."
+  },
+  {
+   "id": "h09",
+   "start": 46.1,
+   "end": 48.3,
+   "scene": "you are carno",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "line": "You are a Carnotaurus."
+  },
+  {
+   "id": "h10",
+   "start": 48.3,
+   "end": 51.0,
+   "scene": "title",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -10
+    }
+   ],
+   "line": "So what if a Carnotaurus was born today?"
+  },
+  {
+   "id": "h11",
+   "start": 51.0,
+   "end": 54.4,
+   "scene": "trex",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.3,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "When people think of a scary dinosaur, they think of T. rex."
+  },
+  {
+   "id": "h12",
+   "start": 54.4,
+   "end": 58.2,
+   "scene": "trex vs carno",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "Fair enough. It was bigger, and its bite was legendary."
+  },
+  {
+   "id": "h13",
+   "start": 58.2,
+   "end": 61.9,
+   "scene": "stranger problem",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "But a Carnotaurus born today would be a stranger problem."
+  },
+  {
+   "id": "h14",
+   "start": 61.9,
+   "end": 66.4,
+   "scene": "sprint",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "It was built for sprinting more than almost any big meat-eater we know of."
+  },
+  {
+   "id": "h15",
+   "start": 66.4,
+   "end": 68.7,
+   "scene": "bull horns",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "It wore horns like a bull."
+  },
+  {
+   "id": "h16",
+   "start": 68.7,
+   "end": 74.8,
+   "scene": "no baby fossils",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 0.6,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 4.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "And nobody alive can tell you how its parents raised their babies, because nobody has ever found a baby."
+  },
+  {
+   "id": "h17",
+   "start": 74.8,
+   "end": 78.0,
+   "scene": "one dinosaur",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "So this is the story of one dinosaur, born into a world"
+  },
+  {
+   "id": "h18",
+   "start": 78.0,
+   "end": 81.22,
+   "scene": "grow up",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "that forgot it, trying to grow up anyway."
+  },
+  {
+   "id": "b1",
+   "start": 81.22,
+   "end": 90.1,
+   "line": "Let's start with what you'll become... two family cars parked nose to tail.",
+   "scene": "size board length",
+   "sfx": [
+    {
+     "at": 4.6,
+     "name": "whoosh",
+     "gain": -14
+    },
+    {
+     "at": 6.1,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "start": 90.1,
+   "end": 98.05,
+   "line": "Estimates for its weight run from about 1.3 to 2.1 tonnes...",
+   "scene": "size board weight",
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 5.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 6.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s01",
+   "start": 98.05,
+   "end": 101.0,
+   "scene": "boxy head",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "The head is short and deep, like a boxer's."
+  },
+  {
+   "id": "s02",
+   "start": 101.0,
+   "end": 106.2,
+   "scene": "horns meat bull",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "Over the eyes are two thick horns, which is why the name means \"meat-eating bull\"."
+  },
+  {
+   "id": "s03",
+   "start": 106.2,
+   "end": 111.5,
+   "scene": "tiny arms vs trex",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Then there are the arms. They were tiny even compared to T. rex, which is known for tiny arms."
+  },
+  {
+   "id": "s04",
+   "start": 111.5,
+   "end": 115.7,
+   "scene": "trex pushups",
+   "sfx": [
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "Next to yours, a T. rex looks like it does push-ups."
+  },
+  {
+   "id": "s05",
+   "start": 115.7,
+   "end": 117.9,
+   "scene": "horns no arms",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "Horns. No arms."
+  },
+  {
+   "id": "d01",
+   "start": 117.9,
+   "end": 119.6,
+   "scene": "menu",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "line": "So what's on the menu?"
+  },
+  {
+   "id": "d02",
+   "start": 119.6,
+   "end": 125.2,
+   "scene": "guanaco",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "In modern Patagonia, the biggest wild meal on legs is the guanaco, a wild relative of the llama."
+  },
+  {
+   "id": "d03",
+   "start": 125.2,
+   "end": 127.8,
+   "scene": "puma",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "Pumas already know this."
+  },
+  {
+   "id": "d04",
+   "start": 127.8,
+   "end": 133.9,
+   "scene": "pie chart",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "On one set of sheep ranches in central Patagonia, guanacos made up around three quarters of what the pumas ate."
+  },
+  {
+   "id": "d05",
+   "start": 133.9,
+   "end": 136.5,
+   "scene": "rhea",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "There are rheas, too, big flightless birds."
+  },
+  {
+   "id": "d06",
+   "start": 136.5,
+   "end": 137.6,
+   "scene": "hare",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "There are hares. And"
+  },
+  {
+   "id": "d07",
+   "start": 137.6,
+   "end": 140.46,
+   "scene": "sheep",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "there are sheep. A lot of sheep."
+  },
+  {
+   "id": "d08",
+   "start": 140.46,
+   "end": 143.5,
+   "scene": "shoebox",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Right now, though, you're the size of a shoebox,"
+  },
+  {
+   "id": "d09",
+   "start": 143.5,
+   "end": 145.6,
+   "scene": "beetles lizards",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "so your menu is beetles and lizards."
+  },
+  {
+   "id": "d10",
+   "start": 145.6,
+   "end": 150.24,
+   "scene": "sheep safe",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "And the farmer's sheep are, for once in their lives, not the ones in danger."
+  },
+  {
+   "id": "p01",
+   "start": 150.24,
+   "end": 152.7,
+   "scene": "gets worse",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "line": "Here's where it gets worse for everyone else. In"
+  },
+  {
+   "id": "p02",
+   "start": 152.7,
+   "end": 159.4,
+   "scene": "2011 computer",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "2011, two researchers in Canada rebuilt the muscles of the only Carnotaurus skeleton on a computer."
+  },
+  {
+   "id": "p03",
+   "start": 159.4,
+   "end": 162.0,
+   "scene": "tail xray",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "line": "They found something huge in the tail."
+  },
+  {
+   "id": "p04",
+   "start": 162.0,
+   "end": 166.9,
+   "scene": "muscle",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "A muscle that runs from the tail to the thigh, pulling the leg back with every step."
+  },
+  {
+   "id": "p05",
+   "start": 166.9,
+   "end": 172.4,
+   "scene": "bar chart",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "Compared to body size, Carnotaurus had a bigger one than any other meat-eating dinosaur they studied. That"
+  },
+  {
+   "id": "p06",
+   "start": 172.4,
+   "end": 175.1,
+   "scene": "engine",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "line": "muscle is a sprinter's engine."
+  },
+  {
+   "id": "p07",
+   "start": 175.1,
+   "end": 177.3,
+   "scene": "speedometer",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Its exact top speed has never been measured, but"
+  },
+  {
+   "id": "p08",
+   "start": 177.3,
+   "end": 181.2,
+   "scene": "fastest",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "the researchers called it one of the fastest hunters of its time. You'd"
+  },
+  {
+   "id": "p09",
+   "start": 181.2,
+   "end": 183.2,
+   "scene": "you vs sheep",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "struggle to outrun a sheep."
+  },
+  {
+   "id": "p10",
+   "start": 183.2,
+   "end": 186.3,
+   "scene": "carno vs sheep",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "line": "A grown Carnotaurus would struggle to lose one."
+  },
+  {
+   "id": "p11",
+   "start": 186.3,
+   "end": 190.04,
+   "scene": "what gets away",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "So if it's that fast, what could possibly get away?"
+  },
+  {
+   "id": "q01",
+   "start": 190.04,
+   "end": 193.5,
+   "scene": "train straight",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Think of a freight train. Unstoppable on a straight track. Useless"
+  },
+  {
+   "id": "q02",
+   "start": 193.5,
+   "end": 195.2,
+   "scene": "train corner",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "line": "at a sharp corner."
+  },
+  {
+   "id": "q03",
+   "start": 195.2,
+   "end": 200.8,
+   "scene": "locked tail",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "The same tail bones that anchored that giant muscle locked together tightly. That made the tail stiff,"
+  },
+  {
+   "id": "q04",
+   "start": 200.8,
+   "end": 203.2,
+   "scene": "turning circle",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "and a stiff tail turns slowly."
+  },
+  {
+   "id": "q05",
+   "start": 203.2,
+   "end": 205.0,
+   "scene": "fox is back",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "line": "Which brings back the fox."
+  },
+  {
+   "id": "q06",
+   "start": 205.0,
+   "end": 209.0,
+   "scene": "chase",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "line": "A few weeks after you hatch, it comes back for you, and this time you chase it."
+  },
+  {
+   "id": "q07",
+   "start": 209.0,
+   "end": 211.0,
+   "scene": "faster gaining",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "You're faster. You're gaining. Then"
+  },
+  {
+   "id": "q08",
+   "start": 211.0,
+   "end": 215.4,
+   "scene": "fox cuts, bush",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 2.7,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "line": "the fox cuts left, and you keep going straight, right into a bush."
+  },
+  {
+   "id": "q09",
+   "start": 215.4,
+   "end": 218.1,
+   "scene": "notched ear",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "The fox walks away with a notch in its ear from your teeth."
+  },
+  {
+   "id": "q10",
+   "start": 218.1,
+   "end": 220.9,
+   "scene": "thorns",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "You walk away with a mouth full of thorns."
+  },
+  {
+   "id": "q11",
+   "start": 220.9,
+   "end": 222.3,
+   "scene": "face 1",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "line": "Face number one. And"
+  },
+  {
+   "id": "q12",
+   "start": 222.3,
+   "end": 226.4,
+   "scene": "headbutt",
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "line": "those horns? People love to say they were for head-butting rivals, like bulls do."
+  },
+  {
+   "id": "q13",
+   "start": 226.4,
+   "end": 231.1,
+   "scene": "never proven",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "That's never been proven. Scientists still don't know what they were for."
+  },
+  {
+   "id": "k01",
+   "start": 231.1,
+   "end": 235.1,
+   "scene": "your skin",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "Now for the part nobody likes. Your skin."
+  },
+  {
+   "id": "k02",
+   "start": 235.1,
+   "end": 238.1,
+   "scene": "fossil skin",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "That one skeleton came with patches of fossil skin. In"
+  },
+  {
+   "id": "k03",
+   "start": 238.1,
+   "end": 242.2,
+   "scene": "2021 map",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "2021, scientists in Australia and Argentina looked at it again."
+  },
+  {
+   "id": "k04",
+   "start": 242.2,
+   "end": 245.7,
+   "scene": "scales 5mm",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Small, round scales, about five millimetres across, and"
+  },
+  {
+   "id": "k05",
+   "start": 245.7,
+   "end": 248.2,
+   "scene": "rows bumps",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "rows of bigger bumps along the sides. No"
+  },
+  {
+   "id": "k06",
+   "start": 248.2,
+   "end": 251.2,
+   "scene": "no feathers",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "feathers. Not a single one."
+  },
+  {
+   "id": "k07",
+   "start": 251.2,
+   "end": 254.2,
+   "scene": "warm cretaceous",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "line": "That might have been fine in a warm Cretaceous world."
+  },
+  {
+   "id": "k08",
+   "start": 254.2,
+   "end": 257.4,
+   "scene": "winter",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "But Chubut today gets icy, windy winters."
+  },
+  {
+   "id": "k09",
+   "start": 257.4,
+   "end": 261.0,
+   "scene": "shivering",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "A baby with no feathers and no parent is a shivering baby."
+  },
+  {
+   "id": "k10",
+   "start": 261.0,
+   "end": 265.7,
+   "scene": "the weather",
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.8,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "line": "Honestly, this is the part that worries me most. Not the pumas. The weather."
+  },
+  {
+   "id": "k11",
+   "start": 265.7,
+   "end": 270.3,
+   "scene": "warm rocks sleep",
+   "sfx": [
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "line": "So you do what any sensible animal would do. You sleep against the warm rocks,"
+  },
+  {
+   "id": "k12",
+   "start": 270.3,
+   "end": 272.5,
+   "scene": "noon hunt",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "and you hunt in the middle of the day. Overhead,"
+  },
+  {
+   "id": "k13",
+   "start": 272.5,
+   "end": 277.0,
+   "scene": "condor circles",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "a condor circles. One of the biggest flying birds alive,"
+  },
+  {
+   "id": "k14",
+   "start": 277.0,
+   "end": 280.06,
+   "scene": "condor waits",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "line": "and it's waiting to see if the cold finishes the job."
+  },
+  {
+   "id": "k15",
+   "start": 280.06,
+   "end": 283.2,
+   "scene": "snap",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "hit",
+     "gain": -6
+    }
+   ],
+   "line": "It doesn't. You snap at it when it lands too close."
+  },
+  {
+   "id": "k16",
+   "start": 283.2,
+   "end": 284.98,
+   "scene": "bent feather",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "line": "It leaves with a bent feather."
+  },
+  {
+   "id": "k17",
+   "start": 284.98,
+   "end": 286.86,
+   "scene": "face 2",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "line": "Face number two."
+  },
+  {
+   "id": "y01",
+   "start": 286.86,
+   "end": 291.96,
+   "scene": "met a human?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Has a human ever actually met a Carnotaurus? Yes. Sort of."
+  },
+  {
+   "id": "y02",
+   "start": 291.96,
+   "end": 298.62,
+   "scene": "1984 dig",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -14
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "In 1984, a team led by the Argentine palaeontologist José Bonaparte was digging on a ranch in Chubut."
+  },
+  {
+   "id": "y03",
+   "start": 298.62,
+   "end": 301.28,
+   "scene": "sastre ranch",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "The ranch belonged to a man named Ángel Sastre."
+  },
+  {
+   "id": "y04",
+   "start": 301.28,
+   "end": 305.86,
+   "scene": "skeleton in rock",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "They found one skeleton, almost complete, wrapped in hard rock."
+  },
+  {
+   "id": "y05",
+   "start": 305.86,
+   "end": 308.46,
+   "scene": "sastrei",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "That's why its full name is Carnotaurus sastrei."
+  },
+  {
+   "id": "y06",
+   "start": 308.46,
+   "end": 311.26,
+   "scene": "only one",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "It's the only one ever found."
+  },
+  {
+   "id": "y07",
+   "start": 311.26,
+   "end": 316.78,
+   "scene": "drawing toy movie",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Every drawing, every toy, every movie version comes from that one animal."
+  },
+  {
+   "id": "y08",
+   "start": 316.78,
+   "end": 321.06,
+   "scene": "fame",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "To be fair to Carnotaurus, that's a lot of fame to put on one body."
+  },
+  {
+   "id": "v01",
+   "start": 321.06,
+   "end": 325.1,
+   "scene": "switch sides",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Now switch sides. Ten years later, you're not the dinosaur."
+  },
+  {
+   "id": "v02",
+   "start": 325.1,
+   "end": 327.16,
+   "scene": "hiker",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "You're a hiker on a Patagonian road,"
+  },
+  {
+   "id": "v03",
+   "start": 327.16,
+   "end": 330.26,
+   "scene": "carno steps out",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "line": "and a grown Carnotaurus steps out of the scrub."
+  },
+  {
+   "id": "v04",
+   "start": 330.26,
+   "end": 333.06,
+   "scene": "uh oh",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "Let's say you're unlucky enough to meet one."
+  },
+  {
+   "id": "v05",
+   "start": 333.06,
+   "end": 337.74,
+   "scene": "opt run",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.5,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "Option one: run. In a straight line, you lose. Easily."
+  },
+  {
+   "id": "v06",
+   "start": 337.74,
+   "end": 345.92,
+   "scene": "opt hide",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 5.0,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "line": "Option two: hide. Nobody knows how good its nose or eyes were, so hiding is a coin toss. Not a great coin."
+  },
+  {
+   "id": "v07",
+   "start": 345.92,
+   "end": 354.94,
+   "scene": "opt freeze",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 6.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "Option three: freeze. Movies love the idea that big predators can't see you if you stand still. There's no evidence a Carnotaurus worked like that."
+  },
+  {
+   "id": "v08",
+   "start": 354.94,
+   "end": 361.64,
+   "scene": "opt fight",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 5.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "Option four: fight. It weighs as much as a car and has horns on its head. Next option."
+  },
+  {
+   "id": "v09",
+   "start": 361.64,
+   "end": 368.58,
+   "scene": "zigzag",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "The honest verdict? Run, but zigzag. Make it turn, again and again, toward a tree, a car, a rock."
+  },
+  {
+   "id": "v10",
+   "start": 368.58,
+   "end": 373.46,
+   "scene": "corners",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "You can't win the race. You can win the corners. Just like the fox."
+  },
+  {
+   "id": "v11",
+   "start": 373.46,
+   "end": 378.64,
+   "scene": "puma leaps",
+   "sfx": [
+    {
+     "at": 2.4,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ],
+   "line": "And the puma? It tried once. It came out of the grass, met two tonnes of dinosaur,"
+  },
+  {
+   "id": "v12",
+   "start": 378.64,
+   "end": 380.7,
+   "scene": "horn swipe",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "line": "and took a horn across the nose."
+  },
+  {
+   "id": "v13",
+   "start": 380.7,
+   "end": 384.38,
+   "scene": "face 3",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "line": "Face number three. It's been keeping its distance ever since."
+  },
+  {
+   "id": "e01",
+   "start": 384.38,
+   "end": 389.92,
+   "scene": "never met human",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "Here's the thing, though. A real Carnotaurus never met a single human. Not one."
+  },
+  {
+   "id": "e02",
+   "start": 389.92,
+   "end": 396.36,
+   "scene": "timeline",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "It lived around seventy million years ago, and the first humans showed up long after every dinosaur like it was gone."
+  },
+  {
+   "id": "e03",
+   "start": 396.36,
+   "end": 399.42,
+   "scene": "what if",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "All the danger in this story is a what if."
+  },
+  {
+   "id": "e04",
+   "start": 399.42,
+   "end": 406.7,
+   "scene": "mysteries",
+   "sfx": [
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 5.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "And even the real one is still half a mystery. We don't know what the horns were for, what it sounded like, or how it raised its young."
+  },
+  {
+   "id": "e05",
+   "start": 406.7,
+   "end": 409.4,
+   "scene": "who is in danger",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -8
+    }
+   ],
+   "line": "So who's actually in danger here? If"
+  },
+  {
+   "id": "e06",
+   "start": 409.4,
+   "end": 414.58,
+   "scene": "the dinosaur",
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "line": "a Carnotaurus really were born today, it wouldn't be the hikers. It would be the dinosaur."
+  },
+  {
+   "id": "e07",
+   "start": 414.58,
+   "end": 417.08,
+   "scene": "cameras",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 0.9,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "line": "Within a week, there'd be cameras on every hill."
+  },
+  {
+   "id": "e08",
+   "start": 417.08,
+   "end": 419.6,
+   "scene": "zoo",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "line": "Within a month, someone would want it in a zoo."
+  },
+  {
+   "id": "e09",
+   "start": 419.6,
+   "end": 422.9,
+   "scene": "ranchers",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Ranchers would want it gone, because a sheep is a sheep."
+  },
+  {
+   "id": "e10",
+   "start": 422.9,
+   "end": 429.28,
+   "scene": "8 billion",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "One animal, with no parents and no species around it, against eight billion curious people."
+  },
+  {
+   "id": "e11",
+   "start": 429.28,
+   "end": 434.06,
+   "scene": "end of world",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "line": "The real Carnotaurus had it easier. It only had to survive the end of the world."
+  },
+  {
+   "id": "e12",
+   "start": 434.06,
+   "end": 440.56,
+   "scene": "bones only",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "And yet, we know what it looked like. That's rarer than it sounds. Most dinosaurs are known only from bones."
+  },
+  {
+   "id": "e13",
+   "start": 440.56,
+   "end": 445.16,
+   "scene": "skin scales bumps",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.7,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "This one left us its skin. Its scales. The bumps along its sides."
+  },
+  {
+   "id": "e14",
+   "start": 445.16,
+   "end": 451.06,
+   "scene": "picture of itself",
+   "sfx": [
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ],
+   "line": "One animal, lying in the mud seventy million years ago, kept a picture of itself for us to find."
+  },
+  {
+   "id": "e15",
+   "start": 451.06,
+   "end": 456.08,
+   "scene": "museum",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Today that skeleton stands in a museum in Buenos Aires, still wearing its horns."
+  },
+  {
+   "id": "e16",
+   "start": 456.08,
+   "end": 460.22,
+   "scene": "farmer callback",
+   "line": "Back in the hills of Chubut, the farmer is still fixing the same fence.",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "e17",
+   "start": 460.22,
+   "end": 462.0,
+   "scene": "guanacos callback",
+   "line": "The guanacos are still grazing.",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "e18",
+   "start": 462.0,
+   "end": 468.48,
+   "scene": "notched fox",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "The fox, the one with the notched ear, still trots along the ditch, and it never runs in a straight line anymore.",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "e19",
+   "start": 468.48,
+   "end": 471.66,
+   "scene": "dinosaurs gone",
+   "line": "Everyone here still knows that dinosaurs are gone.",
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "e20",
+   "start": 471.66,
+   "end": 473.0,
+   "scene": "almost everyone",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -6
+    }
+   ],
+   "line": "Almost everyone. Would"
+  },
+  {
+   "id": "cta1",
+   "start": 473.0,
+   "end": 477.3,
+   "scene": "comment",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "you zigzag, or climb the nearest tree? Tell me in the comments."
+  },
+  {
+   "id": "cta2",
+   "start": 477.3,
+   "end": 483.0,
+   "scene": "vote",
+   "sfx": [
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "line": "Which dinosaur should be born today next: Spinosaurus, Therizinosaurus or Argentinosaurus? Vote below."
+  },
+  {
+   "id": "cta3",
+   "start": 483.0,
+   "end": 486.21,
+   "scene": "subscribe",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.8,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "line": "And subscribe, so you're here when the next egg cracks."
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 14.3,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 14.3,
+   "end": 20,
+   "mood": "dark",
+   "intensity": 0.6
+  },
+  {
+   "start": 20,
+   "end": 48.3,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 48.3,
+   "end": 81.2,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 81.2,
+   "end": 150.2,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 150.2,
+   "end": 203.2,
+   "mood": "action",
+   "intensity": 0.6
+  },
+  {
+   "start": 203.2,
+   "end": 231.1,
+   "mood": "playful",
+   "intensity": 0.55
+  },
+  {
+   "start": 231.1,
+   "end": 286.9,
+   "mood": "sad",
+   "intensity": 0.45
+  },
+  {
+   "start": 286.9,
+   "end": 321.1,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 321.1,
+   "end": 384.4,
+   "mood": "tension",
+   "intensity": 0.65
+  },
+  {
+   "start": 384.4,
+   "end": 434.1,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 434.1,
+   "end": 456.1,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 456.1,
+   "end": 473.0,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 473.0,
+   "end": 486.21,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ]
+}

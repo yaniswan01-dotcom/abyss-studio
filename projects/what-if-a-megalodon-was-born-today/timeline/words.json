@@ -1,0 +1,7645 @@
+{
+ "source": "whisper:small.en",
+ "words": [
+  {
+   "word": "There",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "word": "are",
+   "start": 0.14,
+   "end": 0.38
+  },
+  {
+   "word": "four",
+   "start": 0.38,
+   "end": 0.68
+  },
+  {
+   "word": "rules",
+   "start": 0.68,
+   "end": 1.08
+  },
+  {
+   "word": "for",
+   "start": 1.08,
+   "end": 1.34
+  },
+  {
+   "word": "staying",
+   "start": 1.34,
+   "end": 1.66
+  },
+  {
+   "word": "alive",
+   "start": 1.66,
+   "end": 2.04
+  },
+  {
+   "word": "in",
+   "start": 2.04,
+   "end": 2.32
+  },
+  {
+   "word": "Monterey",
+   "start": 2.32,
+   "end": 2.6
+  },
+  {
+   "word": "Bay.",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "word": "Nobody",
+   "start": 3.32,
+   "end": 3.5
+  },
+  {
+   "word": "tells",
+   "start": 3.5,
+   "end": 3.76
+  },
+  {
+   "word": "you",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": "what",
+   "start": 3.9,
+   "end": 4.0
+  },
+  {
+   "word": "they",
+   "start": 4.0,
+   "end": 4.12
+  },
+  {
+   "word": "are,",
+   "start": 4.12,
+   "end": 4.38
+  },
+  {
+   "word": "keep",
+   "start": 4.66,
+   "end": 4.94
+  },
+  {
+   "word": "count.",
+   "start": 4.94,
+   "end": 5.18
+  },
+  {
+   "word": "Seven",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "word": "in",
+   "start": 6.4,
+   "end": 6.52
+  },
+  {
+   "word": "the",
+   "start": 6.52,
+   "end": 6.62
+  },
+  {
+   "word": "morning,",
+   "start": 6.62,
+   "end": 6.82
+  },
+  {
+   "word": "you're",
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "word": "in",
+   "start": 7.4,
+   "end": 7.46
+  },
+  {
+   "word": "a",
+   "start": 7.46,
+   "end": 7.66
+  },
+  {
+   "word": "kayak",
+   "start": 7.66,
+   "end": 7.94
+  },
+  {
+   "word": "a",
+   "start": 7.94,
+   "end": 8.24
+  },
+  {
+   "word": "mile",
+   "start": 8.24,
+   "end": 8.48
+  },
+  {
+   "word": "from",
+   "start": 8.48,
+   "end": 8.72
+  },
+  {
+   "word": "shore.",
+   "start": 8.72,
+   "end": 9.04
+  },
+  {
+   "word": "The",
+   "start": 9.64,
+   "end": 9.76
+  },
+  {
+   "word": "water",
+   "start": 9.76,
+   "end": 10.04
+  },
+  {
+   "word": "is",
+   "start": 10.04,
+   "end": 10.36
+  },
+  {
+   "word": "flat.",
+   "start": 10.36,
+   "end": 10.76
+  },
+  {
+   "word": "Sea",
+   "start": 11.58,
+   "end": 11.68
+  },
+  {
+   "word": "otters",
+   "start": 11.68,
+   "end": 11.98
+  },
+  {
+   "word": "float",
+   "start": 11.98,
+   "end": 12.26
+  },
+  {
+   "word": "on",
+   "start": 12.26,
+   "end": 12.42
+  },
+  {
+   "word": "their",
+   "start": 12.42,
+   "end": 12.54
+  },
+  {
+   "word": "backs,",
+   "start": 12.54,
+   "end": 12.86
+  },
+  {
+   "word": "cracking",
+   "start": 13.14,
+   "end": 13.3
+  },
+  {
+   "word": "crabs.",
+   "start": 13.3,
+   "end": 13.64
+  },
+  {
+   "word": "Then",
+   "start": 14.76,
+   "end": 15.0
+  },
+  {
+   "word": "the",
+   "start": 15.0,
+   "end": 15.18
+  },
+  {
+   "word": "otters",
+   "start": 15.18,
+   "end": 15.48
+  },
+  {
+   "word": "stop,",
+   "start": 15.48,
+   "end": 15.84
+  },
+  {
+   "word": "all",
+   "start": 16.38,
+   "end": 16.76
+  },
+  {
+   "word": "of",
+   "start": 16.76,
+   "end": 16.88
+  },
+  {
+   "word": "them",
+   "start": 16.88,
+   "end": 17.08
+  },
+  {
+   "word": "at",
+   "start": 17.08,
+   "end": 17.62
+  },
+  {
+   "word": "the",
+   "start": 17.62,
+   "end": 17.78
+  },
+  {
+   "word": "same",
+   "start": 17.78,
+   "end": 18.14
+  },
+  {
+   "word": "time.",
+   "start": 18.14,
+   "end": 18.64
+  },
+  {
+   "word": "Would",
+   "start": 19.68,
+   "end": 19.86
+  },
+  {
+   "word": "you",
+   "start": 19.86,
+   "end": 19.98
+  },
+  {
+   "word": "notice?",
+   "start": 19.98,
+   "end": 20.24
+  },
+  {
+   "word": "Would",
+   "start": 21.06,
+   "end": 21.18
+  },
+  {
+   "word": "you",
+   "start": 21.18,
+   "end": 21.3
+  },
+  {
+   "word": "look",
+   "start": 21.3,
+   "end": 21.44
+  },
+  {
+   "word": "down?",
+   "start": 21.44,
+   "end": 21.72
+  },
+  {
+   "word": "Your",
+   "start": 22.58,
+   "end": 22.82
+  },
+  {
+   "word": "paddle",
+   "start": 22.82,
+   "end": 23.14
+  },
+  {
+   "word": "drips,",
+   "start": 23.14,
+   "end": 23.66
+  },
+  {
+   "word": "that's",
+   "start": 24.04,
+   "end": 24.34
+  },
+  {
+   "word": "the",
+   "start": 24.34,
+   "end": 24.46
+  },
+  {
+   "word": "only",
+   "start": 24.46,
+   "end": 24.8
+  },
+  {
+   "word": "sound.",
+   "start": 24.8,
+   "end": 25.16
+  },
+  {
+   "word": "And",
+   "start": 26.22,
+   "end": 26.34
+  },
+  {
+   "word": "if",
+   "start": 26.34,
+   "end": 26.44
+  },
+  {
+   "word": "a",
+   "start": 26.44,
+   "end": 26.58
+  },
+  {
+   "word": "shadow",
+   "start": 26.58,
+   "end": 26.92
+  },
+  {
+   "word": "slid",
+   "start": 26.92,
+   "end": 27.26
+  },
+  {
+   "word": "under",
+   "start": 27.26,
+   "end": 27.52
+  },
+  {
+   "word": "you",
+   "start": 27.52,
+   "end": 27.72
+  },
+  {
+   "word": "longer",
+   "start": 27.72,
+   "end": 28.02
+  },
+  {
+   "word": "than",
+   "start": 28.02,
+   "end": 28.32
+  },
+  {
+   "word": "your",
+   "start": 28.32,
+   "end": 28.5
+  },
+  {
+   "word": "kayak,",
+   "start": 28.5,
+   "end": 29.02
+  },
+  {
+   "word": "what",
+   "start": 29.02,
+   "end": 29.46
+  },
+  {
+   "word": "would",
+   "start": 29.46,
+   "end": 29.58
+  },
+  {
+   "word": "you",
+   "start": 29.58,
+   "end": 29.7
+  },
+  {
+   "word": "do?",
+   "start": 29.7,
+   "end": 30.2
+  },
+  {
+   "word": "Paddle",
+   "start": 30.9,
+   "end": 30.92
+  },
+  {
+   "word": "for",
+   "start": 30.92,
+   "end": 31.16
+  },
+  {
+   "word": "shore?",
+   "start": 31.16,
+   "end": 31.42
+  },
+  {
+   "word": "Or",
+   "start": 32.0,
+   "end": 32.26
+  },
+  {
+   "word": "sit",
+   "start": 32.26,
+   "end": 32.6
+  },
+  {
+   "word": "very,",
+   "start": 32.6,
+   "end": 33.16
+  },
+  {
+   "word": "very",
+   "start": 33.5,
+   "end": 33.58
+  },
+  {
+   "word": "still?",
+   "start": 33.58,
+   "end": 33.96
+  },
+  {
+   "word": "What",
+   "start": 35.08,
+   "end": 35.32
+  },
+  {
+   "word": "if",
+   "start": 35.32,
+   "end": 35.4
+  },
+  {
+   "word": "it",
+   "start": 35.4,
+   "end": 35.5
+  },
+  {
+   "word": "turned",
+   "start": 35.5,
+   "end": 35.7
+  },
+  {
+   "word": "around?",
+   "start": 35.7,
+   "end": 36.0
+  },
+  {
+   "word": "And",
+   "start": 37.0,
+   "end": 37.22
+  },
+  {
+   "word": "back",
+   "start": 37.22,
+   "end": 37.38
+  },
+  {
+   "word": "on",
+   "start": 37.38,
+   "end": 37.54
+  },
+  {
+   "word": "land,",
+   "start": 37.54,
+   "end": 37.76
+  },
+  {
+   "word": "who",
+   "start": 37.92,
+   "end": 38.14
+  },
+  {
+   "word": "would",
+   "start": 38.14,
+   "end": 38.24
+  },
+  {
+   "word": "believe",
+   "start": 38.24,
+   "end": 38.5
+  },
+  {
+   "word": "you?",
+   "start": 38.5,
+   "end": 38.78
+  },
+  {
+   "word": "Wouldn't",
+   "start": 39.4,
+   "end": 39.58
+  },
+  {
+   "word": "they",
+   "start": 39.58,
+   "end": 39.72
+  },
+  {
+   "word": "just",
+   "start": 39.72,
+   "end": 39.9
+  },
+  {
+   "word": "point",
+   "start": 39.9,
+   "end": 40.24
+  },
+  {
+   "word": "at",
+   "start": 40.24,
+   "end": 40.42
+  },
+  {
+   "word": "a",
+   "start": 40.42,
+   "end": 40.6
+  },
+  {
+   "word": "gray",
+   "start": 40.6,
+   "end": 40.82
+  },
+  {
+   "word": "fossil",
+   "start": 40.82,
+   "end": 41.26
+  },
+  {
+   "word": "tooth",
+   "start": 41.26,
+   "end": 41.58
+  },
+  {
+   "word": "in",
+   "start": 41.58,
+   "end": 41.78
+  },
+  {
+   "word": "a",
+   "start": 41.78,
+   "end": 41.92
+  },
+  {
+   "word": "gift",
+   "start": 41.92,
+   "end": 42.0
+  },
+  {
+   "word": "shop",
+   "start": 42.0,
+   "end": 42.28
+  },
+  {
+   "word": "on",
+   "start": 42.28,
+   "end": 42.54
+  },
+  {
+   "word": "Cannery",
+   "start": 42.54,
+   "end": 42.82
+  },
+  {
+   "word": "Row",
+   "start": 42.82,
+   "end": 43.0
+  },
+  {
+   "word": "and",
+   "start": 43.0,
+   "end": 43.44
+  },
+  {
+   "word": "its",
+   "start": 43.44,
+   "end": 43.56
+  },
+  {
+   "word": "little",
+   "start": 43.56,
+   "end": 43.82
+  },
+  {
+   "word": "card",
+   "start": 43.82,
+   "end": 44.14
+  },
+  {
+   "word": "extinct",
+   "start": 44.14,
+   "end": 44.8
+  },
+  {
+   "word": "for",
+   "start": 44.8,
+   "end": 45.06
+  },
+  {
+   "word": "over",
+   "start": 45.06,
+   "end": 45.28
+  },
+  {
+   "word": "three",
+   "start": 45.28,
+   "end": 45.56
+  },
+  {
+   "word": "million",
+   "start": 45.56,
+   "end": 45.78
+  },
+  {
+   "word": "years?",
+   "start": 45.78,
+   "end": 46.2
+  },
+  {
+   "word": "So",
+   "start": 47.06,
+   "end": 47.46
+  },
+  {
+   "word": "what",
+   "start": 47.46,
+   "end": 47.58
+  },
+  {
+   "word": "if",
+   "start": 47.58,
+   "end": 47.68
+  },
+  {
+   "word": "the",
+   "start": 47.68,
+   "end": 47.82
+  },
+  {
+   "word": "card",
+   "start": 47.82,
+   "end": 48.0
+  },
+  {
+   "word": "is",
+   "start": 48.0,
+   "end": 48.14
+  },
+  {
+   "word": "wrong?",
+   "start": 48.14,
+   "end": 48.42
+  },
+  {
+   "word": "What",
+   "start": 49.28,
+   "end": 49.6
+  },
+  {
+   "word": "if",
+   "start": 49.6,
+   "end": 49.72
+  },
+  {
+   "word": "right",
+   "start": 49.72,
+   "end": 50.04
+  },
+  {
+   "word": "below",
+   "start": 50.04,
+   "end": 50.38
+  },
+  {
+   "word": "you,",
+   "start": 50.38,
+   "end": 50.68
+  },
+  {
+   "word": "at",
+   "start": 50.76,
+   "end": 50.94
+  },
+  {
+   "word": "the",
+   "start": 50.94,
+   "end": 51.06
+  },
+  {
+   "word": "edge",
+   "start": 51.06,
+   "end": 51.3
+  },
+  {
+   "word": "of",
+   "start": 51.3,
+   "end": 51.44
+  },
+  {
+   "word": "an",
+   "start": 51.44,
+   "end": 51.56
+  },
+  {
+   "word": "underwater",
+   "start": 51.56,
+   "end": 51.92
+  },
+  {
+   "word": "canyon",
+   "start": 51.92,
+   "end": 52.36
+  },
+  {
+   "word": "twice",
+   "start": 52.36,
+   "end": 52.76
+  },
+  {
+   "word": "as",
+   "start": 52.76,
+   "end": 53.0
+  },
+  {
+   "word": "deep",
+   "start": 53.0,
+   "end": 53.18
+  },
+  {
+   "word": "as",
+   "start": 53.18,
+   "end": 53.34
+  },
+  {
+   "word": "the",
+   "start": 53.34,
+   "end": 53.46
+  },
+  {
+   "word": "Grand",
+   "start": 53.46,
+   "end": 53.66
+  },
+  {
+   "word": "Canyon,",
+   "start": 53.66,
+   "end": 54.0
+  },
+  {
+   "word": "a",
+   "start": 54.5,
+   "end": 54.56
+  },
+  {
+   "word": "megalodon",
+   "start": 54.56,
+   "end": 55.08
+  },
+  {
+   "word": "was",
+   "start": 55.08,
+   "end": 55.32
+  },
+  {
+   "word": "born",
+   "start": 55.32,
+   "end": 55.7
+  },
+  {
+   "word": "today?",
+   "start": 55.7,
+   "end": 56.14
+  },
+  {
+   "word": "Forget",
+   "start": 56.92,
+   "end": 57.36
+  },
+  {
+   "word": "the",
+   "start": 57.36,
+   "end": 57.6
+  },
+  {
+   "word": "kayak,",
+   "start": 57.6,
+   "end": 57.94
+  },
+  {
+   "word": "you're",
+   "start": 58.16,
+   "end": 58.3
+  },
+  {
+   "word": "not",
+   "start": 58.3,
+   "end": 58.44
+  },
+  {
+   "word": "in",
+   "start": 58.44,
+   "end": 58.58
+  },
+  {
+   "word": "it.",
+   "start": 58.58,
+   "end": 58.92
+  },
+  {
+   "word": "You're",
+   "start": 59.32,
+   "end": 59.44
+  },
+  {
+   "word": "down",
+   "start": 59.44,
+   "end": 59.6
+  },
+  {
+   "word": "there,",
+   "start": 59.6,
+   "end": 60.0
+  },
+  {
+   "word": "brand",
+   "start": 60.84,
+   "end": 60.84
+  },
+  {
+   "word": "new.",
+   "start": 60.84,
+   "end": 61.18
+  },
+  {
+   "word": "Don't",
+   "start": 61.98,
+   "end": 62.08
+  },
+  {
+   "word": "ask",
+   "start": 62.08,
+   "end": 62.22
+  },
+  {
+   "word": "how",
+   "start": 62.22,
+   "end": 62.4
+  },
+  {
+   "word": "you",
+   "start": 62.4,
+   "end": 62.48
+  },
+  {
+   "word": "got",
+   "start": 62.48,
+   "end": 62.6
+  },
+  {
+   "word": "here,",
+   "start": 62.6,
+   "end": 62.82
+  },
+  {
+   "word": "nobody",
+   "start": 63.12,
+   "end": 63.28
+  },
+  {
+   "word": "knows,",
+   "start": 63.28,
+   "end": 63.6
+  },
+  {
+   "word": "just",
+   "start": 63.94,
+   "end": 64.12
+  },
+  {
+   "word": "go",
+   "start": 64.12,
+   "end": 64.28
+  },
+  {
+   "word": "with",
+   "start": 64.28,
+   "end": 64.4
+  },
+  {
+   "word": "it.",
+   "start": 64.4,
+   "end": 64.76
+  },
+  {
+   "word": "You're",
+   "start": 65.62,
+   "end": 65.76
+  },
+  {
+   "word": "already",
+   "start": 65.76,
+   "end": 66.0
+  },
+  {
+   "word": "about",
+   "start": 66.0,
+   "end": 66.26
+  },
+  {
+   "word": "two",
+   "start": 66.26,
+   "end": 66.56
+  },
+  {
+   "word": "meters",
+   "start": 66.56,
+   "end": 66.82
+  },
+  {
+   "word": "long,",
+   "start": 66.82,
+   "end": 67.16
+  },
+  {
+   "word": "taller",
+   "start": 67.42,
+   "end": 67.6
+  },
+  {
+   "word": "than",
+   "start": 67.6,
+   "end": 67.84
+  },
+  {
+   "word": "most",
+   "start": 67.84,
+   "end": 68.02
+  },
+  {
+   "word": "adults.",
+   "start": 68.02,
+   "end": 68.4
+  },
+  {
+   "word": "One",
+   "start": 69.06,
+   "end": 69.24
+  },
+  {
+   "word": "2025",
+   "start": 69.24,
+   "end": 69.68
+  },
+  {
+   "word": "study",
+   "start": 69.68,
+   "end": 70.22
+  },
+  {
+   "word": "thinks",
+   "start": 70.22,
+   "end": 70.5
+  },
+  {
+   "word": "newborns",
+   "start": 70.5,
+   "end": 71.0
+  },
+  {
+   "word": "may",
+   "start": 71.0,
+   "end": 71.12
+  },
+  {
+   "word": "have",
+   "start": 71.12,
+   "end": 71.24
+  },
+  {
+   "word": "been",
+   "start": 71.24,
+   "end": 71.38
+  },
+  {
+   "word": "closer",
+   "start": 71.38,
+   "end": 71.64
+  },
+  {
+   "word": "to",
+   "start": 71.64,
+   "end": 71.8
+  },
+  {
+   "word": "four.",
+   "start": 71.8,
+   "end": 72.12
+  },
+  {
+   "word": "Either",
+   "start": 72.98,
+   "end": 73.18
+  },
+  {
+   "word": "way,",
+   "start": 73.18,
+   "end": 73.46
+  },
+  {
+   "word": "you",
+   "start": 73.8,
+   "end": 73.9
+  },
+  {
+   "word": "skipped",
+   "start": 73.9,
+   "end": 74.22
+  },
+  {
+   "word": "a",
+   "start": 74.22,
+   "end": 74.38
+  },
+  {
+   "word": "cute",
+   "start": 74.38,
+   "end": 74.56
+  },
+  {
+   "word": "phase.",
+   "start": 74.56,
+   "end": 74.84
+  },
+  {
+   "word": "Here's",
+   "start": 75.66,
+   "end": 75.96
+  },
+  {
+   "word": "a",
+   "start": 75.96,
+   "end": 76.06
+  },
+  {
+   "word": "two",
+   "start": 76.06,
+   "end": 76.18
+  },
+  {
+   "word": "-person",
+   "start": 76.18,
+   "end": 76.34
+  },
+  {
+   "word": "kayak,",
+   "start": 76.34,
+   "end": 76.8
+  },
+  {
+   "word": "about",
+   "start": 76.94,
+   "end": 77.12
+  },
+  {
+   "word": "four",
+   "start": 77.12,
+   "end": 77.3
+  },
+  {
+   "word": "meters",
+   "start": 77.3,
+   "end": 77.52
+  },
+  {
+   "word": "long.",
+   "start": 77.52,
+   "end": 77.76
+  },
+  {
+   "word": "We'll",
+   "start": 78.14,
+   "end": 78.28
+  },
+  {
+   "word": "put",
+   "start": 78.28,
+   "end": 78.4
+  },
+  {
+   "word": "it",
+   "start": 78.4,
+   "end": 78.52
+  },
+  {
+   "word": "next",
+   "start": 78.52,
+   "end": 78.68
+  },
+  {
+   "word": "to",
+   "start": 78.68,
+   "end": 78.82
+  },
+  {
+   "word": "you",
+   "start": 78.82,
+   "end": 78.94
+  },
+  {
+   "word": "every",
+   "start": 78.94,
+   "end": 79.08
+  },
+  {
+   "word": "time",
+   "start": 79.08,
+   "end": 79.26
+  },
+  {
+   "word": "you",
+   "start": 79.26,
+   "end": 79.38
+  },
+  {
+   "word": "grow.",
+   "start": 79.38,
+   "end": 79.56
+  },
+  {
+   "word": "Right",
+   "start": 80.12,
+   "end": 80.26
+  },
+  {
+   "word": "now,",
+   "start": 80.26,
+   "end": 80.5
+  },
+  {
+   "word": "you're",
+   "start": 80.72,
+   "end": 80.92
+  },
+  {
+   "word": "half",
+   "start": 80.92,
+   "end": 81.08
+  },
+  {
+   "word": "a",
+   "start": 81.08,
+   "end": 81.22
+  },
+  {
+   "word": "kayak.",
+   "start": 81.22,
+   "end": 81.58
+  },
+  {
+   "word": "You've",
+   "start": 82.36,
+   "end": 82.72
+  },
+  {
+   "word": "also",
+   "start": 82.72,
+   "end": 82.92
+  },
+  {
+   "word": "already",
+   "start": 82.92,
+   "end": 83.24
+  },
+  {
+   "word": "eaten.",
+   "start": 83.24,
+   "end": 83.48
+  },
+  {
+   "word": "Scientists",
+   "start": 84.18,
+   "end": 84.4
+  },
+  {
+   "word": "think",
+   "start": 84.4,
+   "end": 84.68
+  },
+  {
+   "word": "megalodon",
+   "start": 84.68,
+   "end": 85.1
+  },
+  {
+   "word": "babies",
+   "start": 85.1,
+   "end": 85.38
+  },
+  {
+   "word": "fed",
+   "start": 85.38,
+   "end": 85.72
+  },
+  {
+   "word": "on",
+   "start": 85.72,
+   "end": 85.88
+  },
+  {
+   "word": "unhatched",
+   "start": 85.88,
+   "end": 86.48
+  },
+  {
+   "word": "eggs",
+   "start": 86.48,
+   "end": 86.72
+  },
+  {
+   "word": "inside",
+   "start": 86.72,
+   "end": 87.14
+  },
+  {
+   "word": "their",
+   "start": 87.14,
+   "end": 87.36
+  },
+  {
+   "word": "mother,",
+   "start": 87.36,
+   "end": 87.56
+  },
+  {
+   "word": "like",
+   "start": 87.76,
+   "end": 87.84
+  },
+  {
+   "word": "some",
+   "start": 87.84,
+   "end": 88.08
+  },
+  {
+   "word": "sharks",
+   "start": 88.08,
+   "end": 88.24
+  },
+  {
+   "word": "still",
+   "start": 88.24,
+   "end": 88.48
+  },
+  {
+   "word": "do.",
+   "start": 88.48,
+   "end": 88.86
+  },
+  {
+   "word": "So",
+   "start": 89.08,
+   "end": 89.26
+  },
+  {
+   "word": "your",
+   "start": 89.26,
+   "end": 89.42
+  },
+  {
+   "word": "first",
+   "start": 89.42,
+   "end": 89.72
+  },
+  {
+   "word": "meal",
+   "start": 89.72,
+   "end": 90.0
+  },
+  {
+   "word": "was",
+   "start": 90.0,
+   "end": 90.26
+  },
+  {
+   "word": "your",
+   "start": 90.26,
+   "end": 90.4
+  },
+  {
+   "word": "would",
+   "start": 90.4,
+   "end": 90.54
+  },
+  {
+   "word": "-be",
+   "start": 90.54,
+   "end": 90.72
+  },
+  {
+   "word": "brothers",
+   "start": 90.72,
+   "end": 91.0
+  },
+  {
+   "word": "and",
+   "start": 91.0,
+   "end": 91.2
+  },
+  {
+   "word": "sisters.",
+   "start": 91.2,
+   "end": 91.46
+  },
+  {
+   "word": "Strong",
+   "start": 92.42,
+   "end": 92.52
+  },
+  {
+   "word": "start.",
+   "start": 92.52,
+   "end": 92.76
+  },
+  {
+   "word": "One",
+   "start": 93.72,
+   "end": 93.88
+  },
+  {
+   "word": "more",
+   "start": 93.88,
+   "end": 94.02
+  },
+  {
+   "word": "thing,",
+   "start": 94.02,
+   "end": 94.24
+  },
+  {
+   "word": "you'll",
+   "start": 94.74,
+   "end": 94.98
+  },
+  {
+   "word": "lose",
+   "start": 94.98,
+   "end": 95.08
+  },
+  {
+   "word": "a",
+   "start": 95.08,
+   "end": 95.26
+  },
+  {
+   "word": "tooth",
+   "start": 95.26,
+   "end": 95.44
+  },
+  {
+   "word": "before",
+   "start": 95.44,
+   "end": 95.72
+  },
+  {
+   "word": "the",
+   "start": 95.72,
+   "end": 95.84
+  },
+  {
+   "word": "week",
+   "start": 95.84,
+   "end": 95.94
+  },
+  {
+   "word": "is",
+   "start": 95.94,
+   "end": 96.06
+  },
+  {
+   "word": "out.",
+   "start": 96.06,
+   "end": 96.28
+  },
+  {
+   "word": "Sharks",
+   "start": 97.0,
+   "end": 97.0
+  },
+  {
+   "word": "shed",
+   "start": 97.0,
+   "end": 97.28
+  },
+  {
+   "word": "teeth",
+   "start": 97.28,
+   "end": 97.5
+  },
+  {
+   "word": "their",
+   "start": 97.5,
+   "end": 97.7
+  },
+  {
+   "word": "whole",
+   "start": 97.7,
+   "end": 98.02
+  },
+  {
+   "word": "lives,",
+   "start": 98.02,
+   "end": 98.38
+  },
+  {
+   "word": "thousands",
+   "start": 98.8,
+   "end": 98.96
+  },
+  {
+   "word": "of",
+   "start": 98.96,
+   "end": 99.26
+  },
+  {
+   "word": "them.",
+   "start": 99.26,
+   "end": 99.48
+  },
+  {
+   "word": "Remember",
+   "start": 99.86,
+   "end": 100.04
+  },
+  {
+   "word": "that.",
+   "start": 100.04,
+   "end": 100.3
+  },
+  {
+   "word": "Day",
+   "start": 101.4,
+   "end": 101.5
+  },
+  {
+   "word": "one,",
+   "start": 101.5,
+   "end": 101.78
+  },
+  {
+   "word": "you",
+   "start": 102.26,
+   "end": 102.4
+  },
+  {
+   "word": "head",
+   "start": 102.4,
+   "end": 102.6
+  },
+  {
+   "word": "for",
+   "start": 102.6,
+   "end": 102.8
+  },
+  {
+   "word": "shallow",
+   "start": 102.8,
+   "end": 103.04
+  },
+  {
+   "word": "water",
+   "start": 103.04,
+   "end": 103.4
+  },
+  {
+   "word": "where",
+   "start": 103.4,
+   "end": 103.62
+  },
+  {
+   "word": "it's",
+   "start": 103.62,
+   "end": 103.74
+  },
+  {
+   "word": "warmer.",
+   "start": 103.74,
+   "end": 104.0
+  },
+  {
+   "word": "Monterey's",
+   "start": 104.84,
+   "end": 105.18
+  },
+  {
+   "word": "kelp",
+   "start": 105.18,
+   "end": 105.36
+  },
+  {
+   "word": "forest",
+   "start": 105.36,
+   "end": 105.62
+  },
+  {
+   "word": "is",
+   "start": 105.62,
+   "end": 105.84
+  },
+  {
+   "word": "right",
+   "start": 105.84,
+   "end": 106.18
+  },
+  {
+   "word": "there,",
+   "start": 106.18,
+   "end": 106.54
+  },
+  {
+   "word": "tall",
+   "start": 106.84,
+   "end": 107.22
+  },
+  {
+   "word": "and",
+   "start": 107.22,
+   "end": 107.5
+  },
+  {
+   "word": "gold",
+   "start": 107.5,
+   "end": 107.84
+  },
+  {
+   "word": "and",
+   "start": 107.84,
+   "end": 108.08
+  },
+  {
+   "word": "calm,",
+   "start": 108.08,
+   "end": 108.38
+  },
+  {
+   "word": "a",
+   "start": 108.82,
+   "end": 108.96
+  },
+  {
+   "word": "perfect",
+   "start": 108.96,
+   "end": 109.26
+  },
+  {
+   "word": "place",
+   "start": 109.26,
+   "end": 109.56
+  },
+  {
+   "word": "to",
+   "start": 109.56,
+   "end": 109.74
+  },
+  {
+   "word": "hide.",
+   "start": 109.74,
+   "end": 109.92
+  },
+  {
+   "word": "So",
+   "start": 110.74,
+   "end": 110.9
+  },
+  {
+   "word": "will",
+   "start": 110.9,
+   "end": 111.0
+  },
+  {
+   "word": "you",
+   "start": 111.0,
+   "end": 111.1
+  },
+  {
+   "word": "stop.",
+   "start": 111.1,
+   "end": 111.36
+  },
+  {
+   "word": "That's",
+   "start": 112.3,
+   "end": 112.66
+  },
+  {
+   "word": "a",
+   "start": 112.66,
+   "end": 112.72
+  },
+  {
+   "word": "mistake.",
+   "start": 112.72,
+   "end": 112.98
+  },
+  {
+   "word": "Like",
+   "start": 113.56,
+   "end": 113.74
+  },
+  {
+   "word": "great",
+   "start": 113.74,
+   "end": 113.9
+  },
+  {
+   "word": "whites",
+   "start": 113.9,
+   "end": 114.08
+  },
+  {
+   "word": "today,",
+   "start": 114.08,
+   "end": 114.42
+  },
+  {
+   "word": "you",
+   "start": 114.42,
+   "end": 114.84
+  },
+  {
+   "word": "most",
+   "start": 114.84,
+   "end": 115.06
+  },
+  {
+   "word": "likely",
+   "start": 115.06,
+   "end": 115.36
+  },
+  {
+   "word": "breathe",
+   "start": 115.36,
+   "end": 115.58
+  },
+  {
+   "word": "by",
+   "start": 115.58,
+   "end": 115.82
+  },
+  {
+   "word": "swimming,",
+   "start": 115.82,
+   "end": 116.12
+  },
+  {
+   "word": "pushing",
+   "start": 116.42,
+   "end": 116.6
+  },
+  {
+   "word": "water",
+   "start": 116.6,
+   "end": 116.86
+  },
+  {
+   "word": "over",
+   "start": 116.86,
+   "end": 117.12
+  },
+  {
+   "word": "your",
+   "start": 117.12,
+   "end": 117.3
+  },
+  {
+   "word": "gills.",
+   "start": 117.3,
+   "end": 117.56
+  },
+  {
+   "word": "Stop",
+   "start": 118.2,
+   "end": 118.26
+  },
+  {
+   "word": "moving",
+   "start": 118.26,
+   "end": 118.56
+  },
+  {
+   "word": "and",
+   "start": 118.56,
+   "end": 118.96
+  },
+  {
+   "word": "you",
+   "start": 118.96,
+   "end": 119.04
+  },
+  {
+   "word": "stop",
+   "start": 119.04,
+   "end": 119.26
+  },
+  {
+   "word": "breathing.",
+   "start": 119.26,
+   "end": 119.56
+  },
+  {
+   "word": "Lesson",
+   "start": 120.48,
+   "end": 120.64
+  },
+  {
+   "word": "one,",
+   "start": 120.64,
+   "end": 120.84
+  },
+  {
+   "word": "keep",
+   "start": 121.44,
+   "end": 121.58
+  },
+  {
+   "word": "moving.",
+   "start": 121.58,
+   "end": 121.96
+  },
+  {
+   "word": "And",
+   "start": 123.04,
+   "end": 123.08
+  },
+  {
+   "word": "you're",
+   "start": 123.08,
+   "end": 123.2
+  },
+  {
+   "word": "not",
+   "start": 123.2,
+   "end": 123.34
+  },
+  {
+   "word": "the",
+   "start": 123.34,
+   "end": 123.44
+  },
+  {
+   "word": "only",
+   "start": 123.44,
+   "end": 123.6
+  },
+  {
+   "word": "shark",
+   "start": 123.6,
+   "end": 123.76
+  },
+  {
+   "word": "baby",
+   "start": 123.76,
+   "end": 123.96
+  },
+  {
+   "word": "in",
+   "start": 123.96,
+   "end": 124.14
+  },
+  {
+   "word": "the",
+   "start": 124.14,
+   "end": 124.22
+  },
+  {
+   "word": "bay.",
+   "start": 124.22,
+   "end": 124.34
+  },
+  {
+   "word": "Since",
+   "start": 125.16,
+   "end": 125.34
+  },
+  {
+   "word": "2014,",
+   "start": 125.34,
+   "end": 126.0
+  },
+  {
+   "word": "young",
+   "start": 126.56,
+   "end": 126.68
+  },
+  {
+   "word": "great",
+   "start": 126.68,
+   "end": 126.94
+  },
+  {
+   "word": "whites",
+   "start": 126.94,
+   "end": 127.22
+  },
+  {
+   "word": "have",
+   "start": 127.22,
+   "end": 127.38
+  },
+  {
+   "word": "been",
+   "start": 127.38,
+   "end": 127.52
+  },
+  {
+   "word": "showing",
+   "start": 127.52,
+   "end": 127.82
+  },
+  {
+   "word": "up",
+   "start": 127.82,
+   "end": 128.04
+  },
+  {
+   "word": "here,",
+   "start": 128.04,
+   "end": 128.26
+  },
+  {
+   "word": "pushed",
+   "start": 128.56,
+   "end": 128.78
+  },
+  {
+   "word": "north",
+   "start": 128.78,
+   "end": 129.12
+  },
+  {
+   "word": "by",
+   "start": 129.12,
+   "end": 129.38
+  },
+  {
+   "word": "warming",
+   "start": 129.38,
+   "end": 129.64
+  },
+  {
+   "word": "water.",
+   "start": 129.64,
+   "end": 130.04
+  },
+  {
+   "word": "Most",
+   "start": 130.6,
+   "end": 130.74
+  },
+  {
+   "word": "of",
+   "start": 130.74,
+   "end": 130.94
+  },
+  {
+   "word": "them",
+   "start": 130.94,
+   "end": 131.12
+  },
+  {
+   "word": "are",
+   "start": 131.12,
+   "end": 131.34
+  },
+  {
+   "word": "under",
+   "start": 131.34,
+   "end": 131.58
+  },
+  {
+   "word": "two",
+   "start": 131.58,
+   "end": 131.78
+  },
+  {
+   "word": "and",
+   "start": 131.78,
+   "end": 131.88
+  },
+  {
+   "word": "a",
+   "start": 131.88,
+   "end": 132.0
+  },
+  {
+   "word": "half",
+   "start": 132.0,
+   "end": 132.18
+  },
+  {
+   "word": "meters.",
+   "start": 132.18,
+   "end": 132.48
+  },
+  {
+   "word": "Basically,",
+   "start": 133.02,
+   "end": 133.46
+  },
+  {
+   "word": "your",
+   "start": 133.84,
+   "end": 134.02
+  },
+  {
+   "word": "size.",
+   "start": 134.02,
+   "end": 134.34
+  },
+  {
+   "word": "One",
+   "start": 135.2,
+   "end": 135.5
+  },
+  {
+   "word": "of",
+   "start": 135.5,
+   "end": 135.62
+  },
+  {
+   "word": "them",
+   "start": 135.62,
+   "end": 135.76
+  },
+  {
+   "word": "has",
+   "start": 135.76,
+   "end": 135.96
+  },
+  {
+   "word": "been",
+   "start": 135.96,
+   "end": 136.12
+  },
+  {
+   "word": "here",
+   "start": 136.12,
+   "end": 136.3
+  },
+  {
+   "word": "longer.",
+   "start": 136.3,
+   "end": 136.62
+  },
+  {
+   "word": "It",
+   "start": 137.18,
+   "end": 137.36
+  },
+  {
+   "word": "knows",
+   "start": 137.36,
+   "end": 137.6
+  },
+  {
+   "word": "the",
+   "start": 137.6,
+   "end": 137.82
+  },
+  {
+   "word": "bay.",
+   "start": 137.82,
+   "end": 138.02
+  },
+  {
+   "word": "It",
+   "start": 138.58,
+   "end": 138.78
+  },
+  {
+   "word": "doesn't",
+   "start": 138.78,
+   "end": 138.98
+  },
+  {
+   "word": "know",
+   "start": 138.98,
+   "end": 139.12
+  },
+  {
+   "word": "what",
+   "start": 139.12,
+   "end": 139.3
+  },
+  {
+   "word": "you",
+   "start": 139.3,
+   "end": 139.54
+  },
+  {
+   "word": "are,",
+   "start": 139.54,
+   "end": 139.88
+  },
+  {
+   "word": "so",
+   "start": 139.96,
+   "end": 140.14
+  },
+  {
+   "word": "it",
+   "start": 140.14,
+   "end": 140.32
+  },
+  {
+   "word": "does",
+   "start": 140.32,
+   "end": 140.48
+  },
+  {
+   "word": "what",
+   "start": 140.48,
+   "end": 140.66
+  },
+  {
+   "word": "sharks",
+   "start": 140.66,
+   "end": 140.88
+  },
+  {
+   "word": "do.",
+   "start": 140.88,
+   "end": 141.22
+  },
+  {
+   "word": "It",
+   "start": 141.58,
+   "end": 141.78
+  },
+  {
+   "word": "bites",
+   "start": 141.78,
+   "end": 142.02
+  },
+  {
+   "word": "first.",
+   "start": 142.02,
+   "end": 142.36
+  },
+  {
+   "word": "You",
+   "start": 142.96,
+   "end": 143.52
+  },
+  {
+   "word": "lose.",
+   "start": 143.52,
+   "end": 143.74
+  },
+  {
+   "word": "One",
+   "start": 144.44,
+   "end": 144.66
+  },
+  {
+   "word": "scar",
+   "start": 144.66,
+   "end": 145.0
+  },
+  {
+   "word": "across",
+   "start": 145.0,
+   "end": 145.32
+  },
+  {
+   "word": "your",
+   "start": 145.32,
+   "end": 145.52
+  },
+  {
+   "word": "snout",
+   "start": 145.52,
+   "end": 145.86
+  },
+  {
+   "word": "and",
+   "start": 145.86,
+   "end": 146.06
+  },
+  {
+   "word": "you're",
+   "start": 146.06,
+   "end": 146.26
+  },
+  {
+   "word": "gone.",
+   "start": 146.26,
+   "end": 146.54
+  },
+  {
+   "word": "Round",
+   "start": 147.52,
+   "end": 147.54
+  },
+  {
+   "word": "one",
+   "start": 147.54,
+   "end": 147.86
+  },
+  {
+   "word": "to",
+   "start": 147.86,
+   "end": 148.36
+  },
+  {
+   "word": "the",
+   "start": 148.36,
+   "end": 148.5
+  },
+  {
+   "word": "locals.",
+   "start": 148.5,
+   "end": 148.78
+  },
+  {
+   "word": "Year",
+   "start": 150.12,
+   "end": 150.16
+  },
+  {
+   "word": "one,",
+   "start": 150.16,
+   "end": 150.48
+  },
+  {
+   "word": "you've",
+   "start": 151.08,
+   "end": 151.3
+  },
+  {
+   "word": "grown",
+   "start": 151.3,
+   "end": 151.44
+  },
+  {
+   "word": "about",
+   "start": 151.44,
+   "end": 151.7
+  },
+  {
+   "word": "the",
+   "start": 151.7,
+   "end": 151.92
+  },
+  {
+   "word": "width",
+   "start": 151.92,
+   "end": 152.1
+  },
+  {
+   "word": "of",
+   "start": 152.1,
+   "end": 152.22
+  },
+  {
+   "word": "your",
+   "start": 152.22,
+   "end": 152.34
+  },
+  {
+   "word": "hand.",
+   "start": 152.34,
+   "end": 152.6
+  },
+  {
+   "word": "One",
+   "start": 153.24,
+   "end": 153.42
+  },
+  {
+   "word": "fossil",
+   "start": 153.42,
+   "end": 153.8
+  },
+  {
+   "word": "megalodon",
+   "start": 153.8,
+   "end": 154.28
+  },
+  {
+   "word": "grew",
+   "start": 154.28,
+   "end": 154.5
+  },
+  {
+   "word": "around",
+   "start": 154.5,
+   "end": 154.78
+  },
+  {
+   "word": "16",
+   "start": 154.78,
+   "end": 155.34
+  },
+  {
+   "word": "centimeters",
+   "start": 155.34,
+   "end": 155.72
+  },
+  {
+   "word": "a",
+   "start": 155.72,
+   "end": 156.02
+  },
+  {
+   "word": "year.",
+   "start": 156.02,
+   "end": 156.3
+  },
+  {
+   "word": "Still",
+   "start": 156.9,
+   "end": 157.16
+  },
+  {
+   "word": "half",
+   "start": 157.16,
+   "end": 157.34
+  },
+  {
+   "word": "a",
+   "start": 157.34,
+   "end": 157.5
+  },
+  {
+   "word": "kayak,",
+   "start": 157.5,
+   "end": 157.82
+  },
+  {
+   "word": "if",
+   "start": 157.98,
+   "end": 158.18
+  },
+  {
+   "word": "we're",
+   "start": 158.18,
+   "end": 158.4
+  },
+  {
+   "word": "being",
+   "start": 158.4,
+   "end": 158.58
+  },
+  {
+   "word": "generous.",
+   "start": 158.58,
+   "end": 158.96
+  },
+  {
+   "word": "You're",
+   "start": 159.92,
+   "end": 160.22
+  },
+  {
+   "word": "hungry",
+   "start": 160.22,
+   "end": 160.46
+  },
+  {
+   "word": "all",
+   "start": 160.46,
+   "end": 160.82
+  },
+  {
+   "word": "the",
+   "start": 160.82,
+   "end": 161.0
+  },
+  {
+   "word": "time",
+   "start": 161.0,
+   "end": 161.38
+  },
+  {
+   "word": "and",
+   "start": 161.38,
+   "end": 162.04
+  },
+  {
+   "word": "there's",
+   "start": 162.04,
+   "end": 162.36
+  },
+  {
+   "word": "food",
+   "start": 162.36,
+   "end": 162.6
+  },
+  {
+   "word": "everywhere.",
+   "start": 162.6,
+   "end": 163.42
+  },
+  {
+   "word": "Fish",
+   "start": 164.18,
+   "end": 164.34
+  },
+  {
+   "word": "squid",
+   "start": 164.34,
+   "end": 164.94
+  },
+  {
+   "word": "and",
+   "start": 164.94,
+   "end": 165.16
+  },
+  {
+   "word": "those",
+   "start": 165.16,
+   "end": 165.36
+  },
+  {
+   "word": "furry",
+   "start": 165.36,
+   "end": 165.7
+  },
+  {
+   "word": "things",
+   "start": 165.7,
+   "end": 166.06
+  },
+  {
+   "word": "floating",
+   "start": 166.06,
+   "end": 166.3
+  },
+  {
+   "word": "on",
+   "start": 166.3,
+   "end": 166.5
+  },
+  {
+   "word": "the",
+   "start": 166.5,
+   "end": 166.64
+  },
+  {
+   "word": "surface.",
+   "start": 166.64,
+   "end": 166.96
+  },
+  {
+   "word": "Sea",
+   "start": 167.84,
+   "end": 167.92
+  },
+  {
+   "word": "otters,",
+   "start": 167.92,
+   "end": 168.3
+  },
+  {
+   "word": "you",
+   "start": 169.02,
+   "end": 169.2
+  },
+  {
+   "word": "bite",
+   "start": 169.2,
+   "end": 169.36
+  },
+  {
+   "word": "one.",
+   "start": 169.36,
+   "end": 169.62
+  },
+  {
+   "word": "It's",
+   "start": 170.18,
+   "end": 170.4
+  },
+  {
+   "word": "all",
+   "start": 170.4,
+   "end": 170.56
+  },
+  {
+   "word": "fur",
+   "start": 170.56,
+   "end": 170.86
+  },
+  {
+   "word": "and",
+   "start": 170.86,
+   "end": 171.1
+  },
+  {
+   "word": "no",
+   "start": 171.1,
+   "end": 171.26
+  },
+  {
+   "word": "fat.",
+   "start": 171.26,
+   "end": 171.56
+  },
+  {
+   "word": "It",
+   "start": 171.56,
+   "end": 171.96
+  },
+  {
+   "word": "tastes",
+   "start": 171.96,
+   "end": 172.2
+  },
+  {
+   "word": "like",
+   "start": 172.2,
+   "end": 172.36
+  },
+  {
+   "word": "a",
+   "start": 172.36,
+   "end": 172.48
+  },
+  {
+   "word": "wet",
+   "start": 172.48,
+   "end": 172.66
+  },
+  {
+   "word": "sweater.",
+   "start": 172.66,
+   "end": 173.08
+  },
+  {
+   "word": "You",
+   "start": 173.7,
+   "end": 173.8
+  },
+  {
+   "word": "let",
+   "start": 173.8,
+   "end": 173.94
+  },
+  {
+   "word": "it",
+   "start": 173.94,
+   "end": 174.04
+  },
+  {
+   "word": "go.",
+   "start": 174.04,
+   "end": 174.44
+  },
+  {
+   "word": "You're",
+   "start": 175.36,
+   "end": 175.46
+  },
+  {
+   "word": "not",
+   "start": 175.46,
+   "end": 175.48
+  },
+  {
+   "word": "the",
+   "start": 175.48,
+   "end": 175.62
+  },
+  {
+   "word": "first",
+   "start": 175.62,
+   "end": 175.86
+  },
+  {
+   "word": "shark",
+   "start": 175.86,
+   "end": 176.04
+  },
+  {
+   "word": "to",
+   "start": 176.04,
+   "end": 176.24
+  },
+  {
+   "word": "do",
+   "start": 176.24,
+   "end": 176.36
+  },
+  {
+   "word": "that.",
+   "start": 176.36,
+   "end": 176.62
+  },
+  {
+   "word": "In",
+   "start": 177.12,
+   "end": 177.2
+  },
+  {
+   "word": "parts",
+   "start": 177.2,
+   "end": 177.44
+  },
+  {
+   "word": "of",
+   "start": 177.44,
+   "end": 177.62
+  },
+  {
+   "word": "California,",
+   "start": 177.62,
+   "end": 178.14
+  },
+  {
+   "word": "white",
+   "start": 178.6,
+   "end": 178.7
+  },
+  {
+   "word": "shark",
+   "start": 178.7,
+   "end": 178.98
+  },
+  {
+   "word": "bites",
+   "start": 178.98,
+   "end": 179.24
+  },
+  {
+   "word": "now",
+   "start": 179.24,
+   "end": 179.64
+  },
+  {
+   "word": "account",
+   "start": 179.64,
+   "end": 180.0
+  },
+  {
+   "word": "for",
+   "start": 180.0,
+   "end": 180.26
+  },
+  {
+   "word": "more",
+   "start": 180.26,
+   "end": 180.44
+  },
+  {
+   "word": "than",
+   "start": 180.44,
+   "end": 180.66
+  },
+  {
+   "word": "half",
+   "start": 180.66,
+   "end": 180.94
+  },
+  {
+   "word": "of",
+   "start": 180.94,
+   "end": 181.16
+  },
+  {
+   "word": "the",
+   "start": 181.16,
+   "end": 181.3
+  },
+  {
+   "word": "dead",
+   "start": 181.3,
+   "end": 181.5
+  },
+  {
+   "word": "sea",
+   "start": 181.5,
+   "end": 181.74
+  },
+  {
+   "word": "otters",
+   "start": 181.74,
+   "end": 181.98
+  },
+  {
+   "word": "found",
+   "start": 181.98,
+   "end": 182.24
+  },
+  {
+   "word": "on",
+   "start": 182.24,
+   "end": 182.44
+  },
+  {
+   "word": "the",
+   "start": 182.44,
+   "end": 182.54
+  },
+  {
+   "word": "beach",
+   "start": 182.54,
+   "end": 182.8
+  },
+  {
+   "word": "and",
+   "start": 183.14,
+   "end": 183.38
+  },
+  {
+   "word": "the",
+   "start": 183.38,
+   "end": 183.48
+  },
+  {
+   "word": "sharks",
+   "start": 183.48,
+   "end": 183.64
+  },
+  {
+   "word": "almost",
+   "start": 183.64,
+   "end": 183.92
+  },
+  {
+   "word": "never",
+   "start": 183.92,
+   "end": 184.24
+  },
+  {
+   "word": "eat",
+   "start": 184.24,
+   "end": 184.56
+  },
+  {
+   "word": "them.",
+   "start": 184.56,
+   "end": 184.88
+  },
+  {
+   "word": "They",
+   "start": 185.46,
+   "end": 185.6
+  },
+  {
+   "word": "bite,",
+   "start": 185.6,
+   "end": 185.84
+  },
+  {
+   "word": "they",
+   "start": 186.24,
+   "end": 186.32
+  },
+  {
+   "word": "spit,",
+   "start": 186.32,
+   "end": 186.6
+  },
+  {
+   "word": "they",
+   "start": 186.92,
+   "end": 187.04
+  },
+  {
+   "word": "leave.",
+   "start": 187.04,
+   "end": 187.32
+  },
+  {
+   "word": "Lesson",
+   "start": 188.78,
+   "end": 188.94
+  },
+  {
+   "word": "two,",
+   "start": 188.94,
+   "end": 189.16
+  },
+  {
+   "word": "don't",
+   "start": 189.76,
+   "end": 189.92
+  },
+  {
+   "word": "bite",
+   "start": 189.92,
+   "end": 190.02
+  },
+  {
+   "word": "what",
+   "start": 190.02,
+   "end": 190.2
+  },
+  {
+   "word": "you",
+   "start": 190.2,
+   "end": 190.32
+  },
+  {
+   "word": "can't",
+   "start": 190.32,
+   "end": 190.6
+  },
+  {
+   "word": "eat.",
+   "start": 190.6,
+   "end": 190.7
+  },
+  {
+   "word": "The",
+   "start": 191.5,
+   "end": 191.66
+  },
+  {
+   "word": "otter",
+   "start": 191.66,
+   "end": 191.86
+  },
+  {
+   "word": "swims",
+   "start": 191.86,
+   "end": 192.2
+  },
+  {
+   "word": "off,",
+   "start": 192.2,
+   "end": 192.36
+  },
+  {
+   "word": "deeply",
+   "start": 192.76,
+   "end": 193.06
+  },
+  {
+   "word": "offended.",
+   "start": 193.06,
+   "end": 193.44
+  },
+  {
+   "word": "Year",
+   "start": 194.86,
+   "end": 194.86
+  },
+  {
+   "word": "five,",
+   "start": 194.86,
+   "end": 195.14
+  },
+  {
+   "word": "you're",
+   "start": 195.76,
+   "end": 195.94
+  },
+  {
+   "word": "nearly",
+   "start": 195.94,
+   "end": 196.22
+  },
+  {
+   "word": "three",
+   "start": 196.22,
+   "end": 196.48
+  },
+  {
+   "word": "meters,",
+   "start": 196.48,
+   "end": 196.8
+  },
+  {
+   "word": "two",
+   "start": 197.32,
+   "end": 197.5
+  },
+  {
+   "word": "thirds",
+   "start": 197.5,
+   "end": 197.68
+  },
+  {
+   "word": "of",
+   "start": 197.68,
+   "end": 197.84
+  },
+  {
+   "word": "a",
+   "start": 197.84,
+   "end": 197.94
+  },
+  {
+   "word": "kayak.",
+   "start": 197.94,
+   "end": 198.24
+  },
+  {
+   "word": "And",
+   "start": 198.92,
+   "end": 199.24
+  },
+  {
+   "word": "you're",
+   "start": 199.24,
+   "end": 199.42
+  },
+  {
+   "word": "running",
+   "start": 199.42,
+   "end": 199.6
+  },
+  {
+   "word": "hot.",
+   "start": 199.6,
+   "end": 199.86
+  },
+  {
+   "word": "Chemistry",
+   "start": 200.46,
+   "end": 200.72
+  },
+  {
+   "word": "and",
+   "start": 200.72,
+   "end": 201.1
+  },
+  {
+   "word": "fossil",
+   "start": 201.1,
+   "end": 201.34
+  },
+  {
+   "word": "teeth",
+   "start": 201.34,
+   "end": 201.66
+  },
+  {
+   "word": "suggest",
+   "start": 201.66,
+   "end": 201.98
+  },
+  {
+   "word": "megalodon",
+   "start": 201.98,
+   "end": 202.52
+  },
+  {
+   "word": "kept",
+   "start": 202.52,
+   "end": 202.76
+  },
+  {
+   "word": "its",
+   "start": 202.76,
+   "end": 202.98
+  },
+  {
+   "word": "body",
+   "start": 202.98,
+   "end": 203.22
+  },
+  {
+   "word": "about",
+   "start": 203.22,
+   "end": 203.44
+  },
+  {
+   "word": "seven",
+   "start": 203.44,
+   "end": 203.86
+  },
+  {
+   "word": "degrees",
+   "start": 203.86,
+   "end": 204.14
+  },
+  {
+   "word": "warmer",
+   "start": 204.14,
+   "end": 204.54
+  },
+  {
+   "word": "than",
+   "start": 204.54,
+   "end": 204.74
+  },
+  {
+   "word": "the",
+   "start": 204.74,
+   "end": 204.88
+  },
+  {
+   "word": "water.",
+   "start": 204.88,
+   "end": 205.16
+  },
+  {
+   "word": "That's",
+   "start": 205.78,
+   "end": 206.0
+  },
+  {
+   "word": "great",
+   "start": 206.0,
+   "end": 206.12
+  },
+  {
+   "word": "for",
+   "start": 206.12,
+   "end": 206.3
+  },
+  {
+   "word": "speed.",
+   "start": 206.3,
+   "end": 206.6
+  },
+  {
+   "word": "It's",
+   "start": 207.08,
+   "end": 207.36
+  },
+  {
+   "word": "terrible",
+   "start": 207.36,
+   "end": 207.62
+  },
+  {
+   "word": "for",
+   "start": 207.62,
+   "end": 207.84
+  },
+  {
+   "word": "your",
+   "start": 207.84,
+   "end": 207.96
+  },
+  {
+   "word": "grocery",
+   "start": 207.96,
+   "end": 208.28
+  },
+  {
+   "word": "bill.",
+   "start": 208.28,
+   "end": 208.5
+  },
+  {
+   "word": "A",
+   "start": 209.54,
+   "end": 209.54
+  },
+  {
+   "word": "warm",
+   "start": 209.54,
+   "end": 209.78
+  },
+  {
+   "word": "body",
+   "start": 209.78,
+   "end": 210.08
+  },
+  {
+   "word": "burns",
+   "start": 210.08,
+   "end": 210.42
+  },
+  {
+   "word": "fuel",
+   "start": 210.42,
+   "end": 210.74
+  },
+  {
+   "word": "so",
+   "start": 210.74,
+   "end": 211.0
+  },
+  {
+   "word": "you",
+   "start": 211.0,
+   "end": 211.12
+  },
+  {
+   "word": "eat",
+   "start": 211.12,
+   "end": 211.36
+  },
+  {
+   "word": "constantly.",
+   "start": 211.36,
+   "end": 211.98
+  },
+  {
+   "word": "A",
+   "start": 212.66,
+   "end": 212.86
+  },
+  {
+   "word": "full",
+   "start": 212.86,
+   "end": 213.04
+  },
+  {
+   "word": "grown",
+   "start": 213.04,
+   "end": 213.26
+  },
+  {
+   "word": "one",
+   "start": 213.26,
+   "end": 213.52
+  },
+  {
+   "word": "may",
+   "start": 213.52,
+   "end": 213.72
+  },
+  {
+   "word": "have",
+   "start": 213.72,
+   "end": 213.84
+  },
+  {
+   "word": "needed",
+   "start": 213.84,
+   "end": 214.1
+  },
+  {
+   "word": "over",
+   "start": 214.1,
+   "end": 214.44
+  },
+  {
+   "word": "98",
+   "start": 214.44,
+   "end": 214.94
+  },
+  {
+   "word": ",000",
+   "start": 214.94,
+   "end": 215.6
+  },
+  {
+   "word": "calories",
+   "start": 215.6,
+   "end": 215.88
+  },
+  {
+   "word": "a",
+   "start": 215.88,
+   "end": 216.14
+  },
+  {
+   "word": "day.",
+   "start": 216.14,
+   "end": 216.34
+  },
+  {
+   "word": "That's",
+   "start": 216.76,
+   "end": 217.02
+  },
+  {
+   "word": "about",
+   "start": 217.02,
+   "end": 217.2
+  },
+  {
+   "word": "300",
+   "start": 217.2,
+   "end": 217.76
+  },
+  {
+   "word": "cheeseburgers",
+   "start": 217.76,
+   "end": 218.54
+  },
+  {
+   "word": "every",
+   "start": 218.54,
+   "end": 219.2
+  },
+  {
+   "word": "single",
+   "start": 219.2,
+   "end": 219.44
+  },
+  {
+   "word": "day.",
+   "start": 219.44,
+   "end": 219.72
+  },
+  {
+   "word": "So",
+   "start": 220.7,
+   "end": 220.86
+  },
+  {
+   "word": "you",
+   "start": 220.86,
+   "end": 220.98
+  },
+  {
+   "word": "move",
+   "start": 220.98,
+   "end": 221.12
+  },
+  {
+   "word": "up",
+   "start": 221.12,
+   "end": 221.26
+  },
+  {
+   "word": "the",
+   "start": 221.26,
+   "end": 221.38
+  },
+  {
+   "word": "menu.",
+   "start": 221.38,
+   "end": 221.66
+  },
+  {
+   "word": "California",
+   "start": 222.54,
+   "end": 222.78
+  },
+  {
+   "word": "sea",
+   "start": 222.78,
+   "end": 223.02
+  },
+  {
+   "word": "lions.",
+   "start": 223.02,
+   "end": 223.36
+  },
+  {
+   "word": "Then",
+   "start": 224.08,
+   "end": 224.28
+  },
+  {
+   "word": "just",
+   "start": 224.28,
+   "end": 224.48
+  },
+  {
+   "word": "up",
+   "start": 224.48,
+   "end": 224.6
+  },
+  {
+   "word": "the",
+   "start": 224.6,
+   "end": 224.76
+  },
+  {
+   "word": "coast",
+   "start": 224.76,
+   "end": 225.04
+  },
+  {
+   "word": "at",
+   "start": 225.04,
+   "end": 225.3
+  },
+  {
+   "word": "Anya",
+   "start": 225.3,
+   "end": 225.6
+  },
+  {
+   "word": "Nuevo,",
+   "start": 225.6,
+   "end": 226.02
+  },
+  {
+   "word": "elephant",
+   "start": 226.48,
+   "end": 226.66
+  },
+  {
+   "word": "seals.",
+   "start": 226.66,
+   "end": 227.0
+  },
+  {
+   "word": "Huge,",
+   "start": 227.52,
+   "end": 227.98
+  },
+  {
+   "word": "slow",
+   "start": 228.52,
+   "end": 228.64
+  },
+  {
+   "word": "on",
+   "start": 228.64,
+   "end": 228.8
+  },
+  {
+   "word": "the",
+   "start": 228.8,
+   "end": 228.92
+  },
+  {
+   "word": "sand",
+   "start": 228.92,
+   "end": 229.22
+  },
+  {
+   "word": "and",
+   "start": 229.22,
+   "end": 229.48
+  },
+  {
+   "word": "full",
+   "start": 229.48,
+   "end": 229.76
+  },
+  {
+   "word": "of",
+   "start": 229.76,
+   "end": 229.9
+  },
+  {
+   "word": "fat.",
+   "start": 229.9,
+   "end": 230.18
+  },
+  {
+   "word": "Which",
+   "start": 231.16,
+   "end": 231.2
+  },
+  {
+   "word": "is",
+   "start": 231.2,
+   "end": 231.38
+  },
+  {
+   "word": "exactly",
+   "start": 231.38,
+   "end": 231.76
+  },
+  {
+   "word": "why",
+   "start": 231.76,
+   "end": 232.16
+  },
+  {
+   "word": "the",
+   "start": 232.16,
+   "end": 232.38
+  },
+  {
+   "word": "great",
+   "start": 232.38,
+   "end": 232.54
+  },
+  {
+   "word": "white",
+   "start": 232.54,
+   "end": 232.76
+  },
+  {
+   "word": "from",
+   "start": 232.76,
+   "end": 232.96
+  },
+  {
+   "word": "day",
+   "start": 232.96,
+   "end": 233.12
+  },
+  {
+   "word": "one",
+   "start": 233.12,
+   "end": 233.4
+  },
+  {
+   "word": "is",
+   "start": 233.4,
+   "end": 233.6
+  },
+  {
+   "word": "here",
+   "start": 233.6,
+   "end": 233.8
+  },
+  {
+   "word": "too.",
+   "start": 233.8,
+   "end": 234.08
+  },
+  {
+   "word": "It's",
+   "start": 235.0,
+   "end": 235.16
+  },
+  {
+   "word": "bigger",
+   "start": 235.16,
+   "end": 235.32
+  },
+  {
+   "word": "now,",
+   "start": 235.32,
+   "end": 235.62
+  },
+  {
+   "word": "so",
+   "start": 236.16,
+   "end": 236.36
+  },
+  {
+   "word": "are",
+   "start": 236.36,
+   "end": 236.48
+  },
+  {
+   "word": "you.",
+   "start": 236.48,
+   "end": 236.68
+  },
+  {
+   "word": "You",
+   "start": 237.82,
+   "end": 237.92
+  },
+  {
+   "word": "circle",
+   "start": 237.92,
+   "end": 238.16
+  },
+  {
+   "word": "each",
+   "start": 238.16,
+   "end": 238.42
+  },
+  {
+   "word": "other",
+   "start": 238.42,
+   "end": 238.54
+  },
+  {
+   "word": "over",
+   "start": 238.54,
+   "end": 238.8
+  },
+  {
+   "word": "the",
+   "start": 238.8,
+   "end": 238.94
+  },
+  {
+   "word": "seals.",
+   "start": 238.94,
+   "end": 239.18
+  },
+  {
+   "word": "Neither",
+   "start": 239.9,
+   "end": 240.02
+  },
+  {
+   "word": "of",
+   "start": 240.02,
+   "end": 240.24
+  },
+  {
+   "word": "you",
+   "start": 240.24,
+   "end": 240.38
+  },
+  {
+   "word": "blinks.",
+   "start": 240.38,
+   "end": 240.68
+  },
+  {
+   "word": "Great",
+   "start": 241.58,
+   "end": 241.7
+  },
+  {
+   "word": "whites",
+   "start": 241.7,
+   "end": 241.84
+  },
+  {
+   "word": "can't",
+   "start": 241.84,
+   "end": 242.24
+  },
+  {
+   "word": "anyway.",
+   "start": 242.24,
+   "end": 242.46
+  },
+  {
+   "word": "They",
+   "start": 242.9,
+   "end": 242.98
+  },
+  {
+   "word": "roll",
+   "start": 242.98,
+   "end": 243.1
+  },
+  {
+   "word": "their",
+   "start": 243.1,
+   "end": 243.24
+  },
+  {
+   "word": "eyes",
+   "start": 243.24,
+   "end": 243.4
+  },
+  {
+   "word": "back",
+   "start": 243.4,
+   "end": 243.66
+  },
+  {
+   "word": "instead.",
+   "start": 243.66,
+   "end": 243.98
+  },
+  {
+   "word": "Then",
+   "start": 245.0,
+   "end": 245.2
+  },
+  {
+   "word": "you",
+   "start": 245.2,
+   "end": 245.58
+  },
+  {
+   "word": "both",
+   "start": 245.58,
+   "end": 245.74
+  },
+  {
+   "word": "turn",
+   "start": 245.74,
+   "end": 245.98
+  },
+  {
+   "word": "away.",
+   "start": 245.98,
+   "end": 246.46
+  },
+  {
+   "word": "Round",
+   "start": 247.24,
+   "end": 247.28
+  },
+  {
+   "word": "two,",
+   "start": 247.28,
+   "end": 247.56
+  },
+  {
+   "word": "a",
+   "start": 248.1,
+   "end": 248.14
+  },
+  {
+   "word": "draw.",
+   "start": 248.14,
+   "end": 248.36
+  },
+  {
+   "word": "Year",
+   "start": 249.7,
+   "end": 249.7
+  },
+  {
+   "word": "10,",
+   "start": 249.7,
+   "end": 249.98
+  },
+  {
+   "word": "you're",
+   "start": 250.56,
+   "end": 250.76
+  },
+  {
+   "word": "about",
+   "start": 250.76,
+   "end": 250.94
+  },
+  {
+   "word": "three",
+   "start": 250.94,
+   "end": 251.2
+  },
+  {
+   "word": "and",
+   "start": 251.2,
+   "end": 251.32
+  },
+  {
+   "word": "a",
+   "start": 251.32,
+   "end": 251.36
+  },
+  {
+   "word": "half",
+   "start": 251.36,
+   "end": 251.52
+  },
+  {
+   "word": "meters.",
+   "start": 251.52,
+   "end": 251.84
+  },
+  {
+   "word": "Merely",
+   "start": 252.4,
+   "end": 252.68
+  },
+  {
+   "word": "a",
+   "start": 252.68,
+   "end": 252.78
+  },
+  {
+   "word": "whole",
+   "start": 252.78,
+   "end": 252.96
+  },
+  {
+   "word": "kayak",
+   "start": 252.96,
+   "end": 253.36
+  },
+  {
+   "word": "and",
+   "start": 253.36,
+   "end": 253.8
+  },
+  {
+   "word": "the",
+   "start": 253.8,
+   "end": 253.94
+  },
+  {
+   "word": "size",
+   "start": 253.94,
+   "end": 254.2
+  },
+  {
+   "word": "of",
+   "start": 254.2,
+   "end": 254.38
+  },
+  {
+   "word": "an",
+   "start": 254.38,
+   "end": 254.46
+  },
+  {
+   "word": "adult",
+   "start": 254.46,
+   "end": 254.76
+  },
+  {
+   "word": "male",
+   "start": 254.76,
+   "end": 255.02
+  },
+  {
+   "word": "great",
+   "start": 255.02,
+   "end": 255.24
+  },
+  {
+   "word": "white.",
+   "start": 255.24,
+   "end": 255.5
+  },
+  {
+   "word": "You",
+   "start": 256.1,
+   "end": 256.38
+  },
+  {
+   "word": "cruise",
+   "start": 256.38,
+   "end": 256.62
+  },
+  {
+   "word": "past",
+   "start": 256.62,
+   "end": 256.94
+  },
+  {
+   "word": "cannery",
+   "start": 256.94,
+   "end": 257.4
+  },
+  {
+   "word": "row.",
+   "start": 257.4,
+   "end": 257.68
+  },
+  {
+   "word": "In",
+   "start": 258.24,
+   "end": 258.24
+  },
+  {
+   "word": "1945,",
+   "start": 258.24,
+   "end": 258.94
+  },
+  {
+   "word": "boats",
+   "start": 259.36,
+   "end": 259.5
+  },
+  {
+   "word": "here",
+   "start": 259.5,
+   "end": 259.72
+  },
+  {
+   "word": "landed",
+   "start": 259.72,
+   "end": 260.02
+  },
+  {
+   "word": "about",
+   "start": 260.02,
+   "end": 260.26
+  },
+  {
+   "word": "250",
+   "start": 260.26,
+   "end": 261.14
+  },
+  {
+   "word": ",000",
+   "start": 261.14,
+   "end": 261.96
+  },
+  {
+   "word": "tons",
+   "start": 261.96,
+   "end": 262.14
+  },
+  {
+   "word": "of",
+   "start": 262.14,
+   "end": 262.36
+  },
+  {
+   "word": "sardines.",
+   "start": 262.36,
+   "end": 262.7
+  },
+  {
+   "word": "Two",
+   "start": 263.16,
+   "end": 263.34
+  },
+  {
+   "word": "years",
+   "start": 263.34,
+   "end": 263.52
+  },
+  {
+   "word": "later,",
+   "start": 263.52,
+   "end": 263.82
+  },
+  {
+   "word": "it",
+   "start": 264.08,
+   "end": 264.2
+  },
+  {
+   "word": "was",
+   "start": 264.2,
+   "end": 264.34
+  },
+  {
+   "word": "under",
+   "start": 264.34,
+   "end": 264.58
+  },
+  {
+   "word": "20",
+   "start": 264.58,
+   "end": 264.94
+  },
+  {
+   "word": ",000.",
+   "start": 264.94,
+   "end": 265.32
+  },
+  {
+   "word": "The",
+   "start": 265.64,
+   "end": 265.82
+  },
+  {
+   "word": "fish",
+   "start": 265.82,
+   "end": 266.08
+  },
+  {
+   "word": "were",
+   "start": 266.08,
+   "end": 266.42
+  },
+  {
+   "word": "gone",
+   "start": 266.42,
+   "end": 266.76
+  },
+  {
+   "word": "and",
+   "start": 266.76,
+   "end": 267.26
+  },
+  {
+   "word": "the",
+   "start": 267.26,
+   "end": 267.38
+  },
+  {
+   "word": "canneries",
+   "start": 267.38,
+   "end": 267.76
+  },
+  {
+   "word": "closed",
+   "start": 267.76,
+   "end": 268.04
+  },
+  {
+   "word": "one",
+   "start": 268.04,
+   "end": 268.42
+  },
+  {
+   "word": "by",
+   "start": 268.42,
+   "end": 268.58
+  },
+  {
+   "word": "one.",
+   "start": 268.58,
+   "end": 268.88
+  },
+  {
+   "word": "The",
+   "start": 269.3,
+   "end": 269.44
+  },
+  {
+   "word": "last",
+   "start": 269.44,
+   "end": 269.62
+  },
+  {
+   "word": "one",
+   "start": 269.62,
+   "end": 269.8
+  },
+  {
+   "word": "shut",
+   "start": 269.8,
+   "end": 270.0
+  },
+  {
+   "word": "in",
+   "start": 270.0,
+   "end": 270.2
+  },
+  {
+   "word": "1973.",
+   "start": 270.2,
+   "end": 270.92
+  },
+  {
+   "word": "The",
+   "start": 271.56,
+   "end": 271.72
+  },
+  {
+   "word": "aquarium",
+   "start": 271.72,
+   "end": 272.0
+  },
+  {
+   "word": "stands",
+   "start": 272.0,
+   "end": 272.36
+  },
+  {
+   "word": "on",
+   "start": 272.36,
+   "end": 272.52
+  },
+  {
+   "word": "that",
+   "start": 272.52,
+   "end": 272.66
+  },
+  {
+   "word": "spot",
+   "start": 272.66,
+   "end": 272.92
+  },
+  {
+   "word": "today.",
+   "start": 272.92,
+   "end": 273.26
+  },
+  {
+   "word": "So",
+   "start": 273.8,
+   "end": 274.02
+  },
+  {
+   "word": "this",
+   "start": 274.02,
+   "end": 274.36
+  },
+  {
+   "word": "bay",
+   "start": 274.36,
+   "end": 274.6
+  },
+  {
+   "word": "has",
+   "start": 274.6,
+   "end": 274.78
+  },
+  {
+   "word": "already",
+   "start": 274.78,
+   "end": 275.14
+  },
+  {
+   "word": "been",
+   "start": 275.14,
+   "end": 275.34
+  },
+  {
+   "word": "emptied",
+   "start": 275.34,
+   "end": 275.68
+  },
+  {
+   "word": "once",
+   "start": 275.68,
+   "end": 276.02
+  },
+  {
+   "word": "and",
+   "start": 276.02,
+   "end": 276.38
+  },
+  {
+   "word": "not",
+   "start": 276.38,
+   "end": 276.62
+  },
+  {
+   "word": "by",
+   "start": 276.62,
+   "end": 276.84
+  },
+  {
+   "word": "a",
+   "start": 276.84,
+   "end": 277.0
+  },
+  {
+   "word": "shark.",
+   "start": 277.0,
+   "end": 277.16
+  },
+  {
+   "word": "It's",
+   "start": 278.1,
+   "end": 278.32
+  },
+  {
+   "word": "spring.",
+   "start": 278.32,
+   "end": 278.6
+  },
+  {
+   "word": "Gray",
+   "start": 279.42,
+   "end": 279.42
+  },
+  {
+   "word": "whales",
+   "start": 279.42,
+   "end": 279.72
+  },
+  {
+   "word": "are",
+   "start": 279.72,
+   "end": 280.0
+  },
+  {
+   "word": "passing",
+   "start": 280.0,
+   "end": 280.38
+  },
+  {
+   "word": "with",
+   "start": 280.38,
+   "end": 280.6
+  },
+  {
+   "word": "their",
+   "start": 280.6,
+   "end": 280.8
+  },
+  {
+   "word": "calves.",
+   "start": 280.8,
+   "end": 281.14
+  },
+  {
+   "word": "Humpbacks",
+   "start": 281.72,
+   "end": 281.98
+  },
+  {
+   "word": "are",
+   "start": 281.98,
+   "end": 282.22
+  },
+  {
+   "word": "lunging",
+   "start": 282.22,
+   "end": 282.54
+  },
+  {
+   "word": "through",
+   "start": 282.54,
+   "end": 282.7
+  },
+  {
+   "word": "anchovies.",
+   "start": 282.7,
+   "end": 283.16
+  },
+  {
+   "word": "For",
+   "start": 283.66,
+   "end": 283.82
+  },
+  {
+   "word": "the",
+   "start": 283.82,
+   "end": 283.94
+  },
+  {
+   "word": "first",
+   "start": 283.94,
+   "end": 284.12
+  },
+  {
+   "word": "time",
+   "start": 284.12,
+   "end": 284.34
+  },
+  {
+   "word": "in",
+   "start": 284.34,
+   "end": 284.46
+  },
+  {
+   "word": "your",
+   "start": 284.46,
+   "end": 284.58
+  },
+  {
+   "word": "life,",
+   "start": 284.58,
+   "end": 284.8
+  },
+  {
+   "word": "you're",
+   "start": 284.8,
+   "end": 285.4
+  },
+  {
+   "word": "one",
+   "start": 285.4,
+   "end": 285.54
+  },
+  {
+   "word": "of",
+   "start": 285.54,
+   "end": 285.66
+  },
+  {
+   "word": "the",
+   "start": 285.66,
+   "end": 285.84
+  },
+  {
+   "word": "biggest",
+   "start": 285.84,
+   "end": 286.1
+  },
+  {
+   "word": "things",
+   "start": 286.1,
+   "end": 286.42
+  },
+  {
+   "word": "in",
+   "start": 286.42,
+   "end": 286.7
+  },
+  {
+   "word": "the",
+   "start": 286.7,
+   "end": 286.84
+  },
+  {
+   "word": "water.",
+   "start": 286.84,
+   "end": 287.12
+  },
+  {
+   "word": "Then",
+   "start": 288.58,
+   "end": 288.6
+  },
+  {
+   "word": "the",
+   "start": 288.6,
+   "end": 288.76
+  },
+  {
+   "word": "water",
+   "start": 288.76,
+   "end": 288.94
+  },
+  {
+   "word": "goes",
+   "start": 288.94,
+   "end": 289.2
+  },
+  {
+   "word": "quiet.",
+   "start": 289.2,
+   "end": 289.68
+  },
+  {
+   "word": "Orcas,",
+   "start": 290.66,
+   "end": 290.86
+  },
+  {
+   "word": "the",
+   "start": 291.3,
+   "end": 291.5
+  },
+  {
+   "word": "biggest",
+   "start": 291.5,
+   "end": 291.74
+  },
+  {
+   "word": "males",
+   "start": 291.74,
+   "end": 292.04
+  },
+  {
+   "word": "can",
+   "start": 292.04,
+   "end": 292.24
+  },
+  {
+   "word": "be",
+   "start": 292.24,
+   "end": 292.34
+  },
+  {
+   "word": "around",
+   "start": 292.34,
+   "end": 292.54
+  },
+  {
+   "word": "eight",
+   "start": 292.54,
+   "end": 292.78
+  },
+  {
+   "word": "meters.",
+   "start": 292.78,
+   "end": 293.14
+  },
+  {
+   "word": "Scientists",
+   "start": 293.86,
+   "end": 293.86
+  },
+  {
+   "word": "watch",
+   "start": 293.86,
+   "end": 294.2
+  },
+  {
+   "word": "87",
+   "start": 294.2,
+   "end": 294.78
+  },
+  {
+   "word": "of",
+   "start": 294.78,
+   "end": 295.02
+  },
+  {
+   "word": "their",
+   "start": 295.02,
+   "end": 295.18
+  },
+  {
+   "word": "hunts",
+   "start": 295.18,
+   "end": 295.38
+  },
+  {
+   "word": "in",
+   "start": 295.38,
+   "end": 295.54
+  },
+  {
+   "word": "this",
+   "start": 295.54,
+   "end": 295.7
+  },
+  {
+   "word": "canyon",
+   "start": 295.7,
+   "end": 295.94
+  },
+  {
+   "word": "over",
+   "start": 295.94,
+   "end": 296.2
+  },
+  {
+   "word": "15",
+   "start": 296.2,
+   "end": 296.62
+  },
+  {
+   "word": "years.",
+   "start": 296.62,
+   "end": 297.0
+  },
+  {
+   "word": "Most",
+   "start": 297.36,
+   "end": 297.54
+  },
+  {
+   "word": "of",
+   "start": 297.54,
+   "end": 297.68
+  },
+  {
+   "word": "the",
+   "start": 297.68,
+   "end": 297.78
+  },
+  {
+   "word": "victims",
+   "start": 297.78,
+   "end": 298.04
+  },
+  {
+   "word": "were",
+   "start": 298.04,
+   "end": 298.32
+  },
+  {
+   "word": "sea",
+   "start": 298.32,
+   "end": 298.52
+  },
+  {
+   "word": "lions",
+   "start": 298.52,
+   "end": 298.82
+  },
+  {
+   "word": "and",
+   "start": 298.82,
+   "end": 299.06
+  },
+  {
+   "word": "great",
+   "start": 299.06,
+   "end": 299.32
+  },
+  {
+   "word": "whale",
+   "start": 299.32,
+   "end": 299.54
+  },
+  {
+   "word": "calves.",
+   "start": 299.54,
+   "end": 299.92
+  },
+  {
+   "word": "They",
+   "start": 300.4,
+   "end": 300.6
+  },
+  {
+   "word": "hunt",
+   "start": 300.6,
+   "end": 300.8
+  },
+  {
+   "word": "as",
+   "start": 300.8,
+   "end": 301.08
+  },
+  {
+   "word": "a",
+   "start": 301.08,
+   "end": 301.24
+  },
+  {
+   "word": "team.",
+   "start": 301.24,
+   "end": 301.6
+  },
+  {
+   "word": "Every",
+   "start": 302.68,
+   "end": 302.9
+  },
+  {
+   "word": "great",
+   "start": 302.9,
+   "end": 303.14
+  },
+  {
+   "word": "white",
+   "start": 303.14,
+   "end": 303.36
+  },
+  {
+   "word": "nearby",
+   "start": 303.36,
+   "end": 303.72
+  },
+  {
+   "word": "is",
+   "start": 303.72,
+   "end": 303.98
+  },
+  {
+   "word": "already",
+   "start": 303.98,
+   "end": 304.36
+  },
+  {
+   "word": "leaving.",
+   "start": 304.36,
+   "end": 304.7
+  },
+  {
+   "word": "When",
+   "start": 305.18,
+   "end": 305.28
+  },
+  {
+   "word": "Orcas",
+   "start": 305.28,
+   "end": 305.56
+  },
+  {
+   "word": "visited",
+   "start": 305.56,
+   "end": 305.92
+  },
+  {
+   "word": "the",
+   "start": 305.92,
+   "end": 306.1
+  },
+  {
+   "word": "Farallon",
+   "start": 306.1,
+   "end": 306.48
+  },
+  {
+   "word": "Islands",
+   "start": 306.48,
+   "end": 306.76
+  },
+  {
+   "word": "just",
+   "start": 306.76,
+   "end": 307.06
+  },
+  {
+   "word": "up",
+   "start": 307.06,
+   "end": 307.22
+  },
+  {
+   "word": "the",
+   "start": 307.22,
+   "end": 307.34
+  },
+  {
+   "word": "coast,",
+   "start": 307.34,
+   "end": 307.56
+  },
+  {
+   "word": "tagged",
+   "start": 307.94,
+   "end": 308.14
+  },
+  {
+   "word": "white",
+   "start": 308.14,
+   "end": 308.4
+  },
+  {
+   "word": "sharks",
+   "start": 308.4,
+   "end": 308.64
+  },
+  {
+   "word": "fled",
+   "start": 308.64,
+   "end": 309.06
+  },
+  {
+   "word": "within",
+   "start": 309.06,
+   "end": 309.4
+  },
+  {
+   "word": "minutes",
+   "start": 309.4,
+   "end": 309.78
+  },
+  {
+   "word": "and",
+   "start": 309.78,
+   "end": 310.14
+  },
+  {
+   "word": "didn't",
+   "start": 310.14,
+   "end": 310.34
+  },
+  {
+   "word": "come",
+   "start": 310.34,
+   "end": 310.5
+  },
+  {
+   "word": "back",
+   "start": 310.5,
+   "end": 310.72
+  },
+  {
+   "word": "for",
+   "start": 310.72,
+   "end": 310.84
+  },
+  {
+   "word": "the",
+   "start": 310.84,
+   "end": 310.96
+  },
+  {
+   "word": "rest",
+   "start": 310.96,
+   "end": 311.08
+  },
+  {
+   "word": "of",
+   "start": 311.08,
+   "end": 311.22
+  },
+  {
+   "word": "the",
+   "start": 311.22,
+   "end": 311.32
+  },
+  {
+   "word": "season.",
+   "start": 311.32,
+   "end": 311.56
+  },
+  {
+   "word": "You",
+   "start": 312.18,
+   "end": 312.48
+  },
+  {
+   "word": "don't",
+   "start": 312.48,
+   "end": 312.78
+  },
+  {
+   "word": "leave.",
+   "start": 312.78,
+   "end": 312.96
+  },
+  {
+   "word": "You're",
+   "start": 313.4,
+   "end": 313.66
+  },
+  {
+   "word": "big",
+   "start": 313.66,
+   "end": 313.82
+  },
+  {
+   "word": "now.",
+   "start": 313.82,
+   "end": 314.08
+  },
+  {
+   "word": "You",
+   "start": 314.5,
+   "end": 314.74
+  },
+  {
+   "word": "stay",
+   "start": 314.74,
+   "end": 314.92
+  },
+  {
+   "word": "to",
+   "start": 314.92,
+   "end": 315.1
+  },
+  {
+   "word": "watch.",
+   "start": 315.1,
+   "end": 315.46
+  },
+  {
+   "word": "Honestly,",
+   "start": 316.8,
+   "end": 316.8
+  },
+  {
+   "word": "this",
+   "start": 317.08,
+   "end": 317.26
+  },
+  {
+   "word": "is",
+   "start": 317.26,
+   "end": 317.42
+  },
+  {
+   "word": "the",
+   "start": 317.42,
+   "end": 317.58
+  },
+  {
+   "word": "part",
+   "start": 317.58,
+   "end": 317.78
+  },
+  {
+   "word": "I'd",
+   "start": 317.78,
+   "end": 318.1
+  },
+  {
+   "word": "watch",
+   "start": 318.1,
+   "end": 318.28
+  },
+  {
+   "word": "through",
+   "start": 318.28,
+   "end": 318.46
+  },
+  {
+   "word": "my",
+   "start": 318.46,
+   "end": 318.6
+  },
+  {
+   "word": "fingers.",
+   "start": 318.6,
+   "end": 318.92
+  },
+  {
+   "word": "A",
+   "start": 320.08,
+   "end": 320.08
+  },
+  {
+   "word": "tail",
+   "start": 320.08,
+   "end": 320.34
+  },
+  {
+   "word": "slams",
+   "start": 320.34,
+   "end": 320.78
+  },
+  {
+   "word": "into",
+   "start": 320.78,
+   "end": 321.0
+  },
+  {
+   "word": "your",
+   "start": 321.0,
+   "end": 321.2
+  },
+  {
+   "word": "side,",
+   "start": 321.2,
+   "end": 321.5
+  },
+  {
+   "word": "then",
+   "start": 321.8,
+   "end": 322.02
+  },
+  {
+   "word": "another.",
+   "start": 322.02,
+   "end": 322.34
+  },
+  {
+   "word": "You've",
+   "start": 323.04,
+   "end": 323.22
+  },
+  {
+   "word": "never",
+   "start": 323.22,
+   "end": 323.34
+  },
+  {
+   "word": "been",
+   "start": 323.34,
+   "end": 323.5
+  },
+  {
+   "word": "hit",
+   "start": 323.5,
+   "end": 323.7
+  },
+  {
+   "word": "by",
+   "start": 323.7,
+   "end": 323.9
+  },
+  {
+   "word": "something",
+   "start": 323.9,
+   "end": 324.16
+  },
+  {
+   "word": "that",
+   "start": 324.16,
+   "end": 324.34
+  },
+  {
+   "word": "planned",
+   "start": 324.34,
+   "end": 324.62
+  },
+  {
+   "word": "it.",
+   "start": 324.62,
+   "end": 324.9
+  },
+  {
+   "word": "You",
+   "start": 325.34,
+   "end": 325.58
+  },
+  {
+   "word": "run.",
+   "start": 325.58,
+   "end": 325.82
+  },
+  {
+   "word": "They",
+   "start": 326.5,
+   "end": 326.66
+  },
+  {
+   "word": "let",
+   "start": 326.66,
+   "end": 326.8
+  },
+  {
+   "word": "you.",
+   "start": 326.8,
+   "end": 327.18
+  },
+  {
+   "word": "Lesson",
+   "start": 327.9,
+   "end": 328.12
+  },
+  {
+   "word": "three,",
+   "start": 328.12,
+   "end": 328.38
+  },
+  {
+   "word": "when",
+   "start": 328.86,
+   "end": 328.94
+  },
+  {
+   "word": "the",
+   "start": 328.94,
+   "end": 329.08
+  },
+  {
+   "word": "Orcas",
+   "start": 329.08,
+   "end": 329.4
+  },
+  {
+   "word": "come,",
+   "start": 329.4,
+   "end": 329.66
+  },
+  {
+   "word": "leave.",
+   "start": 329.98,
+   "end": 330.28
+  },
+  {
+   "word": "A",
+   "start": 331.32,
+   "end": 331.52
+  },
+  {
+   "word": "whale",
+   "start": 331.52,
+   "end": 331.68
+  },
+  {
+   "word": "watching",
+   "start": 331.68,
+   "end": 331.96
+  },
+  {
+   "word": "boat",
+   "start": 331.96,
+   "end": 332.16
+  },
+  {
+   "word": "out",
+   "start": 332.16,
+   "end": 332.3
+  },
+  {
+   "word": "of",
+   "start": 332.3,
+   "end": 332.5
+  },
+  {
+   "word": "Moss",
+   "start": 332.5,
+   "end": 332.6
+  },
+  {
+   "word": "Landing",
+   "start": 332.6,
+   "end": 332.9
+  },
+  {
+   "word": "saw",
+   "start": 332.9,
+   "end": 333.18
+  },
+  {
+   "word": "everything.",
+   "start": 333.18,
+   "end": 333.7
+  },
+  {
+   "word": "30",
+   "start": 334.22,
+   "end": 334.32
+  },
+  {
+   "word": "people,",
+   "start": 334.32,
+   "end": 334.64
+  },
+  {
+   "word": "30",
+   "start": 334.98,
+   "end": 335.16
+  },
+  {
+   "word": "foams.",
+   "start": 335.16,
+   "end": 335.54
+  },
+  {
+   "word": "The",
+   "start": 336.0,
+   "end": 336.18
+  },
+  {
+   "word": "last",
+   "start": 336.18,
+   "end": 336.32
+  },
+  {
+   "word": "time",
+   "start": 336.32,
+   "end": 336.5
+  },
+  {
+   "word": "a",
+   "start": 336.5,
+   "end": 336.6
+  },
+  {
+   "word": "video",
+   "start": 336.6,
+   "end": 336.76
+  },
+  {
+   "word": "from",
+   "start": 336.76,
+   "end": 336.98
+  },
+  {
+   "word": "these",
+   "start": 336.98,
+   "end": 337.12
+  },
+  {
+   "word": "waters",
+   "start": 337.12,
+   "end": 337.36
+  },
+  {
+   "word": "went",
+   "start": 337.36,
+   "end": 337.58
+  },
+  {
+   "word": "viral,",
+   "start": 337.58,
+   "end": 337.94
+  },
+  {
+   "word": "it",
+   "start": 338.1,
+   "end": 338.22
+  },
+  {
+   "word": "was",
+   "start": 338.22,
+   "end": 338.32
+  },
+  {
+   "word": "2015",
+   "start": 338.32,
+   "end": 338.74
+  },
+  {
+   "word": "and",
+   "start": 338.74,
+   "end": 339.14
+  },
+  {
+   "word": "a",
+   "start": 339.14,
+   "end": 339.26
+  },
+  {
+   "word": "humpback",
+   "start": 339.26,
+   "end": 339.56
+  },
+  {
+   "word": "landed",
+   "start": 339.56,
+   "end": 339.86
+  },
+  {
+   "word": "on",
+   "start": 339.86,
+   "end": 340.08
+  },
+  {
+   "word": "two",
+   "start": 340.08,
+   "end": 340.3
+  },
+  {
+   "word": "kayakers.",
+   "start": 340.3,
+   "end": 340.74
+  },
+  {
+   "word": "They",
+   "start": 341.1,
+   "end": 341.24
+  },
+  {
+   "word": "were",
+   "start": 341.24,
+   "end": 341.32
+  },
+  {
+   "word": "fine.",
+   "start": 341.32,
+   "end": 341.56
+  },
+  {
+   "word": "That",
+   "start": 341.56,
+   "end": 342.18
+  },
+  {
+   "word": "video",
+   "start": 342.18,
+   "end": 342.42
+  },
+  {
+   "word": "passed",
+   "start": 342.42,
+   "end": 342.74
+  },
+  {
+   "word": "600",
+   "start": 342.74,
+   "end": 343.2
+  },
+  {
+   "word": ",000",
+   "start": 343.2,
+   "end": 343.72
+  },
+  {
+   "word": "views",
+   "start": 343.72,
+   "end": 343.94
+  },
+  {
+   "word": "within",
+   "start": 343.94,
+   "end": 344.24
+  },
+  {
+   "word": "days.",
+   "start": 344.24,
+   "end": 344.64
+  },
+  {
+   "word": "Yours",
+   "start": 345.44,
+   "end": 345.8
+  },
+  {
+   "word": "does",
+   "start": 345.8,
+   "end": 346.08
+  },
+  {
+   "word": "better.",
+   "start": 346.08,
+   "end": 346.4
+  },
+  {
+   "word": "The",
+   "start": 347.36,
+   "end": 347.36
+  },
+  {
+   "word": "comments",
+   "start": 347.36,
+   "end": 347.64
+  },
+  {
+   "word": "are",
+   "start": 347.64,
+   "end": 347.86
+  },
+  {
+   "word": "less",
+   "start": 347.86,
+   "end": 348.04
+  },
+  {
+   "word": "impressed,",
+   "start": 348.04,
+   "end": 348.42
+  },
+  {
+   "word": "fake.",
+   "start": 348.74,
+   "end": 349.04
+  },
+  {
+   "word": "It's",
+   "start": 349.62,
+   "end": 349.72
+  },
+  {
+   "word": "a",
+   "start": 349.72,
+   "end": 349.78
+  },
+  {
+   "word": "basking",
+   "start": 349.78,
+   "end": 350.08
+  },
+  {
+   "word": "shark.",
+   "start": 350.08,
+   "end": 350.36
+  },
+  {
+   "word": "AI,",
+   "start": 350.7,
+   "end": 350.9
+  },
+  {
+   "word": "look",
+   "start": 351.14,
+   "end": 351.16
+  },
+  {
+   "word": "at",
+   "start": 351.16,
+   "end": 351.26
+  },
+  {
+   "word": "the",
+   "start": 351.26,
+   "end": 351.36
+  },
+  {
+   "word": "fins.",
+   "start": 351.36,
+   "end": 351.56
+  },
+  {
+   "word": "Then",
+   "start": 352.46,
+   "end": 352.62
+  },
+  {
+   "word": "a",
+   "start": 352.62,
+   "end": 352.92
+  },
+  {
+   "word": "news",
+   "start": 352.92,
+   "end": 353.14
+  },
+  {
+   "word": "helicopter",
+   "start": 353.14,
+   "end": 353.5
+  },
+  {
+   "word": "finds",
+   "start": 353.5,
+   "end": 353.86
+  },
+  {
+   "word": "you,",
+   "start": 353.86,
+   "end": 354.12
+  },
+  {
+   "word": "live.",
+   "start": 354.22,
+   "end": 354.58
+  },
+  {
+   "word": "Lesson",
+   "start": 355.6,
+   "end": 355.74
+  },
+  {
+   "word": "four,",
+   "start": 355.74,
+   "end": 356.0
+  },
+  {
+   "word": "everything",
+   "start": 356.46,
+   "end": 356.74
+  },
+  {
+   "word": "with",
+   "start": 356.74,
+   "end": 356.98
+  },
+  {
+   "word": "an",
+   "start": 356.98,
+   "end": 357.14
+  },
+  {
+   "word": "engine",
+   "start": 357.14,
+   "end": 357.4
+  },
+  {
+   "word": "has",
+   "start": 357.4,
+   "end": 357.64
+  },
+  {
+   "word": "a",
+   "start": 357.64,
+   "end": 357.8
+  },
+  {
+   "word": "camera.",
+   "start": 357.8,
+   "end": 358.14
+  },
+  {
+   "word": "And",
+   "start": 358.98,
+   "end": 359.1
+  },
+  {
+   "word": "here's",
+   "start": 359.1,
+   "end": 359.42
+  },
+  {
+   "word": "what",
+   "start": 359.42,
+   "end": 359.58
+  },
+  {
+   "word": "nobody",
+   "start": 359.58,
+   "end": 359.9
+  },
+  {
+   "word": "points",
+   "start": 359.9,
+   "end": 360.24
+  },
+  {
+   "word": "out.",
+   "start": 360.24,
+   "end": 360.52
+  },
+  {
+   "word": "In",
+   "start": 361.04,
+   "end": 361.24
+  },
+  {
+   "word": "every",
+   "start": 361.24,
+   "end": 361.6
+  },
+  {
+   "word": "one",
+   "start": 361.6,
+   "end": 361.78
+  },
+  {
+   "word": "of",
+   "start": 361.78,
+   "end": 361.9
+  },
+  {
+   "word": "those",
+   "start": 361.9,
+   "end": 362.04
+  },
+  {
+   "word": "videos,",
+   "start": 362.04,
+   "end": 362.4
+  },
+  {
+   "word": "you",
+   "start": 362.68,
+   "end": 362.84
+  },
+  {
+   "word": "never",
+   "start": 362.84,
+   "end": 363.12
+  },
+  {
+   "word": "touch",
+   "start": 363.12,
+   "end": 363.36
+  },
+  {
+   "word": "a",
+   "start": 363.36,
+   "end": 363.52
+  },
+  {
+   "word": "kayak.",
+   "start": 363.52,
+   "end": 363.86
+  },
+  {
+   "word": "Lesson",
+   "start": 364.44,
+   "end": 364.64
+  },
+  {
+   "word": "two,",
+   "start": 364.64,
+   "end": 364.8
+  },
+  {
+   "word": "plastic",
+   "start": 365.46,
+   "end": 365.72
+  },
+  {
+   "word": "isn't",
+   "start": 365.72,
+   "end": 366.14
+  },
+  {
+   "word": "food.",
+   "start": 366.14,
+   "end": 366.4
+  },
+  {
+   "word": "Now",
+   "start": 367.3,
+   "end": 367.6
+  },
+  {
+   "word": "Monterey",
+   "start": 367.6,
+   "end": 368.02
+  },
+  {
+   "word": "has",
+   "start": 368.02,
+   "end": 368.3
+  },
+  {
+   "word": "to",
+   "start": 368.3,
+   "end": 368.44
+  },
+  {
+   "word": "decide",
+   "start": 368.44,
+   "end": 368.76
+  },
+  {
+   "word": "what",
+   "start": 368.76,
+   "end": 369.0
+  },
+  {
+   "word": "to",
+   "start": 369.0,
+   "end": 369.16
+  },
+  {
+   "word": "do",
+   "start": 369.16,
+   "end": 369.32
+  },
+  {
+   "word": "with",
+   "start": 369.32,
+   "end": 369.46
+  },
+  {
+   "word": "you.",
+   "start": 369.46,
+   "end": 369.66
+  },
+  {
+   "word": "Option",
+   "start": 370.28,
+   "end": 370.54
+  },
+  {
+   "word": "one,",
+   "start": 370.54,
+   "end": 370.84
+  },
+  {
+   "word": "the",
+   "start": 371.26,
+   "end": 371.44
+  },
+  {
+   "word": "aquarium.",
+   "start": 371.44,
+   "end": 371.8
+  },
+  {
+   "word": "It",
+   "start": 372.32,
+   "end": 372.48
+  },
+  {
+   "word": "has",
+   "start": 372.48,
+   "end": 372.66
+  },
+  {
+   "word": "done",
+   "start": 372.66,
+   "end": 372.86
+  },
+  {
+   "word": "this",
+   "start": 372.86,
+   "end": 373.0
+  },
+  {
+   "word": "before.",
+   "start": 373.0,
+   "end": 373.36
+  },
+  {
+   "word": "In",
+   "start": 374.02,
+   "end": 374.1
+  },
+  {
+   "word": "2004,",
+   "start": 374.1,
+   "end": 374.6
+  },
+  {
+   "word": "it",
+   "start": 374.94,
+   "end": 375.02
+  },
+  {
+   "word": "kept",
+   "start": 375.02,
+   "end": 375.16
+  },
+  {
+   "word": "the",
+   "start": 375.16,
+   "end": 375.3
+  },
+  {
+   "word": "young",
+   "start": 375.3,
+   "end": 375.46
+  },
+  {
+   "word": "great",
+   "start": 375.46,
+   "end": 375.68
+  },
+  {
+   "word": "white",
+   "start": 375.68,
+   "end": 375.84
+  },
+  {
+   "word": "on",
+   "start": 375.84,
+   "end": 375.98
+  },
+  {
+   "word": "display",
+   "start": 375.98,
+   "end": 376.26
+  },
+  {
+   "word": "for",
+   "start": 376.26,
+   "end": 376.46
+  },
+  {
+   "word": "198",
+   "start": 376.46,
+   "end": 377.08
+  },
+  {
+   "word": "days,",
+   "start": 377.08,
+   "end": 377.7
+  },
+  {
+   "word": "a",
+   "start": 377.94,
+   "end": 378.08
+  },
+  {
+   "word": "world",
+   "start": 378.08,
+   "end": 378.24
+  },
+  {
+   "word": "record.",
+   "start": 378.24,
+   "end": 378.56
+  },
+  {
+   "word": "Then",
+   "start": 379.1,
+   "end": 379.28
+  },
+  {
+   "word": "it",
+   "start": 379.28,
+   "end": 379.62
+  },
+  {
+   "word": "let",
+   "start": 379.62,
+   "end": 379.78
+  },
+  {
+   "word": "her",
+   "start": 379.78,
+   "end": 379.96
+  },
+  {
+   "word": "go.",
+   "start": 379.96,
+   "end": 380.26
+  },
+  {
+   "word": "She'd",
+   "start": 381.22,
+   "end": 381.5
+  },
+  {
+   "word": "grown",
+   "start": 381.5,
+   "end": 381.66
+  },
+  {
+   "word": "too",
+   "start": 381.66,
+   "end": 381.96
+  },
+  {
+   "word": "big",
+   "start": 381.96,
+   "end": 382.32
+  },
+  {
+   "word": "and",
+   "start": 382.32,
+   "end": 382.78
+  },
+  {
+   "word": "she'd",
+   "start": 382.78,
+   "end": 383.08
+  },
+  {
+   "word": "started",
+   "start": 383.08,
+   "end": 383.36
+  },
+  {
+   "word": "eating",
+   "start": 383.36,
+   "end": 383.74
+  },
+  {
+   "word": "her",
+   "start": 383.74,
+   "end": 383.96
+  },
+  {
+   "word": "tank",
+   "start": 383.96,
+   "end": 384.2
+  },
+  {
+   "word": "mates.",
+   "start": 384.2,
+   "end": 384.46
+  },
+  {
+   "word": "You",
+   "start": 385.08,
+   "end": 385.22
+  },
+  {
+   "word": "wouldn't",
+   "start": 385.22,
+   "end": 385.48
+  },
+  {
+   "word": "last",
+   "start": 385.48,
+   "end": 385.72
+  },
+  {
+   "word": "that",
+   "start": 385.72,
+   "end": 386.02
+  },
+  {
+   "word": "long.",
+   "start": 386.02,
+   "end": 386.36
+  },
+  {
+   "word": "Lesson",
+   "start": 386.92,
+   "end": 387.12
+  },
+  {
+   "word": "one,",
+   "start": 387.12,
+   "end": 387.38
+  },
+  {
+   "word": "a",
+   "start": 387.84,
+   "end": 387.94
+  },
+  {
+   "word": "tank",
+   "start": 387.94,
+   "end": 388.22
+  },
+  {
+   "word": "is",
+   "start": 388.22,
+   "end": 388.52
+  },
+  {
+   "word": "just",
+   "start": 388.52,
+   "end": 388.68
+  },
+  {
+   "word": "an",
+   "start": 388.68,
+   "end": 388.8
+  },
+  {
+   "word": "expensive",
+   "start": 388.8,
+   "end": 389.24
+  },
+  {
+   "word": "way",
+   "start": 389.24,
+   "end": 389.58
+  },
+  {
+   "word": "to",
+   "start": 389.58,
+   "end": 389.84
+  },
+  {
+   "word": "stop",
+   "start": 389.84,
+   "end": 390.1
+  },
+  {
+   "word": "moving.",
+   "start": 390.1,
+   "end": 390.5
+  },
+  {
+   "word": "Option",
+   "start": 391.5,
+   "end": 391.64
+  },
+  {
+   "word": "two,",
+   "start": 391.64,
+   "end": 391.94
+  },
+  {
+   "word": "catch",
+   "start": 392.32,
+   "end": 392.6
+  },
+  {
+   "word": "you",
+   "start": 392.6,
+   "end": 392.8
+  },
+  {
+   "word": "and",
+   "start": 392.8,
+   "end": 393.0
+  },
+  {
+   "word": "move",
+   "start": 393.0,
+   "end": 393.2
+  },
+  {
+   "word": "you.",
+   "start": 393.2,
+   "end": 393.56
+  },
+  {
+   "word": "Move",
+   "start": 393.96,
+   "end": 394.18
+  },
+  {
+   "word": "you",
+   "start": 394.18,
+   "end": 394.36
+  },
+  {
+   "word": "where",
+   "start": 394.36,
+   "end": 394.62
+  },
+  {
+   "word": "exactly?",
+   "start": 394.62,
+   "end": 395.1
+  },
+  {
+   "word": "Nobody",
+   "start": 395.76,
+   "end": 396.02
+  },
+  {
+   "word": "else",
+   "start": 396.02,
+   "end": 396.28
+  },
+  {
+   "word": "is",
+   "start": 396.28,
+   "end": 396.44
+  },
+  {
+   "word": "asking",
+   "start": 396.44,
+   "end": 396.78
+  },
+  {
+   "word": "for",
+   "start": 396.78,
+   "end": 397.0
+  },
+  {
+   "word": "a",
+   "start": 397.0,
+   "end": 397.12
+  },
+  {
+   "word": "shark",
+   "start": 397.12,
+   "end": 397.32
+  },
+  {
+   "word": "the",
+   "start": 397.32,
+   "end": 397.48
+  },
+  {
+   "word": "size",
+   "start": 397.48,
+   "end": 397.7
+  },
+  {
+   "word": "of",
+   "start": 397.7,
+   "end": 397.8
+  },
+  {
+   "word": "a",
+   "start": 397.8,
+   "end": 397.92
+  },
+  {
+   "word": "kayak.",
+   "start": 397.92,
+   "end": 398.26
+  },
+  {
+   "word": "Option",
+   "start": 398.98,
+   "end": 399.26
+  },
+  {
+   "word": "three,",
+   "start": 399.26,
+   "end": 399.7
+  },
+  {
+   "word": "leave",
+   "start": 400.22,
+   "end": 400.32
+  },
+  {
+   "word": "you",
+   "start": 400.32,
+   "end": 400.54
+  },
+  {
+   "word": "alone.",
+   "start": 400.54,
+   "end": 400.86
+  },
+  {
+   "word": "You're",
+   "start": 401.88,
+   "end": 401.96
+  },
+  {
+   "word": "inside",
+   "start": 401.96,
+   "end": 402.26
+  },
+  {
+   "word": "the",
+   "start": 402.26,
+   "end": 402.44
+  },
+  {
+   "word": "Monterey",
+   "start": 402.44,
+   "end": 402.76
+  },
+  {
+   "word": "Bay",
+   "start": 402.76,
+   "end": 402.94
+  },
+  {
+   "word": "National",
+   "start": 402.94,
+   "end": 403.3
+  },
+  {
+   "word": "Marine",
+   "start": 403.3,
+   "end": 403.66
+  },
+  {
+   "word": "Sanctuary,",
+   "start": 403.66,
+   "end": 404.14
+  },
+  {
+   "word": "one",
+   "start": 404.64,
+   "end": 404.72
+  },
+  {
+   "word": "of",
+   "start": 404.72,
+   "end": 404.82
+  },
+  {
+   "word": "the",
+   "start": 404.82,
+   "end": 404.94
+  },
+  {
+   "word": "biggest",
+   "start": 404.94,
+   "end": 405.22
+  },
+  {
+   "word": "in",
+   "start": 405.22,
+   "end": 405.38
+  },
+  {
+   "word": "the",
+   "start": 405.38,
+   "end": 405.44
+  },
+  {
+   "word": "United",
+   "start": 405.44,
+   "end": 405.62
+  },
+  {
+   "word": "States.",
+   "start": 405.62,
+   "end": 406.02
+  },
+  {
+   "word": "It's",
+   "start": 406.56,
+   "end": 406.66
+  },
+  {
+   "word": "larger",
+   "start": 406.66,
+   "end": 406.9
+  },
+  {
+   "word": "than",
+   "start": 406.9,
+   "end": 407.1
+  },
+  {
+   "word": "the",
+   "start": 407.1,
+   "end": 407.24
+  },
+  {
+   "word": "whole",
+   "start": 407.24,
+   "end": 407.42
+  },
+  {
+   "word": "state",
+   "start": 407.42,
+   "end": 407.66
+  },
+  {
+   "word": "of",
+   "start": 407.66,
+   "end": 407.8
+  },
+  {
+   "word": "Connecticut.",
+   "start": 407.8,
+   "end": 408.14
+  },
+  {
+   "word": "Then",
+   "start": 409.02,
+   "end": 409.18
+  },
+  {
+   "word": "a",
+   "start": 409.18,
+   "end": 409.44
+  },
+  {
+   "word": "kid",
+   "start": 409.44,
+   "end": 409.68
+  },
+  {
+   "word": "on",
+   "start": 409.68,
+   "end": 409.84
+  },
+  {
+   "word": "the",
+   "start": 409.84,
+   "end": 409.96
+  },
+  {
+   "word": "beach",
+   "start": 409.96,
+   "end": 410.18
+  },
+  {
+   "word": "finds",
+   "start": 410.18,
+   "end": 410.54
+  },
+  {
+   "word": "something",
+   "start": 410.54,
+   "end": 410.9
+  },
+  {
+   "word": "in",
+   "start": 410.9,
+   "end": 411.06
+  },
+  {
+   "word": "the",
+   "start": 411.06,
+   "end": 411.18
+  },
+  {
+   "word": "sand,",
+   "start": 411.18,
+   "end": 411.48
+  },
+  {
+   "word": "a",
+   "start": 412.06,
+   "end": 412.18
+  },
+  {
+   "word": "tooth,",
+   "start": 412.18,
+   "end": 412.58
+  },
+  {
+   "word": "triangle",
+   "start": 413.08,
+   "end": 413.56
+  },
+  {
+   "word": "shaped,",
+   "start": 413.56,
+   "end": 413.92
+  },
+  {
+   "word": "bigger",
+   "start": 414.36,
+   "end": 414.64
+  },
+  {
+   "word": "than",
+   "start": 414.64,
+   "end": 414.86
+  },
+  {
+   "word": "her",
+   "start": 414.86,
+   "end": 415.08
+  },
+  {
+   "word": "hand,",
+   "start": 415.08,
+   "end": 415.58
+  },
+  {
+   "word": "and",
+   "start": 415.88,
+   "end": 416.34
+  },
+  {
+   "word": "it's",
+   "start": 416.34,
+   "end": 416.56
+  },
+  {
+   "word": "white.",
+   "start": 416.56,
+   "end": 416.9
+  },
+  {
+   "word": "Fossil",
+   "start": 418.08,
+   "end": 418.3
+  },
+  {
+   "word": "megalodon",
+   "start": 418.3,
+   "end": 418.7
+  },
+  {
+   "word": "teeth",
+   "start": 418.7,
+   "end": 419.0
+  },
+  {
+   "word": "are",
+   "start": 419.0,
+   "end": 419.24
+  },
+  {
+   "word": "gray",
+   "start": 419.24,
+   "end": 419.54
+  },
+  {
+   "word": "or",
+   "start": 419.54,
+   "end": 419.76
+  },
+  {
+   "word": "black",
+   "start": 419.76,
+   "end": 420.08
+  },
+  {
+   "word": "because",
+   "start": 420.08,
+   "end": 420.6
+  },
+  {
+   "word": "minerals",
+   "start": 420.6,
+   "end": 420.92
+  },
+  {
+   "word": "slowly",
+   "start": 420.92,
+   "end": 421.32
+  },
+  {
+   "word": "replace",
+   "start": 421.32,
+   "end": 421.72
+  },
+  {
+   "word": "them.",
+   "start": 421.72,
+   "end": 422.0
+  },
+  {
+   "word": "A",
+   "start": 422.42,
+   "end": 422.6
+  },
+  {
+   "word": "white",
+   "start": 422.6,
+   "end": 422.8
+  },
+  {
+   "word": "one",
+   "start": 422.8,
+   "end": 423.04
+  },
+  {
+   "word": "is",
+   "start": 423.04,
+   "end": 423.4
+  },
+  {
+   "word": "fresh.",
+   "start": 423.4,
+   "end": 423.84
+  },
+  {
+   "word": "Scientists,",
+   "start": 425.16,
+   "end": 425.16
+  },
+  {
+   "word": "the",
+   "start": 425.5,
+   "end": 425.52
+  },
+  {
+   "word": "same",
+   "start": 425.52,
+   "end": 425.7
+  },
+  {
+   "word": "people",
+   "start": 425.7,
+   "end": 425.9
+  },
+  {
+   "word": "who",
+   "start": 425.9,
+   "end": 426.04
+  },
+  {
+   "word": "tag",
+   "start": 426.04,
+   "end": 426.26
+  },
+  {
+   "word": "great",
+   "start": 426.26,
+   "end": 426.5
+  },
+  {
+   "word": "whites",
+   "start": 426.5,
+   "end": 426.7
+  },
+  {
+   "word": "in",
+   "start": 426.7,
+   "end": 426.88
+  },
+  {
+   "word": "this",
+   "start": 426.88,
+   "end": 426.98
+  },
+  {
+   "word": "bay",
+   "start": 426.98,
+   "end": 427.2
+  },
+  {
+   "word": "compare",
+   "start": 427.2,
+   "end": 427.86
+  },
+  {
+   "word": "it",
+   "start": 427.86,
+   "end": 428.06
+  },
+  {
+   "word": "with",
+   "start": 428.06,
+   "end": 428.2
+  },
+  {
+   "word": "teeth",
+   "start": 428.2,
+   "end": 428.4
+  },
+  {
+   "word": "from",
+   "start": 428.4,
+   "end": 428.6
+  },
+  {
+   "word": "inland.",
+   "start": 428.6,
+   "end": 428.94
+  },
+  {
+   "word": "Near",
+   "start": 429.78,
+   "end": 429.94
+  },
+  {
+   "word": "Bakersfield,",
+   "start": 429.94,
+   "end": 430.42
+  },
+  {
+   "word": "there's",
+   "start": 430.72,
+   "end": 430.9
+  },
+  {
+   "word": "a",
+   "start": 430.9,
+   "end": 431.02
+  },
+  {
+   "word": "layer",
+   "start": 431.02,
+   "end": 431.16
+  },
+  {
+   "word": "of",
+   "start": 431.16,
+   "end": 431.36
+  },
+  {
+   "word": "bones",
+   "start": 431.36,
+   "end": 431.66
+  },
+  {
+   "word": "called",
+   "start": 431.66,
+   "end": 431.92
+  },
+  {
+   "word": "shark",
+   "start": 431.92,
+   "end": 432.2
+  },
+  {
+   "word": "tooth",
+   "start": 432.2,
+   "end": 432.38
+  },
+  {
+   "word": "heel.",
+   "start": 432.38,
+   "end": 432.62
+  },
+  {
+   "word": "It's",
+   "start": 433.12,
+   "end": 433.36
+  },
+  {
+   "word": "about",
+   "start": 433.36,
+   "end": 433.54
+  },
+  {
+   "word": "15",
+   "start": 433.54,
+   "end": 433.94
+  },
+  {
+   "word": "million",
+   "start": 433.94,
+   "end": 434.16
+  },
+  {
+   "word": "years",
+   "start": 434.16,
+   "end": 434.46
+  },
+  {
+   "word": "old",
+   "start": 434.46,
+   "end": 434.76
+  },
+  {
+   "word": "from",
+   "start": 434.76,
+   "end": 435.24
+  },
+  {
+   "word": "when",
+   "start": 435.24,
+   "end": 435.4
+  },
+  {
+   "word": "that",
+   "start": 435.4,
+   "end": 435.52
+  },
+  {
+   "word": "valley",
+   "start": 435.52,
+   "end": 435.8
+  },
+  {
+   "word": "was",
+   "start": 435.8,
+   "end": 435.98
+  },
+  {
+   "word": "sea.",
+   "start": 435.98,
+   "end": 436.24
+  },
+  {
+   "word": "Megalodon",
+   "start": 437.08,
+   "end": 437.42
+  },
+  {
+   "word": "teeth",
+   "start": 437.42,
+   "end": 437.62
+  },
+  {
+   "word": "are",
+   "start": 437.62,
+   "end": 437.84
+  },
+  {
+   "word": "common",
+   "start": 437.84,
+   "end": 438.18
+  },
+  {
+   "word": "in",
+   "start": 438.18,
+   "end": 438.36
+  },
+  {
+   "word": "it.",
+   "start": 438.36,
+   "end": 438.8
+  },
+  {
+   "word": "Sharks",
+   "start": 439.38,
+   "end": 439.38
+  },
+  {
+   "word": "drop",
+   "start": 439.38,
+   "end": 439.66
+  },
+  {
+   "word": "teeth",
+   "start": 439.66,
+   "end": 439.88
+  },
+  {
+   "word": "their",
+   "start": 439.88,
+   "end": 440.06
+  },
+  {
+   "word": "whole",
+   "start": 440.06,
+   "end": 440.24
+  },
+  {
+   "word": "lives",
+   "start": 440.24,
+   "end": 440.54
+  },
+  {
+   "word": "so",
+   "start": 440.54,
+   "end": 441.08
+  },
+  {
+   "word": "one",
+   "start": 441.08,
+   "end": 441.34
+  },
+  {
+   "word": "shark",
+   "start": 441.34,
+   "end": 441.54
+  },
+  {
+   "word": "can",
+   "start": 441.54,
+   "end": 441.72
+  },
+  {
+   "word": "leave",
+   "start": 441.72,
+   "end": 441.9
+  },
+  {
+   "word": "thousands",
+   "start": 441.9,
+   "end": 442.28
+  },
+  {
+   "word": "behind,",
+   "start": 442.28,
+   "end": 442.72
+  },
+  {
+   "word": "including",
+   "start": 443.26,
+   "end": 443.62
+  },
+  {
+   "word": "you.",
+   "start": 443.62,
+   "end": 444.16
+  },
+  {
+   "word": "Same",
+   "start": 445.1,
+   "end": 445.3
+  },
+  {
+   "word": "shape,",
+   "start": 445.3,
+   "end": 445.6
+  },
+  {
+   "word": "same",
+   "start": 446.04,
+   "end": 446.2
+  },
+  {
+   "word": "sawtooth",
+   "start": 446.2,
+   "end": 446.7
+  },
+  {
+   "word": "edges,",
+   "start": 446.7,
+   "end": 447.06
+  },
+  {
+   "word": "different",
+   "start": 447.5,
+   "end": 447.78
+  },
+  {
+   "word": "color.",
+   "start": 447.78,
+   "end": 448.12
+  },
+  {
+   "word": "So",
+   "start": 449.14,
+   "end": 449.2
+  },
+  {
+   "word": "Monterey",
+   "start": 449.2,
+   "end": 449.5
+  },
+  {
+   "word": "picks",
+   "start": 449.5,
+   "end": 449.78
+  },
+  {
+   "word": "option",
+   "start": 449.78,
+   "end": 450.08
+  },
+  {
+   "word": "three",
+   "start": 450.08,
+   "end": 450.48
+  },
+  {
+   "word": "with",
+   "start": 450.48,
+   "end": 451.16
+  },
+  {
+   "word": "one",
+   "start": 451.16,
+   "end": 451.4
+  },
+  {
+   "word": "condition.",
+   "start": 451.4,
+   "end": 451.7
+  },
+  {
+   "word": "You",
+   "start": 452.12,
+   "end": 452.36
+  },
+  {
+   "word": "get",
+   "start": 452.36,
+   "end": 452.48
+  },
+  {
+   "word": "a",
+   "start": 452.48,
+   "end": 452.7
+  },
+  {
+   "word": "tag.",
+   "start": 452.7,
+   "end": 452.82
+  },
+  {
+   "word": "You're",
+   "start": 453.58,
+   "end": 454.1
+  },
+  {
+   "word": "25,",
+   "start": 454.1,
+   "end": 454.54
+  },
+  {
+   "word": "about",
+   "start": 455.04,
+   "end": 455.32
+  },
+  {
+   "word": "six",
+   "start": 455.32,
+   "end": 455.68
+  },
+  {
+   "word": "meters,",
+   "start": 455.68,
+   "end": 456.0
+  },
+  {
+   "word": "one",
+   "start": 456.5,
+   "end": 456.58
+  },
+  {
+   "word": "and",
+   "start": 456.58,
+   "end": 456.7
+  },
+  {
+   "word": "a",
+   "start": 456.7,
+   "end": 456.8
+  },
+  {
+   "word": "half",
+   "start": 456.8,
+   "end": 456.94
+  },
+  {
+   "word": "kayaks,",
+   "start": 456.94,
+   "end": 457.46
+  },
+  {
+   "word": "as",
+   "start": 457.88,
+   "end": 458.16
+  },
+  {
+   "word": "big",
+   "start": 458.16,
+   "end": 458.42
+  },
+  {
+   "word": "as",
+   "start": 458.42,
+   "end": 458.58
+  },
+  {
+   "word": "the",
+   "start": 458.58,
+   "end": 458.72
+  },
+  {
+   "word": "biggest",
+   "start": 458.72,
+   "end": 458.98
+  },
+  {
+   "word": "great",
+   "start": 458.98,
+   "end": 459.22
+  },
+  {
+   "word": "whites",
+   "start": 459.22,
+   "end": 459.48
+  },
+  {
+   "word": "ever",
+   "start": 459.48,
+   "end": 459.76
+  },
+  {
+   "word": "measured.",
+   "start": 459.76,
+   "end": 460.18
+  },
+  {
+   "word": "At",
+   "start": 461.16,
+   "end": 461.28
+  },
+  {
+   "word": "Año",
+   "start": 461.28,
+   "end": 461.54
+  },
+  {
+   "word": "Nuevo,",
+   "start": 461.54,
+   "end": 461.86
+  },
+  {
+   "word": "you",
+   "start": 462.14,
+   "end": 462.28
+  },
+  {
+   "word": "meet",
+   "start": 462.28,
+   "end": 462.4
+  },
+  {
+   "word": "an",
+   "start": 462.4,
+   "end": 462.54
+  },
+  {
+   "word": "old",
+   "start": 462.54,
+   "end": 462.78
+  },
+  {
+   "word": "shark.",
+   "start": 462.78,
+   "end": 463.02
+  },
+  {
+   "word": "It's",
+   "start": 463.48,
+   "end": 463.66
+  },
+  {
+   "word": "the",
+   "start": 463.66,
+   "end": 463.78
+  },
+  {
+   "word": "one",
+   "start": 463.78,
+   "end": 463.88
+  },
+  {
+   "word": "from",
+   "start": 463.88,
+   "end": 464.04
+  },
+  {
+   "word": "day",
+   "start": 464.04,
+   "end": 464.16
+  },
+  {
+   "word": "one.",
+   "start": 464.16,
+   "end": 464.4
+  },
+  {
+   "word": "It",
+   "start": 464.92,
+   "end": 465.06
+  },
+  {
+   "word": "takes",
+   "start": 465.06,
+   "end": 465.22
+  },
+  {
+   "word": "one",
+   "start": 465.22,
+   "end": 465.44
+  },
+  {
+   "word": "look",
+   "start": 465.44,
+   "end": 465.62
+  },
+  {
+   "word": "at",
+   "start": 465.62,
+   "end": 465.74
+  },
+  {
+   "word": "you",
+   "start": 465.74,
+   "end": 465.9
+  },
+  {
+   "word": "and",
+   "start": 465.9,
+   "end": 466.26
+  },
+  {
+   "word": "leaves",
+   "start": 466.26,
+   "end": 466.5
+  },
+  {
+   "word": "you",
+   "start": 466.5,
+   "end": 466.66
+  },
+  {
+   "word": "the",
+   "start": 466.66,
+   "end": 466.8
+  },
+  {
+   "word": "seal.",
+   "start": 466.8,
+   "end": 467.06
+  },
+  {
+   "word": "Round",
+   "start": 468.08,
+   "end": 468.08
+  },
+  {
+   "word": "three,",
+   "start": 468.08,
+   "end": 468.38
+  },
+  {
+   "word": "yours.",
+   "start": 469.06,
+   "end": 469.34
+  },
+  {
+   "word": "Year",
+   "start": 470.62,
+   "end": 470.62
+  },
+  {
+   "word": "50,",
+   "start": 470.62,
+   "end": 471.0
+  },
+  {
+   "word": "your",
+   "start": 471.58,
+   "end": 471.76
+  },
+  {
+   "word": "tag",
+   "start": 471.76,
+   "end": 471.98
+  },
+  {
+   "word": "says",
+   "start": 471.98,
+   "end": 472.18
+  },
+  {
+   "word": "about",
+   "start": 472.18,
+   "end": 472.42
+  },
+  {
+   "word": "10",
+   "start": 472.42,
+   "end": 472.72
+  },
+  {
+   "word": "meters,",
+   "start": 472.72,
+   "end": 473.08
+  },
+  {
+   "word": "two",
+   "start": 473.56,
+   "end": 473.68
+  },
+  {
+   "word": "and",
+   "start": 473.68,
+   "end": 473.78
+  },
+  {
+   "word": "a",
+   "start": 473.78,
+   "end": 473.86
+  },
+  {
+   "word": "half",
+   "start": 473.86,
+   "end": 474.0
+  },
+  {
+   "word": "kayaks.",
+   "start": 474.0,
+   "end": 474.42
+  },
+  {
+   "word": "One",
+   "start": 475.0,
+   "end": 475.26
+  },
+  {
+   "word": "real",
+   "start": 475.26,
+   "end": 475.58
+  },
+  {
+   "word": "fossil",
+   "start": 475.58,
+   "end": 475.9
+  },
+  {
+   "word": "megalodon",
+   "start": 475.9,
+   "end": 476.44
+  },
+  {
+   "word": "was",
+   "start": 476.44,
+   "end": 476.78
+  },
+  {
+   "word": "about",
+   "start": 476.78,
+   "end": 477.0
+  },
+  {
+   "word": "nine",
+   "start": 477.0,
+   "end": 477.3
+  },
+  {
+   "word": "meters",
+   "start": 477.3,
+   "end": 477.52
+  },
+  {
+   "word": "at",
+   "start": 477.52,
+   "end": 477.72
+  },
+  {
+   "word": "46",
+   "start": 477.72,
+   "end": 478.08
+  },
+  {
+   "word": "years",
+   "start": 478.08,
+   "end": 478.44
+  },
+  {
+   "word": "old,",
+   "start": 478.44,
+   "end": 478.72
+  },
+  {
+   "word": "and",
+   "start": 479.2,
+   "end": 479.64
+  },
+  {
+   "word": "you're",
+   "start": 479.64,
+   "end": 479.76
+  },
+  {
+   "word": "still",
+   "start": 479.76,
+   "end": 479.96
+  },
+  {
+   "word": "not",
+   "start": 479.96,
+   "end": 480.16
+  },
+  {
+   "word": "done.",
+   "start": 480.16,
+   "end": 480.4
+  },
+  {
+   "word": "Adults",
+   "start": 481.17,
+   "end": 481.46
+  },
+  {
+   "word": "may",
+   "start": 481.46,
+   "end": 481.76
+  },
+  {
+   "word": "have",
+   "start": 481.76,
+   "end": 481.92
+  },
+  {
+   "word": "reached",
+   "start": 481.92,
+   "end": 482.12
+  },
+  {
+   "word": "15",
+   "start": 482.12,
+   "end": 482.66
+  },
+  {
+   "word": "to",
+   "start": 482.66,
+   "end": 482.82
+  },
+  {
+   "word": "18",
+   "start": 482.82,
+   "end": 483.3
+  },
+  {
+   "word": "meters.",
+   "start": 483.3,
+   "end": 483.62
+  },
+  {
+   "word": "One",
+   "start": 484.44,
+   "end": 484.52
+  },
+  {
+   "word": "2025",
+   "start": 484.52,
+   "end": 485.02
+  },
+  {
+   "word": "estimate",
+   "start": 485.02,
+   "end": 485.6
+  },
+  {
+   "word": "goes",
+   "start": 485.6,
+   "end": 485.96
+  },
+  {
+   "word": "up",
+   "start": 485.96,
+   "end": 486.1
+  },
+  {
+   "word": "to",
+   "start": 486.1,
+   "end": 486.22
+  },
+  {
+   "word": "24.",
+   "start": 486.22,
+   "end": 486.72
+  },
+  {
+   "word": "At",
+   "start": 487.62,
+   "end": 487.86
+  },
+  {
+   "word": "around",
+   "start": 487.86,
+   "end": 488.06
+  },
+  {
+   "word": "16",
+   "start": 488.06,
+   "end": 488.5
+  },
+  {
+   "word": "meters,",
+   "start": 488.5,
+   "end": 488.84
+  },
+  {
+   "word": "one",
+   "start": 489.3,
+   "end": 489.36
+  },
+  {
+   "word": "3D",
+   "start": 489.36,
+   "end": 489.66
+  },
+  {
+   "word": "model",
+   "start": 489.66,
+   "end": 489.9
+  },
+  {
+   "word": "gives",
+   "start": 489.9,
+   "end": 490.1
+  },
+  {
+   "word": "you",
+   "start": 490.1,
+   "end": 490.26
+  },
+  {
+   "word": "a",
+   "start": 490.26,
+   "end": 490.36
+  },
+  {
+   "word": "stomach",
+   "start": 490.36,
+   "end": 490.56
+  },
+  {
+   "word": "of",
+   "start": 490.56,
+   "end": 490.78
+  },
+  {
+   "word": "about",
+   "start": 490.78,
+   "end": 490.98
+  },
+  {
+   "word": "9",
+   "start": 490.98,
+   "end": 491.36
+  },
+  {
+   "word": ",600",
+   "start": 491.36,
+   "end": 492.02
+  },
+  {
+   "word": "liters.",
+   "start": 492.02,
+   "end": 492.64
+  },
+  {
+   "word": "That's",
+   "start": 493.14,
+   "end": 493.32
+  },
+  {
+   "word": "roughly",
+   "start": 493.32,
+   "end": 493.58
+  },
+  {
+   "word": "60",
+   "start": 493.58,
+   "end": 493.96
+  },
+  {
+   "word": "bathtubs.",
+   "start": 493.96,
+   "end": 494.48
+  },
+  {
+   "word": "The",
+   "start": 495.24,
+   "end": 495.42
+  },
+  {
+   "word": "same",
+   "start": 495.42,
+   "end": 495.6
+  },
+  {
+   "word": "model",
+   "start": 495.6,
+   "end": 495.86
+  },
+  {
+   "word": "says",
+   "start": 495.86,
+   "end": 496.08
+  },
+  {
+   "word": "you",
+   "start": 496.08,
+   "end": 496.22
+  },
+  {
+   "word": "could",
+   "start": 496.22,
+   "end": 496.34
+  },
+  {
+   "word": "eat",
+   "start": 496.34,
+   "end": 496.52
+  },
+  {
+   "word": "an",
+   "start": 496.52,
+   "end": 496.72
+  },
+  {
+   "word": "entire",
+   "start": 496.72,
+   "end": 497.24
+  },
+  {
+   "word": "orca",
+   "start": 497.24,
+   "end": 497.62
+  },
+  {
+   "word": "in",
+   "start": 497.62,
+   "end": 497.98
+  },
+  {
+   "word": "about",
+   "start": 497.98,
+   "end": 498.14
+  },
+  {
+   "word": "five",
+   "start": 498.14,
+   "end": 498.48
+  },
+  {
+   "word": "bites.",
+   "start": 498.48,
+   "end": 498.8
+  },
+  {
+   "word": "But",
+   "start": 499.82,
+   "end": 500.04
+  },
+  {
+   "word": "the",
+   "start": 500.04,
+   "end": 500.18
+  },
+  {
+   "word": "orcas",
+   "start": 500.18,
+   "end": 500.54
+  },
+  {
+   "word": "come",
+   "start": 500.54,
+   "end": 500.9
+  },
+  {
+   "word": "back",
+   "start": 500.9,
+   "end": 501.1
+  },
+  {
+   "word": "every",
+   "start": 501.1,
+   "end": 501.36
+  },
+  {
+   "word": "spring.",
+   "start": 501.36,
+   "end": 501.68
+  },
+  {
+   "word": "And",
+   "start": 502.48,
+   "end": 502.68
+  },
+  {
+   "word": "every",
+   "start": 502.68,
+   "end": 502.88
+  },
+  {
+   "word": "spring,",
+   "start": 502.88,
+   "end": 503.18
+  },
+  {
+   "word": "you",
+   "start": 503.66,
+   "end": 503.94
+  },
+  {
+   "word": "leave.",
+   "start": 503.94,
+   "end": 504.18
+  },
+  {
+   "word": "Some",
+   "start": 505.22,
+   "end": 505.4
+  },
+  {
+   "word": "rules,",
+   "start": 505.4,
+   "end": 505.76
+  },
+  {
+   "word": "you",
+   "start": 506.14,
+   "end": 506.24
+  },
+  {
+   "word": "never",
+   "start": 506.24,
+   "end": 506.48
+  },
+  {
+   "word": "outgrow.",
+   "start": 506.48,
+   "end": 506.84
+  },
+  {
+   "word": "So",
+   "start": 507.58,
+   "end": 508.02
+  },
+  {
+   "word": "somewhere",
+   "start": 508.02,
+   "end": 508.46
+  },
+  {
+   "word": "in",
+   "start": 508.46,
+   "end": 508.7
+  },
+  {
+   "word": "a",
+   "start": 508.7,
+   "end": 508.8
+  },
+  {
+   "word": "gift",
+   "start": 508.8,
+   "end": 508.94
+  },
+  {
+   "word": "shop,",
+   "start": 508.94,
+   "end": 509.26
+  },
+  {
+   "word": "there's",
+   "start": 509.26,
+   "end": 509.68
+  },
+  {
+   "word": "still",
+   "start": 509.68,
+   "end": 509.86
+  },
+  {
+   "word": "a",
+   "start": 509.86,
+   "end": 510.02
+  },
+  {
+   "word": "gray",
+   "start": 510.02,
+   "end": 510.26
+  },
+  {
+   "word": "tooth",
+   "start": 510.26,
+   "end": 510.56
+  },
+  {
+   "word": "with",
+   "start": 510.56,
+   "end": 510.78
+  },
+  {
+   "word": "a",
+   "start": 510.78,
+   "end": 510.88
+  },
+  {
+   "word": "little",
+   "start": 510.88,
+   "end": 511.08
+  },
+  {
+   "word": "card",
+   "start": 511.08,
+   "end": 511.3
+  },
+  {
+   "word": "that",
+   "start": 511.3,
+   "end": 511.48
+  },
+  {
+   "word": "says",
+   "start": 511.48,
+   "end": 511.74
+  },
+  {
+   "word": "extinct",
+   "start": 511.74,
+   "end": 512.36
+  },
+  {
+   "word": "for",
+   "start": 512.36,
+   "end": 512.68
+  },
+  {
+   "word": "over",
+   "start": 512.68,
+   "end": 512.9
+  },
+  {
+   "word": "three",
+   "start": 512.9,
+   "end": 513.28
+  },
+  {
+   "word": "million",
+   "start": 513.28,
+   "end": 513.56
+  },
+  {
+   "word": "years.",
+   "start": 513.56,
+   "end": 514.06
+  },
+  {
+   "word": "Somebody",
+   "start": 514.74,
+   "end": 514.96
+  },
+  {
+   "word": "should",
+   "start": 514.96,
+   "end": 515.2
+  },
+  {
+   "word": "update",
+   "start": 515.2,
+   "end": 515.5
+  },
+  {
+   "word": "the",
+   "start": 515.5,
+   "end": 515.68
+  },
+  {
+   "word": "card.",
+   "start": 515.68,
+   "end": 516.0
+  },
+  {
+   "word": "Because",
+   "start": 516.42,
+   "end": 516.8
+  },
+  {
+   "word": "out",
+   "start": 516.8,
+   "end": 517.08
+  },
+  {
+   "word": "past",
+   "start": 517.08,
+   "end": 517.38
+  },
+  {
+   "word": "the",
+   "start": 517.38,
+   "end": 517.6
+  },
+  {
+   "word": "kelp,",
+   "start": 517.6,
+   "end": 517.86
+  },
+  {
+   "word": "something",
+   "start": 518.16,
+   "end": 518.44
+  },
+  {
+   "word": "with",
+   "start": 518.44,
+   "end": 518.68
+  },
+  {
+   "word": "a",
+   "start": 518.68,
+   "end": 518.82
+  },
+  {
+   "word": "tag",
+   "start": 518.82,
+   "end": 519.12
+  },
+  {
+   "word": "and",
+   "start": 519.12,
+   "end": 519.28
+  },
+  {
+   "word": "a",
+   "start": 519.28,
+   "end": 519.36
+  },
+  {
+   "word": "scar",
+   "start": 519.36,
+   "end": 519.7
+  },
+  {
+   "word": "on",
+   "start": 519.7,
+   "end": 519.92
+  },
+  {
+   "word": "its",
+   "start": 519.92,
+   "end": 520.1
+  },
+  {
+   "word": "snout",
+   "start": 520.1,
+   "end": 520.32
+  },
+  {
+   "word": "is",
+   "start": 520.32,
+   "end": 520.5
+  },
+  {
+   "word": "heading",
+   "start": 520.5,
+   "end": 520.74
+  },
+  {
+   "word": "west,",
+   "start": 520.74,
+   "end": 521.18
+  },
+  {
+   "word": "toward",
+   "start": 521.44,
+   "end": 521.66
+  },
+  {
+   "word": "a",
+   "start": 521.66,
+   "end": 521.82
+  },
+  {
+   "word": "patch",
+   "start": 521.82,
+   "end": 521.98
+  },
+  {
+   "word": "of",
+   "start": 521.98,
+   "end": 522.16
+  },
+  {
+   "word": "ocean",
+   "start": 522.16,
+   "end": 522.4
+  },
+  {
+   "word": "halfway",
+   "start": 522.4,
+   "end": 522.72
+  },
+  {
+   "word": "to",
+   "start": 522.72,
+   "end": 522.98
+  },
+  {
+   "word": "Hawaii",
+   "start": 522.98,
+   "end": 523.28
+  },
+  {
+   "word": "where",
+   "start": 523.28,
+   "end": 523.72
+  },
+  {
+   "word": "great",
+   "start": 523.72,
+   "end": 524.12
+  },
+  {
+   "word": "whites",
+   "start": 524.12,
+   "end": 524.36
+  },
+  {
+   "word": "gather",
+   "start": 524.36,
+   "end": 524.72
+  },
+  {
+   "word": "every",
+   "start": 524.72,
+   "end": 525.24
+  },
+  {
+   "word": "year.",
+   "start": 525.24,
+   "end": 525.62
+  },
+  {
+   "word": "Scientists",
+   "start": 526.1,
+   "end": 526.3
+  },
+  {
+   "word": "call",
+   "start": 526.3,
+   "end": 526.6
+  },
+  {
+   "word": "it",
+   "start": 526.6,
+   "end": 526.76
+  },
+  {
+   "word": "the",
+   "start": 526.76,
+   "end": 526.9
+  },
+  {
+   "word": "White",
+   "start": 526.9,
+   "end": 527.14
+  },
+  {
+   "word": "Shark",
+   "start": 527.14,
+   "end": 527.44
+  },
+  {
+   "word": "Cafe.",
+   "start": 527.44,
+   "end": 527.86
+  },
+  {
+   "word": "Lesson",
+   "start": 528.52,
+   "end": 528.8
+  },
+  {
+   "word": "five",
+   "start": 528.8,
+   "end": 528.98
+  },
+  {
+   "word": "is",
+   "start": 528.98,
+   "end": 529.14
+  },
+  {
+   "word": "waiting",
+   "start": 529.14,
+   "end": 529.36
+  },
+  {
+   "word": "there.",
+   "start": 529.36,
+   "end": 529.76
+  },
+  {
+   "word": "Would",
+   "start": 530.34,
+   "end": 530.46
+  },
+  {
+   "word": "you",
+   "start": 530.46,
+   "end": 530.58
+  },
+  {
+   "word": "still",
+   "start": 530.58,
+   "end": 530.84
+  },
+  {
+   "word": "kayak",
+   "start": 530.84,
+   "end": 531.3
+  },
+  {
+   "word": "in",
+   "start": 531.3,
+   "end": 531.44
+  },
+  {
+   "word": "Monterey",
+   "start": 531.44,
+   "end": 531.82
+  },
+  {
+   "word": "Bay",
+   "start": 531.82,
+   "end": 532.08
+  },
+  {
+   "word": "knowing",
+   "start": 532.08,
+   "end": 532.44
+  },
+  {
+   "word": "it's",
+   "start": 532.44,
+   "end": 532.74
+  },
+  {
+   "word": "down",
+   "start": 532.74,
+   "end": 532.92
+  },
+  {
+   "word": "there?",
+   "start": 532.92,
+   "end": 533.14
+  },
+  {
+   "word": "Tell",
+   "start": 533.62,
+   "end": 533.74
+  },
+  {
+   "word": "me",
+   "start": 533.74,
+   "end": 533.88
+  },
+  {
+   "word": "in",
+   "start": 533.88,
+   "end": 533.96
+  },
+  {
+   "word": "the",
+   "start": 533.96,
+   "end": 534.08
+  },
+  {
+   "word": "comments.",
+   "start": 534.08,
+   "end": 534.36
+  },
+  {
+   "word": "Then",
+   "start": 534.74,
+   "end": 534.94
+  },
+  {
+   "word": "vote",
+   "start": 534.94,
+   "end": 535.1
+  },
+  {
+   "word": "for",
+   "start": 535.1,
+   "end": 535.3
+  },
+  {
+   "word": "who's",
+   "start": 535.3,
+   "end": 535.5
+  },
+  {
+   "word": "born",
+   "start": 535.5,
+   "end": 535.7
+  },
+  {
+   "word": "next.",
+   "start": 535.7,
+   "end": 536.1
+  },
+  {
+   "word": "Wooly",
+   "start": 536.1,
+   "end": 536.66
+  },
+  {
+   "word": "Mammoth,",
+   "start": 536.66,
+   "end": 537.04
+  },
+  {
+   "word": "Titanoboa,",
+   "start": 537.38,
+   "end": 538.08
+  },
+  {
+   "word": "or",
+   "start": 538.34,
+   "end": 538.38
+  },
+  {
+   "word": "Spinosaurus.",
+   "start": 538.38,
+   "end": 539.48
+  },
+  {
+   "word": "And",
+   "start": 539.7,
+   "end": 539.88
+  },
+  {
+   "word": "subscribe",
+   "start": 539.88,
+   "end": 540.28
+  },
+  {
+   "word": "so",
+   "start": 540.28,
+   "end": 540.54
+  },
+  {
+   "word": "you're",
+   "start": 540.54,
+   "end": 540.7
+  },
+  {
+   "word": "here",
+   "start": 540.7,
+   "end": 540.84
+  },
+  {
+   "word": "when",
+   "start": 540.84,
+   "end": 541.0
+  },
+  {
+   "word": "it",
+   "start": 541.0,
+   "end": 541.1
+  },
+  {
+   "word": "arrives.",
+   "start": 541.1,
+   "end": 541.42
+  }
+ ]
+}

@@ -1,0 +1,2845 @@
+{
+ "title": "What If a Smilodon Was Born Today?",
+ "duration": 569.59,
+ "shots": [
+  {
+   "id": "a01",
+   "start": 0.0,
+   "end": 4.6,
+   "line": "What would you do if a sabre-toothed cat walked out of a hedge on Wilshire Boulevard?",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "start": 4.6,
+   "end": 5.7,
+   "line": "Would you run?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "start": 5.7,
+   "end": 6.6,
+   "line": "Would you film it?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "start": 6.6,
+   "end": 8.6,
+   "line": "Would anyone even believe you?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "start": 8.6,
+   "end": 11.1,
+   "line": "It's four in the afternoon in the middle of Los Angeles.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "a06",
+   "start": 11.1,
+   "end": 13.1,
+   "line": "Buses hiss at the lights.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "start": 13.1,
+   "end": 16.2,
+   "line": "A jogger loops the little park beside the art museum.",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "a08",
+   "start": 16.2,
+   "end": 19.1,
+   "line": "Tourists take selfies with a statue of a mammoth.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "a09",
+   "start": 19.1,
+   "end": 21.4,
+   "line": "Why would anyone here be nervous?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "a10",
+   "start": 21.4,
+   "end": 24.9,
+   "line": "The sabre-toothed cats of Los Angeles are bones behind glass.",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "start": 24.9,
+   "end": 27.1,
+   "line": "They've been gone for about ten thousand years.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "a12",
+   "start": 27.1,
+   "end": 28.3,
+   "line": "Haven't they?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "start": 28.3,
+   "end": 30.4,
+   "line": "So what's that squeak under the hedge?",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "start": 30.4,
+   "end": 31.7,
+   "line": "Why are the leaves moving?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "start": 31.7,
+   "end": 33.1,
+   "line": "A cub crawls out.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "start": 33.1,
+   "end": 36.2,
+   "line": "Spotted, damp, blinking at the traffic.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "a17",
+   "start": 36.2,
+   "end": 38.0,
+   "line": "And whose face is that?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a18",
+   "start": 38.0,
+   "end": 39.0,
+   "line": "Yours.",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "a19",
+   "start": 39.0,
+   "end": 42.1,
+   "line": "Born today, about ten thousand years late.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a20",
+   "start": 42.1,
+   "end": 45.2,
+   "line": "See those two tiny, needle-thin fangs in the puddle?",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "start": 45.2,
+   "end": 46.1,
+   "line": "Cute, right?",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "a22",
+   "start": 46.1,
+   "end": 48.8,
+   "line": "Don't get attached. They're not the teeth you're keeping.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "a23",
+   "start": 48.8,
+   "end": 50.6,
+   "line": "You are a Smilodon.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "a24",
+   "start": 50.6,
+   "end": 53.8,
+   "line": "So what if a Smilodon was born today?",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "start": 53.8,
+   "end": 56.2,
+   "line": "Most people would be more scared of a tiger.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "start": 56.2,
+   "end": 60.0,
+   "line": "Fair enough. Tigers are real, they're alive, and they're enormous.",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.5,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "start": 60.0,
+   "end": 61.7,
+   "line": "But a Smilodon isn't a tiger at all.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "start": 61.7,
+   "end": 64.8,
+   "line": "\"Sabre-toothed tiger\" is just a nickname.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "start": 64.8,
+   "end": 68.3,
+   "line": "It belongs to a branch of the cat family that no longer exists.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "start": 68.3,
+   "end": 70.6,
+   "line": "And it had three things no cat alive has.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "start": 70.6,
+   "end": 72.6,
+   "line": "The longest fangs of any cat we know.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "start": 72.6,
+   "end": 75.6,
+   "line": "A jaw that opened almost twice as wide as a lion's.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "start": 75.6,
+   "end": 77.8,
+   "line": "And front legs built like a wrestler's.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "start": 77.8,
+   "end": 81.4,
+   "line": "So this is the story of an ice-age hunter, born alone in one of",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "start": 81.4,
+   "end": 85.9,
+   "line": "the biggest cities in America, trying to grow into its teeth.",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "start": 85.9,
+   "end": 87.3,
+   "line": "Let's size you up.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "start": 87.3,
+   "end": 92.6,
+   "line": "A grown Smilodon from Los Angeles weighed somewhere around 160 to 280 kilos.",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c03",
+   "start": 92.6,
+   "end": 95.5,
+   "line": "That's two to three grown men, packed into one cat.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c04",
+   "start": 95.5,
+   "end": 99.7,
+   "line": "At the shoulder it stood about one metre tall, roughly the height of a kitchen counter.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c05",
+   "start": 99.7,
+   "end": 105.3,
+   "line": "Its cousin in South America was bigger still, with some estimates topping 400 kilos.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c06",
+   "start": 105.3,
+   "end": 106.9,
+   "line": "Then there are the fangs.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "start": 106.9,
+   "end": 110.4,
+   "line": "In that biggest species, they could reach about 28 centimetres.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "start": 110.4,
+   "end": 113.7,
+   "line": "That's nearly a school ruler, hanging out of your face.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "start": 113.7,
+   "end": 115.2,
+   "line": "The body is strange too.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "start": 115.2,
+   "end": 118.8,
+   "line": "Short, thick, with a stubby tail like a bobcat's.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "start": 118.8,
+   "end": 121.3,
+   "line": "A lion is built like a sprinter.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "start": 121.3,
+   "end": 124.1,
+   "line": "You're built like a fridge with claws.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "start": 124.1,
+   "end": 126.6,
+   "line": "Big teeth. Tiny tail.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "start": 126.6,
+   "end": 128.9,
+   "line": "Now, dinner.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "start": 128.9,
+   "end": 131.6,
+   "line": "Here's something Los Angeles already knows:",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "start": 131.6,
+   "end": 133.8,
+   "line": "a big cat can live here.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "start": 133.8,
+   "end": 137.4,
+   "line": "A mountain lion called P-22 crossed two freeways and lived in",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "start": 137.4,
+   "end": 141.1,
+   "line": "Griffith Park, in the middle of the city, for about ten years.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "start": 141.1,
+   "end": 143.0,
+   "line": "He ate mostly mule deer.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "start": 143.0,
+   "end": 146.3,
+   "line": "In 2016, he was also the prime suspect when",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "start": 146.3,
+   "end": 149.3,
+   "line": "a koala went missing from the Los Angeles Zoo.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "start": 149.3,
+   "end": 151.8,
+   "line": "Nothing was ever proven.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "start": 151.8,
+   "end": 156.1,
+   "line": "Chemical clues in Smilodon teeth from the tar pits point the same way.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "start": 156.1,
+   "end": 159.9,
+   "line": "A 2019 study found these cats mostly hunted in woodland,",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "start": 159.9,
+   "end": 163.7,
+   "line": "going for animals like deer and tapirs, not out on the open plains.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "start": 163.7,
+   "end": 166.9,
+   "line": "So the deer of Griffith Park would be top of your list.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "start": 166.9,
+   "end": 170.2,
+   "line": "Right now, though, you're the size of a house cat.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "start": 170.2,
+   "end": 172.6,
+   "line": "Your menu is rats, pigeons, and whatever",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "start": 172.6,
+   "end": 175.5,
+   "line": "falls out of the bin behind a taco truck.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "e01",
+   "start": 175.5,
+   "end": 177.6,
+   "line": "It gets stranger.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "start": 177.6,
+   "end": 179.7,
+   "line": "Open your mouth as wide as you can.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "start": 179.7,
+   "end": 181.6,
+   "line": "Not very impressive, is it?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "start": 181.6,
+   "end": 184.6,
+   "line": "A lion can open its jaws to about 65 degrees.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "start": 184.6,
+   "end": 188.1,
+   "line": "A Smilodon could open to around 120.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "start": 188.1,
+   "end": 191.5,
+   "line": "That's a laptop pushed all the way back, and then some.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "start": 191.5,
+   "end": 194.6,
+   "line": "It had to, or those fangs would block its own lunch.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "start": 194.6,
+   "end": 200.9,
+   "line": "So a mouth that wide, with teeth that long, must come with the strongest bite on Earth. Right?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "start": 200.9,
+   "end": 202.6,
+   "line": "Wrong.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -4
+    }
+   ]
+  },
+  {
+   "id": "f02",
+   "start": 202.6,
+   "end": 206.9,
+   "line": "Computer models suggest its bite was only about a third as strong as a lion's.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "start": 206.9,
+   "end": 209.6,
+   "line": "Weak jaws, giant teeth.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "start": 209.6,
+   "end": 212.0,
+   "line": "So how did it kill anything?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "start": 212.0,
+   "end": 213.6,
+   "line": "Think of a staple gun.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "start": 213.6,
+   "end": 217.8,
+   "line": "The staple doesn't go in by itself. You push it with your whole arm.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "start": 217.8,
+   "end": 221.4,
+   "line": "A Smilodon wrestled its prey down with huge front legs, pinned it",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -8
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "start": 221.4,
+   "end": 225.6,
+   "line": "still, and then its powerful neck drove the fangs in from above.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 1.6,
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "start": 225.6,
+   "end": 231.3,
+   "line": "Most scientists think it aimed for the soft throat, because those blades were thin and could snap on bone.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "start": 231.3,
+   "end": 234.2,
+   "line": "Which brings back those cute little fangs.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "g02",
+   "start": 234.2,
+   "end": 238.7,
+   "line": "One day your real sabres start pushing down right next to them.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "riser",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "start": 238.7,
+   "end": 242.7,
+   "line": "For around eleven months, you walk around with four fangs at once.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "start": 242.7,
+   "end": 247.0,
+   "line": "The new ones grow about six millimetres a month, roughly twice as fast as a lion's.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "start": 247.0,
+   "end": 249.8,
+   "line": "They're only fully in at about three years old.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "start": 249.8,
+   "end": 253.5,
+   "line": "And the famous picture of a sabre-tooth leaping onto a woolly mammoth?",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "start": 253.5,
+   "end": 255.3,
+   "line": "That's never been proven.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "start": 255.3,
+   "end": 257.9,
+   "line": "The evidence points to deer and tapirs. Now,",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h01",
+   "start": 257.9,
+   "end": 259.5,
+   "line": "the uncomfortable part.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "h02",
+   "start": 259.5,
+   "end": 262.6,
+   "line": "Smilodon may not have been a loner.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h03",
+   "start": 262.6,
+   "end": 266.8,
+   "line": "At the tar pits, scientists found cats that survived terrible injuries:",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "start": 266.8,
+   "end": 269.7,
+   "line": "damaged hips, crushed bones, infections.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0.7,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 1.4,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "start": 269.7,
+   "end": 274.5,
+   "line": "Some researchers think a cat that hurt couldn't hunt, so others must have shared food with it.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "start": 274.5,
+   "end": 277.4,
+   "line": "Others say it could just live off its fat while it healed.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "start": 277.4,
+   "end": 279.9,
+   "line": "That argument isn't settled.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "start": 279.9,
+   "end": 284.0,
+   "line": "Then in 2021, scientists described two young Smilodon from Ecuador,",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "start": 284.0,
+   "end": 288.1,
+   "line": "probably siblings, about two years old, found together.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "start": 288.1,
+   "end": 292.1,
+   "line": "It suggests young cats stayed with their family until at least that age.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "start": 292.1,
+   "end": 295.2,
+   "line": "Which is a problem, because you don't have a family.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "start": 295.2,
+   "end": 296.5,
+   "line": "You have a hedge.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "start": 296.5,
+   "end": 299.5,
+   "line": "And one night, three coyotes find that hedge.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "start": 299.5,
+   "end": 303.5,
+   "line": "You puff up, hiss, and swing a paw that's way too big for your body.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -6
+    },
+    {
+     "at": 1.8,
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "start": 303.5,
+   "end": 305.8,
+   "line": "They back off. Barely.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "start": 305.8,
+   "end": 307.6,
+   "line": "Close call number one.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "start": 307.6,
+   "end": 314.4,
+   "line": "Honestly, this is the part that gets me. A cat built to grow up with its family, growing up alone next to a parking garage."
+  },
+  {
+   "id": "i01",
+   "start": 314.4,
+   "end": 316.8,
+   "line": "So did a Smilodon ever meet a human?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "start": 316.8,
+   "end": 317.8,
+   "line": "Yes.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "start": 317.8,
+   "end": 321.7,
+   "line": "People reached the Americas at least thirteen thousand years ago, and maybe much earlier.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "start": 321.7,
+   "end": 323.9,
+   "line": "Smilodon was still here.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "start": 323.9,
+   "end": 329.2,
+   "line": "In South America, people and sabre-toothed cats seem to have shared the land for over a thousand years.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "i06",
+   "start": 329.2,
+   "end": 332.6,
+   "line": "Here in Los Angeles, the tar pits kept a record of everything that got stuck.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "start": 332.6,
+   "end": 335.6,
+   "line": "More than 166,000 Smilodon",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "start": 335.6,
+   "end": 338.8,
+   "line": "bones, from an estimated two to three thousand cats.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "start": 338.8,
+   "end": 340.1,
+   "line": "It worked like a trap.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "start": 340.1,
+   "end": 342.4,
+   "line": "A horse or a bison got stuck in the tar,",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i11",
+   "start": 342.4,
+   "end": 345.3,
+   "line": "predators came for a free meal, and they got stuck too.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "start": 345.3,
+   "end": 350.2,
+   "line": "Only one human has ever been found in the pits, a young woman who died about ten thousand years ago.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "start": 350.2,
+   "end": 353.8,
+   "line": "Scientists now think she was buried there, not trapped.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "start": 353.8,
+   "end": 356.0,
+   "line": "One evening, a squirrel gets stuck at the edge of",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i15",
+   "start": 356.0,
+   "end": 358.5,
+   "line": "the lake, and you know exactly what to do.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "i16",
+   "start": 358.5,
+   "end": 359.4,
+   "line": "Then your back foot sinks.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "i17",
+   "start": 359.4,
+   "end": 362.8,
+   "line": "Ten minutes of panic later, you're free.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "i18",
+   "start": 362.8,
+   "end": 364.6,
+   "line": "Close call number two.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "i19",
+   "start": 364.6,
+   "end": 368.6,
+   "line": "To be fair to the Smilodon, there's no proof one ever hunted a person.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "i20",
+   "start": 368.6,
+   "end": 370.4,
+   "line": "They just shared a continent.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "i21",
+   "start": 370.4,
+   "end": 373.2,
+   "line": "And then only one of them was left.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j01",
+   "start": 373.2,
+   "end": 376.4,
+   "line": "Now flip it around. You're a jogger in Griffith Park at dusk,",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "j02",
+   "start": 376.4,
+   "end": 379.5,
+   "line": "and the cub is all grown up.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "j03",
+   "start": 379.5,
+   "end": 381.2,
+   "line": "Option one: run.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j04",
+   "start": 381.2,
+   "end": 383.5,
+   "line": "Every mountain lion guide says don't.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "j05",
+   "start": 383.5,
+   "end": 385.0,
+   "line": "Running tells a cat you're prey.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j06",
+   "start": 385.0,
+   "end": 389.6,
+   "line": "And this was an ambush hunter, so by the time you see it, it's already too close.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "swish",
+     "gain": -6
+    },
+    {
+     "at": 2.2,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "j07",
+   "start": 389.6,
+   "end": 391.8,
+   "line": "Option two: hide in the trees.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j08",
+   "start": 391.8,
+   "end": 393.1,
+   "line": "That's where it hunts.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "j09",
+   "start": 393.1,
+   "end": 395.1,
+   "line": "You'd be hiding in its office.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j10",
+   "start": 395.1,
+   "end": 397.2,
+   "line": "Option three: climb something.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j11",
+   "start": 397.2,
+   "end": 399.6,
+   "line": "Maybe. A cat this heavy probably wasn't",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j12",
+   "start": 399.6,
+   "end": 402.3,
+   "line": "a great climber, but nobody knows for sure, and \"probably\"",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j13",
+   "start": 402.3,
+   "end": 405.5,
+   "line": "is a terrible thing to bet your life on.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j14",
+   "start": 405.5,
+   "end": 409.5,
+   "line": "Option four: do what wildlife officers say to do with mountain lions.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j15",
+   "start": 409.5,
+   "end": 414.4,
+   "line": "Stand tall, look big, make noise, back away slowly, and fight back if it comes at you.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.9,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.9,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j16",
+   "start": 414.4,
+   "end": 417.3,
+   "line": "Against a puma, that often works.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j17",
+   "start": 417.3,
+   "end": 422.2,
+   "line": "Against a cat that pinned deer with its arms, you're arm-wrestling a fridge.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "j18",
+   "start": 422.2,
+   "end": 425.3,
+   "line": "The honest verdict: stay in the open, in daylight, in",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j19",
+   "start": 425.3,
+   "end": 428.3,
+   "line": "a group, and leave the woods alone after dark.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "j20",
+   "start": 428.3,
+   "end": 431.4,
+   "line": "Your best move is never becoming the thing it's watching.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k01",
+   "start": 431.4,
+   "end": 432.7,
+   "line": "Here's the twist.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "start": 432.7,
+   "end": 436.0,
+   "line": "The real cat in these hills today almost never bothers anyone.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "start": 436.0,
+   "end": 439.6,
+   "line": "Since 1890, California has verified fewer than fifty mountain",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "start": 439.6,
+   "end": 443.4,
+   "line": "lion attacks on people, in a state of almost forty million.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "start": 443.4,
+   "end": 445.0,
+   "line": "Deadly ones, only a handful.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "start": 445.0,
+   "end": 450.6,
+   "line": "P-22 lived ten years next to millions of people and never hurt one.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "start": 450.6,
+   "end": 453.6,
+   "line": "He slept through the day, stayed out of sight, and once spent hours",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "start": 453.6,
+   "end": 456.0,
+   "line": "hiding in the crawl space under a house in Los Feliz",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "start": 456.0,
+   "end": 459.0,
+   "line": "while news helicopters circled overhead.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "start": 459.0,
+   "end": 462.0,
+   "line": "So who should be scared of whom?",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "start": 462.0,
+   "end": 468.4,
+   "line": "Smilodon vanished around ten thousand years ago, along with mammoths, giant ground sloths and American lions.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "start": 468.4,
+   "end": 469.6,
+   "line": "A warming climate?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "start": 469.6,
+   "end": 471.2,
+   "line": "Human hunters taking its prey?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "start": 471.2,
+   "end": 474.7,
+   "line": "Probably some of both, and scientists still argue about it.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "start": 474.7,
+   "end": 477.4,
+   "line": "And the big cats that are left are boxed in.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "start": 477.4,
+   "end": 481.8,
+   "line": "The mountain lions around Los Angeles are trapped by freeways, and many die trying to cross them.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "start": 481.8,
+   "end": 487.8,
+   "line": "P-22 himself was badly hurt, probably by a car, in his final weeks in 2022."
+  },
+  {
+   "id": "l09",
+   "start": 487.8,
+   "end": 494.0,
+   "line": "That same year, work began on a wildlife bridge over the 101 freeway, one of the biggest in the world.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -8
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "start": 494.0,
+   "end": 497.1,
+   "line": "Back in your story, you try the freeway once.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "start": 497.1,
+   "end": 499.4,
+   "line": "Eight lanes, headlights, horns.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "start": 499.4,
+   "end": 501.1,
+   "line": "You make it. Barely.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "start": 501.1,
+   "end": 502.9,
+   "line": "Close call number three.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "start": 502.9,
+   "end": 507.9,
+   "line": "Honestly, the Carnotaurus had it easy. It only had to deal with a fox.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "m01",
+   "start": 507.9,
+   "end": 511.0,
+   "line": "And yet the tar pits are why we understand any of this.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "m02",
+   "start": 511.0,
+   "end": 516.1,
+   "line": "They've given up millions of fossils, from mammoths to beetles to tiny seeds.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "start": 516.1,
+   "end": 521.3,
+   "line": "Together they show how a whole ecosystem changed as the climate warmed and the giants disappeared.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "m04",
+   "start": 521.3,
+   "end": 526.2,
+   "line": "Scientists are still digging there today, next to the museum, in the middle of the city.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "start": 526.2,
+   "end": 530.0,
+   "line": "It's a time capsule nobody meant to bury, sitting beside a bus stop.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n01",
+   "start": 530.0,
+   "end": 533.3,
+   "line": "So it's four in the afternoon on Wilshire Boulevard again.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "n02",
+   "start": 533.3,
+   "end": 534.4,
+   "line": "Buses hiss.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "start": 534.4,
+   "end": 537.6,
+   "line": "The jogger loops the park. Tourists pose with the mammoth.",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "n04",
+   "start": 537.6,
+   "end": 542.9,
+   "line": "Everyone still believes the sabre-toothed cats of Los Angeles are bones behind glass.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "start": 542.9,
+   "end": 546.4,
+   "line": "But up in the hills, in the long shadows of Griffith Park,"
+  },
+  {
+   "id": "n06",
+   "start": 546.4,
+   "end": 549.9,
+   "line": "something heavy with a stubby tail is watching a deer.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "n07",
+   "start": 549.9,
+   "end": 551.5,
+   "line": "It has four fangs right now.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "start": 551.5,
+   "end": 553.2,
+   "line": "Two of them are about to fall out.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n09",
+   "start": 553.2,
+   "end": 554.1,
+   "line": "Give it a year.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "start": 554.1,
+   "end": 557.8,
+   "line": "It'll be down to two. And they'll be very, very big.",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "z1",
+   "start": 557.8,
+   "end": 562.9,
+   "line": "Would you rather find a Smilodon or a Carnotaurus in your backyard? Tell me in the comments.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "z2",
+   "start": 562.9,
+   "end": 567.4,
+   "line": "Then vote for who's born next: Megalodon, woolly mammoth or Titanoboa.",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "z3",
+   "start": 567.4,
+   "end": 569.59,
+   "line": "And subscribe, so you're here when it arrives.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 21.4,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 21.4,
+   "end": 28.3,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 28.3,
+   "end": 53.8,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 53.8,
+   "end": 85.9,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 85.9,
+   "end": 175.5,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 175.5,
+   "end": 231.3,
+   "mood": "action",
+   "intensity": 0.55
+  },
+  {
+   "start": 231.3,
+   "end": 257.9,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 257.9,
+   "end": 314.4,
+   "mood": "sad",
+   "intensity": 0.45
+  },
+  {
+   "start": 314.4,
+   "end": 373.2,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 373.2,
+   "end": 431.4,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 431.4,
+   "end": 459.0,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 459.0,
+   "end": 507.9,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 507.9,
+   "end": 530.0,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 530.0,
+   "end": 557.8,
+   "mood": "calm",
+   "intensity": 0.4
+  },
+  {
+   "start": 557.8,
+   "end": 569.59,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "stage": "done",
+ "setup": {
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "duration": "8-10 min",
+  "cta": "comment question + next-animal vote + subscribe",
+  "style": "abyss",
+  "fps": 24,
+  "music": "generated",
+  "sfx": "generated",
+  "captions": false
+ },
+ "reference": "/home/user/prehistoric_reference_study.md",
+ "title": {
+  "text": "What If a Carnotaurus Was Born Today?",
+  "format": "What If",
+  "angle": "Danger & survival",
+  "habitat": "Prehistoric & extinct",
+  "animal": "Carnotaurus sastrei",
+  "uniqueness": "No same-format video found in web search; vidIQ YouTube search unavailable (no credits)."
+ },
+ "project": "/home/user/abyss-studio/projects/what-if-a-carnotaurus-was-born-today",
+ "script": {
+  "words": 1397,
+  "runtime_est": "9:19 at 150 wpm",
+  "status": "approved"
+ },
+ "style_frames": [
+  "preview/style_frame_1_hatchling.png",
+  "preview/style_frame_2_adult.png"
+ ],
+ "design": "reference look (prehistoric_reference_study.md)",
+ "footage": "none",
+ "voice": {
+  "file": "input/voice.wav",
+  "duration": 486.21,
+  "aligned": "96%"
+ },
+ "sample": "sample.mp4 (0-20 s + size board 81.2-98.1 s)",
+ "final": {
+  "folder": "/home/user/What If a Carnotaurus Was Born Today",
+  "video": "What If a Carnotaurus Was Born Today.mp4",
+  "duration": 486.21,
+  "shots": 127
+ }
+}

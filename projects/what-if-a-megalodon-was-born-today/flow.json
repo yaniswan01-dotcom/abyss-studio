@@ -1,0 +1,226 @@
+{
+ "stage": "done",
+ "setup": {
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "duration": "8-10 min",
+  "cta": "comment question + next-animal vote + subscribe",
+  "style": "abyss",
+  "look": "fully 3D (NEXT_VIDEO_RULES.md, template projects/smilodon-3d-sample)",
+  "fps": 24,
+  "music": "generated",
+  "sfx": "generated",
+  "captions": false
+ },
+ "rules": "/home/user/abyss-studio/NEXT_VIDEO_RULES.md",
+ "title": {
+  "text": "What If a Megalodon Was Born Today?",
+  "format": "What If",
+  "angle": "Danger & survival",
+  "habitat": "Prehistoric & extinct / Ocean",
+  "animal": "Otodus megalodon",
+  "picked_from": "Smilodon video's end-screen vote (Megalodon / woolly mammoth / Titanoboa)",
+  "uniqueness": "Web search: no same-title video; closest 'Why It Sucked to Be Born as a Megalodon' (prehistoric life, different premise). YouTube itself not searched."
+ },
+ "project": "/home/user/abyss-studio/projects/what-if-a-megalodon-was-born-today",
+ "place": "Monterey Bay, California",
+ "game": "Rules: 4 lessons (keep moving / don't bite what you can't eat / when the orcas come, leave / everything with an engine has a camera)",
+ "script": {
+  "words": 1514,
+  "runtime_est": "~8:35 at your Smilodon pace (172 wpm); ~9:45 at 152 wpm",
+  "status": "approved",
+  "files": [
+   "input/script.txt",
+   "script_marked.md"
+  ],
+  "hook": "questions + tension (user request)"
+ },
+ "cta_vote": [
+  "woolly mammoth",
+  "Titanoboa",
+  "Spinosaurus"
+ ],
+ "voice": {
+  "type": "recorded",
+  "status": "waiting for upload"
+ },
+ "footage": "none",
+ "models": {
+  "megalodon": {
+   "file": "input/models/megalodon.glb",
+   "name": "Megalodon Animated",
+   "by": "Polite Cat",
+   "license": "CC BY",
+   "url": "https://sketchfab.com/3d-models/890d3c240253446ca9fb63e0d70cbe18",
+   "clips": [
+    "circling_skeletal.3 32s",
+    "swimming_skeletal.3 2s"
+   ],
+   "notes": "metallic default 1 -> set metalness 0; length along x"
+  },
+  "great_white": {
+   "file": "input/models/great_white.glb",
+   "name": "Animated Swimming Great White Shark Loop",
+   "by": "LasquetiSpice",
+   "license": "CC BY",
+   "url": "https://sketchfab.com/3d-models/297ed35c6a5f43749b0ae189d991a3f1",
+   "clips": [
+    "Circling 32s",
+    "Swimming 2s",
+    "Biting 1s"
+   ],
+   "notes": "spec-gloss material -> rebuild from diffuseTexture"
+  },
+  "credits": "input/models/credits.txt",
+  "otter_swim": {
+   "file": "input/models/otter_swim.glb",
+   "by": "SDPM Esare",
+   "title": "Otter",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/e4a9fb32d2de4a04a765a5e52a553cde",
+   "anims": 0
+  },
+  "gray_whale": {
+   "file": "input/models/gray_whale.glb",
+   "by": "Connlan_Immure",
+   "title": "Humpback Whale (Idle)",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/bd64878acb0844b2be796ee91855c69e",
+   "anims": 1
+  },
+  "sea_lion": {
+   "file": "input/models/sea_lion.glb",
+   "by": "Lizzy Koopa",
+   "title": "Sealion!!!!",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/0525b008eea34f7a895a9d20cb7dd59c",
+   "anims": 0
+  },
+  "elephant_seal": {
+   "file": "input/models/elephant_seal.glb",
+   "by": "jessiekb",
+   "title": "eseal",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/aeb1d02593c74812b2fc90e5250e6160",
+   "anims": 0
+  },
+  "squid": {
+   "file": "input/models/squid.glb",
+   "by": "Morphin",
+   "title": "Squid",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/2e211c13614b433ab6191a814364dacd",
+   "anims": 0
+  },
+  "fish": {
+   "file": "input/models/fish.glb",
+   "by": "NewViStudios",
+   "title": "Atlantic Mackerel",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/e4a92741c16448e38a0be59845ab369b",
+   "anims": 0
+  },
+  "mammoth": {
+   "file": "input/models/mammoth.glb",
+   "by": "bystudio",
+   "title": "mamut",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/0751141f36324137a60ff49447ae0c73",
+   "anims": 1
+  },
+  "titanoboa": {
+   "file": "input/models/titanoboa.glb",
+   "by": "ayoubbenz",
+   "title": "Anaconda attack jungle",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/efec825034c64eac85b285d906955f17",
+   "anims": 5
+  },
+  "spinosaurus": {
+   "file": "input/models/spinosaurus.glb",
+   "by": "Pebegou",
+   "title": "Spinosaurus",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/2a325726dd7b4a7c888277f262fd09bc",
+   "anims": 0
+  },
+  "kayak": {
+   "by": "gribbox",
+   "title": "Kayak",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/15d71bbd00454e63ad7d23914dc70b66"
+  },
+  "boat": {
+   "by": "Aur\u00e9lien Duval",
+   "title": "Fishing boat",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/2f894eb760ca49eca14c38c2d49058a1"
+  },
+  "heli": {
+   "by": "Mario Orellana",
+   "title": "Helicoptero",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/cee2ee9a313341d19f1371dba23ed23c"
+  },
+  "tooth": {
+   "by": "The Charleston Museum",
+   "title": "ChM PV9565 - Megalodon Shark Tooth",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/a2396234fe08463cacaf809bf9b59fdc"
+  },
+  "burger": {
+   "by": "IronEqual",
+   "title": "Hamburger from Poly by Google",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/747fe8f37183402fa2f75bd5129c9d6b"
+  },
+  "tub": {
+   "by": "3ddominator",
+   "title": "Bathtub",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/3350f81025974c53808a2efd2b31d4fd"
+  },
+  "orca": {
+   "by": "SDPM Esare",
+   "title": "Killer Whale",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/c44d19d88a9f46d5bac7b2d9c8741134"
+  },
+  "humpback": {
+   "by": "K9239",
+   "title": "High-Poly Humbpack Whale",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/5a6a09f1c27e4d0f890f2a30c10d7a81"
+  },
+  "person": {
+   "by": "ryleyforwood",
+   "title": "Attack Animation V2",
+   "license": "CC BY 4.0",
+   "url": "https://sketchfab.com/3d-models/4a6a34dab56e43518141cb722d9fede1"
+  }
+ },
+ "sample": {
+  "ranges": [
+   [
+    0,
+    35.08
+   ],
+   [
+    65.62,
+    82.36
+   ]
+  ],
+  "shots": "s01-s11,b01-b03",
+  "scenes": [
+   "scenes/models.js",
+   "scenes/sea3d.js",
+   "scenes/shots3d.js"
+  ]
+ },
+ "final": {
+  "folder": "/home/user/What If a Megalodon Was Born Today",
+  "video": "/home/user/What If a Megalodon Was Born Today/What If a Megalodon Was Born Today.mp4",
+  "duration": 541.87
+ },
+ "look": "realistic (v3): reflective ocean + sky, underwater caustics, realistic kelp, no outlines, handheld camera"
+}

@@ -1,0 +1,245 @@
+{
+ "title": "What If a Therizinosaurus Was Born Today? (sample)",
+ "duration": 37.4,
+ "music": [
+  {
+   "start": 0,
+   "end": 9.8,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 9.8,
+   "end": 23.6,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 23.6,
+   "end": 37.4,
+   "mood": "wonder",
+   "intensity": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.3,
+   "end": 4.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.6,
+   "end": 7.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.56,
+     "name": "ding",
+     "gain": -12,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.2,
+   "end": 9.8,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 9.8,
+   "end": 11.55,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.36,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.36,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 11.55,
+   "end": 13.25,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -10,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 13.25,
+   "end": 15.4,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 15.4,
+   "end": 17.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 17.5,
+   "end": 20.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s10",
+   "start": 20.0,
+   "end": 23.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 23.6,
+   "end": 25.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.65,
+     "name": "impact",
+     "gain": -10,
+     "dur": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s12",
+   "start": 25.9,
+   "end": 28.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 28.9,
+   "end": 32.3,
+   "line": ""
+  },
+  {
+   "id": "s14",
+   "start": 32.3,
+   "end": 37.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.1
+    },
+    {
+     "at": 2.4,
+     "name": "impact",
+     "gain": -10
+    }
+   ]
+  }
+ ]
+}

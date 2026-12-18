@@ -1,0 +1,39 @@
+{
+  "stage": "final",
+  "setup": {
+    "resolution": "1080p",
+    "aspect": "16:9",
+    "duration": "8-10 min",
+    "cta": "comment question + next-animal vote + subscribe",
+    "style": "abyss",
+    "fps": 24,
+    "music": "generated",
+    "sfx": "generated",
+    "captions": false
+  },
+  "reference": "/home/user/prehistoric_reference_study.md",
+  "title": {
+    "text": "What If a Smilodon Was Born Today?",
+    "format": "What If",
+    "angle": "Danger & survival",
+    "habitat": "Prehistoric & extinct",
+    "animal": "Smilodon fatalis",
+    "uniqueness": "No same-format video found; closest TierZoo 'Sabertooth vs Raptor' (different premise)."
+  },
+  "project": "/home/user/abyss-studio/projects/what-if-a-smilodon-was-born-today",
+  "script": {
+    "words": 1690,
+    "runtime_est": "~9:45 at your measured pace (172 wpm)",
+    "status": "draft"
+  },
+  "footage": "none",
+  "voice": {
+    "type": "recorded",
+    "file": "input/voice.wav",
+    "seconds": 569.59
+  },
+  "final": {
+    "folder": "/home/user/What If a Smilodon Was Born Today",
+    "video": "out/What_If_a_Smilodon_Was_Born_Today.mp4"
+  }
+}

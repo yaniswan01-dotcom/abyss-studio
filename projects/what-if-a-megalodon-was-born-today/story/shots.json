@@ -1,0 +1,7993 @@
+{
+ "title": "What If a Megalodon Was Born Today?",
+ "duration": 541.87,
+ "music": [
+  {
+   "start": 0,
+   "end": 14.76,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 14.76,
+   "end": 58.9,
+   "mood": "dark",
+   "intensity": 0.45
+  },
+  {
+   "start": 58.9,
+   "end": 135.2,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 135.2,
+   "end": 150.1,
+   "mood": "dark",
+   "intensity": 0.45
+  },
+  {
+   "start": 150.1,
+   "end": 194.9,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 194.9,
+   "end": 288.6,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 288.6,
+   "end": 331.3,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 331.3,
+   "end": 367.3,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 367.3,
+   "end": 409.0,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 409.0,
+   "end": 453.6,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 453.6,
+   "end": 499.8,
+   "mood": "epic",
+   "intensity": 0.5
+  },
+  {
+   "start": 499.8,
+   "end": 530.3,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 530.3,
+   "end": 541.87,
+   "mood": "playful",
+   "intensity": 0.4
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 3.32,
+   "line": "There are four rules for staying alive in Monterey Bay.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -14
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s02",
+   "start": 3.32,
+   "end": 6.24,
+   "line": "Nobody tells you what they are. Keep count.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "tick",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s03",
+   "start": 6.24,
+   "end": 11.58,
+   "line": "Seven in the morning. You're in a kayak, a mile from shore. The water is flat.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s04",
+   "start": 11.58,
+   "end": 14.76,
+   "line": "Sea otters float on their backs, cracking crabs.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "tick",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "tick",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s05",
+   "start": 14.76,
+   "end": 19.68,
+   "line": "Then the otters stop. All of them. At the same time.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "slowmo",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "heartbeat",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "heartbeat",
+     "gain": -14
+    },
+    {
+     "at": 3.6,
+     "name": "heartbeat",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "start": 19.68,
+   "end": 21.06,
+   "line": "Would you notice?",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "heartbeat",
+     "gain": -13
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 21.06,
+   "end": 22.58,
+   "line": "Would you look down?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 0.6,
+     "name": "heartbeat",
+     "gain": -13
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "start": 22.58,
+   "end": 26.22,
+   "line": "Your paddle drips. That's the only sound.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -8,
+     "pitch": 0.5
+    },
+    {
+     "at": 1.5,
+     "name": "blip",
+     "gain": -8,
+     "pitch": 0.45
+    },
+    {
+     "at": 2.6,
+     "name": "blip",
+     "gain": -8,
+     "pitch": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "start": 26.22,
+   "end": 30.9,
+   "line": "And if a shadow slid under you, longer than your kayak, what would you do?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14,
+     "dur": 3.5
+    },
+    {
+     "at": 3.9,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "start": 30.9,
+   "end": 32.0,
+   "line": "Paddle for shore?",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "swish",
+     "gain": -10
+    },
+    {
+     "at": 0.25,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 32.0,
+   "end": 35.08,
+   "line": "Or sit very, very still?",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "freeze",
+     "gain": -14
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "start": 35.08,
+   "end": 37.0,
+   "line": "What if it turned around?",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 8,
+      "from": [
+       0,
+       -3,
+       -14
+      ],
+      "to": [
+       0,
+       -3,
+       -6
+      ],
+      "turn": 3.1416,
+      "tt0": 0,
+      "tt1": 1.6
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4,
+      6
+     ],
+     "l": [
+      0,
+      -3,
+      -8
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "IT TURNS AROUND",
+      "at": 0.4,
+      "c": "#e2352b",
+      "y": 0.82
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "start": 37.0,
+   "end": 39.4,
+   "line": "And back on land, who would believe you?",
+   "tpl": 1,
+   "p": {
+    "w": "beach",
+    "props": [
+     {
+      "k": "kayak",
+      "at": [
+       2,
+       0,
+       -6
+      ],
+      "to": [
+       2,
+       0,
+       -1
+      ],
+      "rot": 0
+     },
+     {
+      "k": "person",
+      "at": [
+       -1,
+       0.1,
+       3
+      ],
+      "rot": 2.6
+     }
+    ],
+    "c": {
+     "p": [
+      -4,
+      1.8,
+      9
+     ],
+     "p2": [
+      -3.5,
+      1.6,
+      7
+     ],
+     "l": [
+      1,
+      0.5,
+      -3
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "WHO WOULD BELIEVE YOU?",
+      "at": 0.3,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "h14",
+   "start": 39.4,
+   "end": 47.06,
+   "line": "Wouldn't they just point at a gray fossil tooth in a gift shop on Cannery Row and its little card extinct for over three million years?",
+   "tpl": 1,
+   "p": {
+    "w": "shop",
+    "props": [
+     {
+      "k": "tooth",
+      "c": "#7d7b76",
+      "at": [
+       0,
+       1.45,
+       0.2
+      ],
+      "s": 0.8
+     },
+     {
+      "k": "card",
+      "lines": [
+       "EXTINCT",
+       "for over 3 million years",
+       "Megalodon tooth"
+      ],
+      "at": [
+       0.9,
+       1.35,
+       0.6
+      ],
+      "rot": -0.25
+     }
+    ],
+    "c": {
+     "p": [
+      -1.5,
+      2.6,
+      5.5
+     ],
+     "p2": [
+      0.3,
+      1.7,
+      2.6
+     ],
+     "l": [
+      0.3,
+      1.3,
+      0.2
+     ],
+     "fov": 34
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "CANNERY ROW",
+      "sub": "gift shop",
+      "at": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "start": 47.06,
+   "end": 49.28,
+   "line": "So what if the card is wrong?",
+   "tpl": 1,
+   "p": {
+    "w": "shop",
+    "props": [
+     {
+      "k": "tooth",
+      "c": "#7d7b76",
+      "at": [
+       0,
+       1.45,
+       0.2
+      ],
+      "s": 0.8
+     },
+     {
+      "k": "card",
+      "lines": [
+       "EXTINCT",
+       "for over 3 million years",
+       "Megalodon tooth"
+      ],
+      "at": [
+       0.9,
+       1.35,
+       0.6
+      ],
+      "rot": -0.25
+     }
+    ],
+    "c": {
+     "p": [
+      0.9,
+      1.45,
+      2.0
+     ],
+     "l": [
+      0.9,
+      1.35,
+      0.6
+     ],
+     "fov": 30
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "WRONG?",
+      "at": 0.5,
+      "c": "#e2352b",
+      "z": 90,
+      "x": 0.75,
+      "y": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "start": 49.28,
+   "end": 56.92,
+   "line": "What if right below you, at the edge of an underwater canyon twice as deep as the Grand Canyon, a megalodon was born today?",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "canyon": true,
+    "floor": -80,
+    "fog": [
+     6,
+     70
+    ],
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       -30,
+       -4
+      ],
+      "to": [
+       0,
+       -30,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -2,
+      14
+     ],
+     "p2": [
+      0,
+      -24,
+      9
+     ],
+     "l": [
+      0,
+      -12,
+      -10
+     ],
+     "l2": [
+      0,
+      -30,
+      -2
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "MONTEREY CANYON",
+      "at": 0.4,
+      "sub": "2x as deep as the Grand Canyon",
+      "y": 0.2
+     },
+     {
+      "k": "title",
+      "s": "WHAT IF A MEGALODON",
+      "s2": "WAS BORN TODAY?",
+      "at": 4.0,
+      "to": 6.8,
+      "y": 0.12
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.0,
+     "name": "impact",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "start": 56.92,
+   "end": 61.98,
+   "line": "Forget the kayak, you're not in it. You're down there, brand new.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -3,
+       -8,
+       0
+      ],
+      "to": [
+       2,
+       -8,
+       0.5
+      ]
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      4,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      2.2,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "THIS IS YOU",
+      "at": 2.5,
+      "y": 0.82
+     },
+     {
+      "k": "age",
+      "s": "DAY 1",
+      "sub": "2 m",
+      "f": 0.1,
+      "at": 2.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.5,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "h20",
+   "start": 61.98,
+   "end": 65.62,
+   "line": "Don't ask how you got here, nobody knows, just go with it.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       -8,
+       -1
+      ],
+      "to": [
+       3,
+       -8,
+       1
+      ]
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      2.2,
+      0.2,
+      0.6
+     ],
+     "p2": [
+      1.8,
+      0.2,
+      0.6
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "DON'T ASK",
+      "at": 1.0,
+      "c": "#e2352b",
+      "x": 0.7,
+      "y": 0.25
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "start": 65.62,
+   "end": 72.98,
+   "line": "You're already about two metres long, taller than most adults. One 2025 study thinks newborns may have been closer to four.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "start": 72.98,
+   "end": 75.66,
+   "line": "Either way, you skipped the cute phase.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "start": 75.66,
+   "end": 82.36,
+   "line": "Here's a two-person kayak, about four metres long. We'll put it next to you every time you grow. Right now, you're half a kayak.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -10
+    },
+    {
+     "at": 4.6,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "e27",
+   "start": 82.36,
+   "end": 89.08,
+   "line": "You've also already eaten. Scientists think megalodon babies fed on unhatched eggs inside their mother, like some sharks still do.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 1.2,
+      "from": [
+       -1.2,
+       0.6,
+       0.6
+      ],
+      "to": [
+       1.2,
+       0.6,
+       0.6
+      ],
+      "sp": 0.6
+     }
+    ],
+    "props": [
+     {
+      "k": "eggs",
+      "n": 6,
+      "at": [
+       -0.2,
+       0,
+       -0.6
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      1.8,
+      5
+     ],
+     "l": [
+      0,
+      0.4,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "FIRST MEAL",
+      "at": 0.3,
+      "sub": "unhatched eggs inside mom",
+      "y": 0.18
+     },
+     {
+      "k": "stamp",
+      "s": "LIKE SOME SHARKS TODAY",
+      "at": 2.5,
+      "y": 0.82
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.5,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "e29",
+   "start": 89.08,
+   "end": 93.72,
+   "line": "So your first meal was your would -be brothers and sisters. Strong start.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -2,
+       -8,
+       0
+      ],
+      "to": [
+       1,
+       -8,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      1.6,
+      0.1,
+      0.5
+     ],
+     "p2": [
+      1.3,
+      0.1,
+      0.5
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "STRONG START",
+      "at": 3.3,
+      "c": "#2e9b4f",
+      "z": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 3.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "e31",
+   "start": 93.72,
+   "end": 101.4,
+   "line": "One more thing, you'll lose a tooth before the week is out. Sharks shed teeth their whole lives, thousands of them. Remember that.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       0.8,
+       0
+      ],
+      "to": [
+       0,
+       0.8,
+       0
+      ],
+      "yaw": 0.9,
+      "bite": [
+       0.3,
+       2.2
+      ],
+      "sp": 0.4
+     }
+    ],
+    "props": [
+     {
+      "k": "tooth",
+      "c": "#ffffff",
+      "at": [
+       0.8,
+       0.75,
+       0.75
+      ],
+      "s": 0.08,
+      "fall": [
+       0.9,
+       1.7,
+       0.04
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      2.1,
+      0.9,
+      2.0
+     ],
+     "l": [
+      0.6,
+      0.6,
+      0.4
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "-1 TOOTH",
+      "at": 1.4,
+      "c": "#e2352b",
+      "x": 0.75,
+      "y": 0.25
+     },
+     {
+      "k": "big",
+      "s": "THOUSANDS",
+      "at": 3.4,
+      "sub": "of teeth in a lifetime",
+      "x": 0.3,
+      "y": 0.2,
+      "z": 90
+     },
+     {
+      "k": "stamp",
+      "s": "REMEMBER THAT",
+      "at": 6.2,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 6.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "k34",
+   "start": 101.4,
+   "end": 110.74,
+   "line": "Day one, you head for shallow water where it's warmer. Monterey's kelp forest is right there, tall and gold and calm, a perfect place to hide.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "kelp": 40,
+    "floor": -12,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -12,
+       -5,
+       3
+      ],
+      "to": [
+       4,
+       -4,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      -6,
+      -4,
+      12
+     ],
+     "p2": [
+      2,
+      -4,
+      10
+     ],
+     "l": [
+      -6,
+      -5,
+      0
+     ],
+     "l2": [
+      3,
+      -5,
+      -2
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "DAY 1",
+      "sub": "shallow water",
+      "f": 0.1,
+      "at": 0.2
+     },
+     {
+      "k": "name",
+      "s": "KELP FOREST",
+      "sub": "Monterey Bay",
+      "at": 3.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k36",
+   "start": 110.74,
+   "end": 113.56,
+   "line": "So will you stop. That's a mistake.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "kelp": 40,
+    "floor": -12,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       2,
+       -6,
+       0
+      ],
+      "to": [
+       2.3,
+       -6,
+       0
+      ],
+      "yaw": 1.4,
+      "sp": 0.15
+     }
+    ],
+    "c": {
+     "p": [
+      5,
+      -5.2,
+      3.2
+     ],
+     "l": [
+      2,
+      -6,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "MISTAKE",
+      "at": 1.4,
+      "c": "#e2352b",
+      "z": 90
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k38",
+   "start": 113.56,
+   "end": 120.48,
+   "line": "Like great whites today, you most likely breathe by swimming, pushing water over your gills. Stop moving and you stop breathing.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       0.8,
+       0
+      ],
+      "to": [
+       0,
+       0.8,
+       0
+      ],
+      "yaw": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.4,
+      1.0,
+      3.2
+     ],
+     "l": [
+      0.4,
+      0.8,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "BREATHES BY SWIMMING",
+      "at": 0.3,
+      "sub": "water pushed over the gills",
+      "y": 0.18
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "GILLS",
+      "at": 1.2,
+      "off": [
+       0.45,
+       0.85,
+       0.15
+      ]
+     },
+     {
+      "k": "stamp",
+      "s": "STOP = NO AIR",
+      "at": 4.8,
+      "c": "#e2352b",
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.2,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 4.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l40",
+   "start": 120.48,
+   "end": 123.04,
+   "line": "Lesson one, keep moving.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "kelp": 30,
+    "floor": -12,
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -1.5,
+       -5,
+       0
+      ],
+      "to": [
+       1.5,
+       -5,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "les",
+      "n": 1,
+      "s": "KEEP MOVING",
+      "at": 0.15
+     },
+     {
+      "k": "lesson",
+      "n": 1,
+      "at": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g41",
+   "start": 123.04,
+   "end": 130.6,
+   "line": "And you're not the only shark baby in the bay. Since 2014, young great whites have been showing up here, pushed north by warming water.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -6,
+       -5,
+       0
+      ],
+      "to": [
+       2,
+       -5,
+       0
+      ]
+     },
+     {
+      "n": "gw",
+      "L": 2.3,
+      "from": [
+       -2,
+       -3,
+       -5
+      ],
+      "to": [
+       7,
+       -3,
+       -4
+      ]
+     },
+     {
+      "n": "gw",
+      "L": 2.1,
+      "from": [
+       -9,
+       -7,
+       -7
+      ],
+      "to": [
+       0,
+       -6,
+       -6
+      ],
+      "ph": 0.7
+     },
+     {
+      "n": "gw",
+      "L": 2.4,
+      "from": [
+       4,
+       -4,
+       -9
+      ],
+      "to": [
+       12,
+       -4,
+       -8
+      ],
+      "ph": 1.3
+     }
+    ],
+    "c": {
+     "p": [
+      -2,
+      -4,
+      9
+     ],
+     "p2": [
+      2,
+      -4,
+      8
+     ],
+     "l": [
+      0,
+      -5,
+      -4
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "YOUNG GREAT WHITES",
+      "sub": "since 2014",
+      "at": 0.4
+     },
+     {
+      "k": "stamp",
+      "s": "PUSHED NORTH BY WARM WATER",
+      "at": 2.4,
+      "y": 0.84,
+      "z": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g43",
+   "start": 130.6,
+   "end": 135.2,
+   "line": "Most of them are under two and a half meters. Basically, your size.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "gw",
+      "L": 2.4,
+      "from": [
+       -1.4,
+       0.6,
+       0
+      ],
+      "to": [
+       -1.4,
+       0.6,
+       0
+      ],
+      "yaw": 1.5708
+     },
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       1.4,
+       0.6,
+       0
+      ],
+      "to": [
+       1.4,
+       0.6,
+       0
+      ],
+      "yaw": 1.5708
+     }
+    ],
+    "props": [],
+    "c": {
+     "p": [
+      0.0,
+      1.7795999999999998,
+      7.33
+     ],
+     "l": [
+      0.0,
+      0.54,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "UNDER 2.5 m",
+      "at": 0.3,
+      "dx": -120
+     },
+     {
+      "k": "lead",
+      "a": 1,
+      "s": "YOU: 2 m",
+      "at": 1.0,
+      "dx": 120
+     },
+     {
+      "k": "stamp",
+      "s": "BASICALLY YOUR SIZE",
+      "at": 2.4,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 1.0,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g45",
+   "start": 135.2,
+   "end": 141.58,
+   "line": "One of them has been here longer. It knows the bay. It doesn't know what you are, so it does what sharks do.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       -6,
+       0
+      ],
+      "to": [
+       1,
+       -6,
+       0
+      ]
+     },
+     {
+      "n": "gw",
+      "L": 2.6,
+      "from": [
+       -5,
+       -5,
+       -5
+      ],
+      "to": [
+       4,
+       -5.5,
+       -2
+      ],
+      "scar": false
+     }
+    ],
+    "c": {
+     "p": [
+      -1,
+      -5,
+      7
+     ],
+     "l": [
+      0,
+      -5.6,
+      -1
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 1,
+      "s": "THE LOCAL",
+      "at": 0.6
+     },
+     {
+      "k": "stamp",
+      "s": "IT BITES FIRST",
+      "at": 5.2,
+      "c": "#e2352b",
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 5.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g48",
+   "start": 141.58,
+   "end": 147.52,
+   "line": "It bites first. You lose. One scar across your snout and you're gone.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       0,
+       -6,
+       0
+      ],
+      "to": [
+       6,
+       -5.5,
+       1
+      ],
+      "t0": 1.1
+     },
+     {
+      "n": "gw",
+      "L": 2.6,
+      "from": [
+       -4,
+       -6,
+       -1.6
+      ],
+      "to": [
+       -1.3,
+       -6,
+       -0.9
+      ],
+      "t1": 1.0,
+      "bite": [
+       0.5,
+       0.6
+      ],
+      "sp": 2
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -5.6,
+      4.5
+     ],
+     "l": [
+      -0.5,
+      -6,
+      0
+     ],
+     "fov": 46,
+     "sh": 0.25,
+     "sht": 0.95,
+     "shd": 0.6
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "YOU LOSE",
+      "at": 1.4,
+      "c": "#e2352b",
+      "z": 90,
+      "y": 0.25
+     },
+     {
+      "k": "stamp",
+      "s": "+1 SCAR",
+      "at": 2.8,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.5,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 0.95,
+     "name": "impact",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "g51",
+   "start": 147.52,
+   "end": 150.12,
+   "line": "Round one to the locals.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2,
+      "from": [
+       -3,
+       -6,
+       0
+      ],
+      "to": [
+       3,
+       -6,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      1.4,
+      0.1,
+      0.45
+     ],
+     "p2": [
+      1.6,
+      0.1,
+      0.45
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "score",
+      "l": "LOCALS",
+      "r": "YOU",
+      "a": 1,
+      "b": 0,
+      "at": 0.3,
+      "big": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "stinger",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "y52",
+   "start": 150.12,
+   "end": 159.92,
+   "line": "Year one, you've grown about the width of your hand. One fossil megalodon grew around 16 centimeters a year. Still half a kayak, if we're being generous.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2.16,
+      "from": [
+       1.0,
+       0.6,
+       0.8
+      ],
+      "to": [
+       1.0,
+       0.6,
+       0.8
+      ],
+      "yaw": 1.5708,
+      "scar": true
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       0,
+       0.2,
+       -1.2
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.0,
+      1.7544,
+      7.120000000000001
+     ],
+     "l": [
+      0.0,
+      0.54,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "YEAR 1",
+      "sub": "2.16 m",
+      "f": 0.16,
+      "at": 0.2
+     },
+     {
+      "k": "big",
+      "s": "+16 cm / YEAR",
+      "at": 1.0,
+      "sub": "one fossil megalodon",
+      "y": 0.18
+     },
+     {
+      "k": "stamp",
+      "s": "STILL \u00bd KAYAK",
+      "at": 5.6,
+      "y": 0.85
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 5.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "f55",
+   "start": 159.92,
+   "end": 167.84,
+   "line": "You're hungry all the time and there's food everywhere. Fish squid and those furry things floating on the surface.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "props": [
+     {
+      "k": "school",
+      "n": 140,
+      "r": 3,
+      "at": [
+       -3,
+       -5,
+       -4
+      ]
+     }
+    ],
+    "a": [
+     {
+      "n": "squid",
+      "L": 0.8,
+      "from": [
+       3,
+       -4,
+       -2
+      ],
+      "to": [
+       5,
+       -3.5,
+       -2
+      ],
+      "ph": 0.3
+     },
+     {
+      "n": "otter",
+      "L": 1.3,
+      "from": [
+       -1,
+       0.05,
+       -3
+      ],
+      "to": [
+       -1,
+       0.05,
+       -3
+      ],
+      "yaw": 0,
+      "bob": 0.03
+     },
+     {
+      "n": "otter",
+      "L": 1.3,
+      "from": [
+       2,
+       0.05,
+       -5
+      ],
+      "to": [
+       2,
+       0.05,
+       -5
+      ],
+      "yaw": 1.2,
+      "bob": 0.03,
+      "ph": 1
+     },
+     {
+      "n": "meg",
+      "L": 2.2,
+      "from": [
+       -8,
+       -8,
+       2
+      ],
+      "to": [
+       -2,
+       -7,
+       1
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -6,
+      9
+     ],
+     "l": [
+      0,
+      -3,
+      -3
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "SQUID",
+      "at": 3.3
+     },
+     {
+      "k": "stamp",
+      "s": "FOOD EVERYWHERE",
+      "at": 1.2,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 3.3,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "f57",
+   "start": 167.84,
+   "end": 170.18,
+   "line": "Sea otters, you bite one.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "otter",
+      "L": 1.3,
+      "from": [
+       0,
+       0.05,
+       0
+      ],
+      "to": [
+       0,
+       0.05,
+       0
+      ],
+      "yaw": 1.5708,
+      "bob": 0.03
+     },
+     {
+      "n": "meg",
+      "L": 2.2,
+      "from": [
+       -1,
+       -6,
+       0
+      ],
+      "to": [
+       0,
+       -0.4,
+       0
+      ],
+      "scar": true,
+      "e": "in",
+      "bite": [
+       1.6,
+       0.9
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      4,
+      -4.5,
+      5
+     ],
+     "l": [
+      0,
+      -2.6,
+      0
+     ],
+     "fov": 50,
+     "sh": 0.15,
+     "sht": 2.0,
+     "shd": 0.4
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "CHOMP",
+      "at": 2.0,
+      "c": "#e2352b",
+      "z": 90,
+      "x": 0.7,
+      "y": 0.25
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -10
+    },
+    {
+     "at": 2.0,
+     "name": "impact",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "f58",
+   "start": 170.18,
+   "end": 175.36,
+   "line": "It's all fur and no fat. It tastes like a wet sweater. You let it go.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "otter",
+      "L": 1.3,
+      "from": [
+       0,
+       0.4,
+       0
+      ],
+      "to": [
+       0,
+       0.4,
+       0
+      ],
+      "yaw": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      1.2,
+      2.6
+     ],
+     "l": [
+      0,
+      0.3,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "ALL FUR",
+      "at": 0.2,
+      "off": [
+       0,
+       0.1,
+       0
+      ]
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "NO FAT",
+      "at": 0.8,
+      "dx": -160,
+      "off": [
+       0.3,
+       0.05,
+       0
+      ]
+     },
+     {
+      "k": "stamp",
+      "s": "WET SWEATER",
+      "at": 1.6,
+      "c": "#2c6fb0",
+      "y": 0.84
+     },
+     {
+      "k": "stamp",
+      "s": "LET GO",
+      "at": 3.6,
+      "c": "#e2352b",
+      "x": 0.75,
+      "y": 0.25
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "f61",
+   "start": 175.36,
+   "end": 188.78,
+   "line": "You're not the first shark to do that. In parts of California, white shark bites now account for more than half of the dead sea otters found on the beach and the sharks almost never eat them. They bite, they spit, they leave.",
+   "tpl": 1,
+   "p": {
+    "w": "beach",
+    "a": [
+     {
+      "n": "otter",
+      "L": 1.2,
+      "from": [
+       -2,
+       0.1,
+       6
+      ],
+      "to": [
+       -2,
+       0.1,
+       6
+      ],
+      "yaw": 1.5708,
+      "color": "#8b7a68"
+     },
+     {
+      "n": "otter",
+      "L": 1.2,
+      "from": [
+       0.5,
+       0.1,
+       7
+      ],
+      "to": [
+       0.5,
+       0.1,
+       7
+      ],
+      "yaw": 1.7,
+      "color": "#8b7a68"
+     },
+     {
+      "n": "otter",
+      "L": 1.2,
+      "from": [
+       3,
+       0.1,
+       6.3
+      ],
+      "to": [
+       3,
+       0.1,
+       6.3
+      ],
+      "yaw": 1.3,
+      "color": "#8b7a68"
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      3.4,
+      13
+     ],
+     "l": [
+      0.4,
+      0,
+      5
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "count",
+      "v": 50,
+      "pre": "> ",
+      "suf": "%",
+      "at": 0.5,
+      "d": 1.2,
+      "sub": "of dead sea otters found on beaches: white shark bites",
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "BITE.",
+      "at": 10.2,
+      "x": 0.25,
+      "y": 0.84
+     },
+     {
+      "k": "stamp",
+      "s": "SPIT.",
+      "at": 10.8,
+      "y": 0.84
+     },
+     {
+      "k": "stamp",
+      "s": "LEAVE.",
+      "at": 11.4,
+      "x": 0.75,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.5,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 10.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 10.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 11.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "l64",
+   "start": 188.78,
+   "end": 191.5,
+   "line": "Lesson two, don't bite what you can't eat.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 2.2,
+      "from": [
+       -1.5,
+       -5,
+       0
+      ],
+      "to": [
+       1.5,
+       -5,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "les",
+      "n": 2,
+      "s": "DON'T BITE WHAT YOU CAN'T EAT",
+      "at": 0.15
+     },
+     {
+      "k": "lesson",
+      "n": 2,
+      "at": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "f65",
+   "start": 191.5,
+   "end": 194.86,
+   "line": "The otter swims off, deeply offended.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "a": [
+     {
+      "n": "otter_swim",
+      "L": 1.2,
+      "from": [
+       0,
+       0.02,
+       0
+      ],
+      "to": [
+       3.5,
+       0.02,
+       -2
+      ]
+     }
+    ],
+    "props": [],
+    "c": {
+     "p": [
+      -2,
+      1.2,
+      4
+     ],
+     "l": [
+      2,
+      0,
+      -1
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "DEEPLY OFFENDED",
+      "at": 1.0,
+      "c": "#e2352b",
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "y66",
+   "start": 194.86,
+   "end": 198.92,
+   "line": "Year five, you're nearly three meters, two thirds of a kayak.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       0.6,
+       0.7,
+       0.8
+      ],
+      "to": [
+       0.6,
+       0.7,
+       0.8
+      ],
+      "yaw": 1.5708,
+      "scar": true
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       0,
+       0.2,
+       -1.2
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.0,
+      1.7544,
+      7.120000000000001
+     ],
+     "l": [
+      0.0,
+      0.54,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "YEAR 5",
+      "sub": "~3 m",
+      "f": 0.3,
+      "at": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "\u2154 KAYAK",
+      "at": 1.8,
+      "y": 0.85
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "w67",
+   "start": 198.92,
+   "end": 205.78,
+   "line": "And you're running hot. Chemistry and fossil teeth suggest megalodon kept its body about seven degrees warmer than the water.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       0,
+       0.8,
+       0
+      ],
+      "to": [
+       0,
+       0.8,
+       0
+      ],
+      "yaw": 1.5708,
+      "color": "#e06a3a"
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      1.3,
+      5.4
+     ],
+     "l": [
+      0,
+      0.8,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "RUNNING HOT",
+      "at": 0.2,
+      "c": "#e2352b",
+      "y": 0.2
+     },
+     {
+      "k": "big",
+      "s": "+7 \u00b0C",
+      "at": 1.8,
+      "sub": "warmer than the water",
+      "y": 0.8,
+      "c": "#e2352b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "w69",
+   "start": 205.78,
+   "end": 212.66,
+   "line": "That's great for speed. It's terrible for your grocery bill. A warm body burns fuel so you eat constantly.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       -14,
+       -5,
+       0
+      ],
+      "to": [
+       14,
+       -5,
+       0
+      ],
+      "sp": 2.2,
+      "e": "lin"
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4.5,
+      7
+     ],
+     "l": [
+      0,
+      -5,
+      0
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "FAST",
+      "at": 0.3,
+      "c": "#2e9b4f",
+      "x": 0.25,
+      "y": 0.25
+     },
+     {
+      "k": "stamp",
+      "s": "HUNGRY",
+      "at": 1.6,
+      "c": "#e2352b",
+      "x": 0.75,
+      "y": 0.25
+     },
+     {
+      "k": "stamp",
+      "s": "EAT CONSTANTLY",
+      "at": 4.4,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "w72",
+   "start": 212.66,
+   "end": 220.7,
+   "line": "A full grown one may have needed over 98 ,000 calories a day. That's about 300 cheeseburgers every single day.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "props": [
+     {
+      "k": "burgers",
+      "n": 300
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      3.6,
+      7.5
+     ],
+     "p2": [
+      0,
+      4.6,
+      8.5
+     ],
+     "l": [
+      0,
+      0,
+      2.2
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "count",
+      "v": 98000,
+      "suf": " cal / day",
+      "at": 0.2,
+      "d": 1.4,
+      "sub": "a full-grown megalodon, maybe",
+      "y": 0.16,
+      "z": 90
+     },
+     {
+      "k": "stamp",
+      "s": "\u2248 300 CHEESEBURGERS",
+      "at": 4.2,
+      "y": 0.86,
+      "z": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 4.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "m74",
+   "start": 220.7,
+   "end": 224.08,
+   "line": "So you move up the menu. California sea lions.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "sea_lion",
+      "L": 2.1,
+      "from": [
+       -4,
+       -3,
+       -2
+      ],
+      "to": [
+       4,
+       -2.5,
+       -1
+      ]
+     },
+     {
+      "n": "sea_lion",
+      "L": 1.9,
+      "from": [
+       -6,
+       -4.5,
+       -4
+      ],
+      "to": [
+       2,
+       -4,
+       -3
+      ],
+      "ph": 0.6
+     },
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       -12,
+       -7,
+       2
+      ],
+      "to": [
+       -5,
+       -6,
+       1
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4,
+      8
+     ],
+     "l": [
+      0,
+      -3.5,
+      -2
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "CALIFORNIA SEA LIONS",
+      "sub": "next on the menu",
+      "at": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "m76",
+   "start": 224.08,
+   "end": 231.16,
+   "line": "Then just up the coast at Anya Nuevo, elephant seals. Huge, slow on the sand and full of fat.",
+   "tpl": 1,
+   "p": {
+    "w": "beach",
+    "a": [
+     {
+      "n": "elephant_seal",
+      "L": 4,
+      "from": [
+       -3,
+       0.6,
+       7
+      ],
+      "to": [
+       -3,
+       0.6,
+       7
+      ],
+      "yaw": 1.2
+     },
+     {
+      "n": "elephant_seal",
+      "L": 3.4,
+      "from": [
+       2,
+       0.5,
+       9
+      ],
+      "to": [
+       2,
+       0.5,
+       9
+      ],
+      "yaw": 2.0
+     },
+     {
+      "n": "elephant_seal",
+      "L": 3,
+      "from": [
+       6,
+       0.45,
+       6.5
+      ],
+      "to": [
+       6,
+       0.45,
+       6.5
+      ],
+      "yaw": 1.0
+     }
+    ],
+    "c": {
+     "p": [
+      -6,
+      3,
+      18
+     ],
+     "p2": [
+      -4,
+      2.4,
+      15
+     ],
+     "l": [
+      1,
+      0.5,
+      6
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "A\u00d1O NUEVO",
+      "sub": "elephant seals",
+      "at": 0.4
+     },
+     {
+      "k": "stamp",
+      "s": "HUGE \u00b7 SLOW \u00b7 FAT",
+      "at": 3.5,
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 3.5,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "r78",
+   "start": 231.16,
+   "end": 237.82,
+   "line": "Which is exactly why the great white from day one is here too. It's bigger now, so are you.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "gw",
+      "L": 4,
+      "from": [
+       8,
+       -5,
+       -4
+      ],
+      "to": [
+       1,
+       -5,
+       -1
+      ]
+     },
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       -6,
+       -5,
+       1
+      ],
+      "to": [
+       -1,
+       -5,
+       0.5
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4.5,
+      10
+     ],
+     "l": [
+      0,
+      -5,
+      -1
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "THE LOCAL, BIGGER",
+      "at": 0.8
+     },
+     {
+      "k": "lead",
+      "a": 1,
+      "s": "YOU, BIGGER",
+      "at": 2.4,
+      "dx": -150
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.8,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.4,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "r80",
+   "start": 237.82,
+   "end": 245.0,
+   "line": "You circle each other over the seals. Neither of you blinks. Great whites can't anyway. They roll their eyes back instead.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "gw",
+      "L": 4,
+      "from": [
+       4,
+       -6,
+       0
+      ],
+      "to": [
+       4,
+       -6,
+       0
+      ],
+      "orbit": [
+       0,
+       0,
+       3.6,
+       0.45,
+       0
+      ]
+     },
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       -4,
+       -6,
+       0
+      ],
+      "to": [
+       -4,
+       -6,
+       0
+      ],
+      "orbit": [
+       0,
+       0,
+       3.6,
+       0.45,
+       3.1416
+      ],
+      "scar": true
+     },
+     {
+      "n": "elephant_seal",
+      "L": 3,
+      "from": [
+       0,
+       -0.3,
+       0
+      ],
+      "to": [
+       0,
+       -0.3,
+       0
+      ],
+      "yaw": 0.5,
+      "bob": 0.05
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -1.2,
+      1
+     ],
+     "p2": [
+      0.5,
+      -1.4,
+      1.2
+     ],
+     "l": [
+      0,
+      -6,
+      0
+     ],
+     "fov": 70
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "NEITHER BLINKS",
+      "at": 2.0,
+      "y": 0.84
+     },
+     {
+      "k": "big",
+      "s": "Great whites roll their eyes back",
+      "at": 4.4,
+      "sub": "",
+      "y": 0.18,
+      "z": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "r84",
+   "start": 245.0,
+   "end": 249.7,
+   "line": "Then you both turn away. Round two, a draw.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "gw",
+      "L": 4,
+      "from": [
+       1,
+       -6,
+       0
+      ],
+      "to": [
+       9,
+       -6,
+       -4
+      ]
+     },
+     {
+      "n": "meg",
+      "L": 3,
+      "from": [
+       -1,
+       -6,
+       0
+      ],
+      "to": [
+       -9,
+       -6,
+       -4
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -5,
+      9
+     ],
+     "l": [
+      0,
+      -6,
+      -1
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "score",
+      "l": "LOCALS",
+      "r": "YOU",
+      "a": 1,
+      "b": 1,
+      "at": 2.2,
+      "big": true
+     },
+     {
+      "k": "stamp",
+      "s": "ROUND 2: DRAW",
+      "at": 2.6,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.2,
+     "name": "stinger",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "y86",
+   "start": 249.7,
+   "end": 256.1,
+   "line": "Year 10, you're about three and a half meters. Merely a whole kayak and the size of an adult male great white.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       0.75,
+       0.8
+      ],
+      "to": [
+       0,
+       0.75,
+       0.8
+      ],
+      "yaw": 1.5708,
+      "scar": true
+     },
+     {
+      "n": "gw",
+      "L": 3.5,
+      "from": [
+       0,
+       0.75,
+       2.6
+      ],
+      "to": [
+       0,
+       0.75,
+       2.6
+      ],
+      "yaw": 1.5708,
+      "color": "#9fb3bf"
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       0,
+       0.2,
+       -1.2
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.0,
+      1.8796,
+      7.33
+     ],
+     "l": [
+      0.0,
+      0.6,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "YEAR 10",
+      "sub": "~3.5 m",
+      "f": 0.45,
+      "at": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "= 1 KAYAK",
+      "at": 1.6,
+      "y": 0.85
+     },
+     {
+      "k": "lead",
+      "a": 1,
+      "s": "ADULT MALE GREAT WHITE",
+      "at": 3.0,
+      "dx": 200
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c88",
+   "start": 256.1,
+   "end": 258.24,
+   "line": "You cruise past cannery row.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -10,
+       -0.25,
+       -12
+      ],
+      "to": [
+       6,
+       -0.25,
+       -13
+      ],
+      "sp": 0.8,
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      -6,
+      2.2,
+      0
+     ],
+     "l": [
+      0,
+      0,
+      -16
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "CANNERY ROW",
+      "sub": "Monterey",
+      "at": 0.4
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c89",
+   "start": 258.24,
+   "end": 265.64,
+   "line": "In 1945, boats here landed about 250 ,000 tons of sardines. Two years later, it was under 20 ,000.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "props": [
+     {
+      "k": "bars",
+      "v": [
+       2.5,
+       0.2
+      ],
+      "c": [
+       "#2c6fb0",
+       "#e2352b"
+      ],
+      "at": [
+       -0.8,
+       0,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      1.6,
+      6
+     ],
+     "l": [
+      0,
+      1.1,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "SARDINES LANDED",
+      "at": 0.2,
+      "sub": "tons",
+      "y": 0.12,
+      "z": 70
+     },
+     {
+      "k": "big",
+      "s": "250,000",
+      "at": 0.8,
+      "sub": "1945",
+      "x": 0.4,
+      "y": 0.3,
+      "z": 60
+     },
+     {
+      "k": "big",
+      "s": "< 20,000",
+      "at": 4.8,
+      "sub": "1947",
+      "x": 0.6,
+      "y": 0.62,
+      "z": 60,
+      "c": "#e2352b"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c91",
+   "start": 265.64,
+   "end": 271.56,
+   "line": "The fish were gone and the canneries closed one by one. The last one shut in 1973.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "c": {
+     "p": [
+      0,
+      6,
+      -190
+     ],
+     "p2": [
+      10,
+      5,
+      -200
+     ],
+     "l": [
+      0,
+      4,
+      -282
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "CANNERIES CLOSED",
+      "at": 0.4,
+      "y": 0.2
+     },
+     {
+      "k": "big",
+      "s": "LAST ONE: 1973",
+      "at": 3.0,
+      "sub": "",
+      "y": 0.8,
+      "z": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c93",
+   "start": 271.56,
+   "end": 278.1,
+   "line": "The aquarium stands on that spot today. So this bay has already been emptied once and not by a shark.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "c": {
+     "p": [
+      -10,
+      4,
+      -200
+     ],
+     "p2": [
+      -14,
+      3.5,
+      -205
+     ],
+     "l": [
+      -5,
+      4,
+      -282
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "THE AQUARIUM",
+      "sub": "on the old cannery site",
+      "at": 0.3
+     },
+     {
+      "k": "stamp",
+      "s": "EMPTIED ONCE",
+      "at": 2.2,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "NOT BY A SHARK",
+      "at": 3.6,
+      "c": "#e2352b",
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s95",
+   "start": 278.1,
+   "end": 281.72,
+   "line": "It's spring. Gray whales are passing with their calves.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "gray_whale",
+      "L": 13,
+      "from": [
+       -20,
+       -6,
+       -10
+      ],
+      "to": [
+       6,
+       -6,
+       -8
+      ],
+      "sp": 0.6
+     },
+     {
+      "n": "gray_whale",
+      "L": 5,
+      "from": [
+       -20,
+       -4,
+       -4
+      ],
+      "to": [
+       6,
+       -4,
+       -3
+      ],
+      "sp": 0.8,
+      "ph": 0.5
+     }
+    ],
+    "c": {
+     "p": [
+      -2,
+      -5,
+      18
+     ],
+     "l": [
+      -4,
+      -5,
+      -6
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "GRAY WHALES",
+      "sub": "mothers and calves, spring",
+      "at": 0.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s97",
+   "start": 281.72,
+   "end": 283.66,
+   "line": "Humpbacks are lunging through anchovies.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "props": [
+     {
+      "k": "school",
+      "n": 160,
+      "r": 4,
+      "at": [
+       0,
+       -4,
+       -6
+      ],
+      "sp": 2
+     }
+    ],
+    "a": [
+     {
+      "n": "humpback",
+      "L": 14,
+      "from": [
+       0,
+       -18,
+       -6
+      ],
+      "to": [
+       0,
+       -1,
+       -6
+      ],
+      "yaw": 0
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -6,
+      20
+     ],
+     "l": [
+      0,
+      -5,
+      -6
+     ],
+     "fov": 54
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "HUMPBACKS",
+      "sub": "lunging through anchovies",
+      "at": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "s98",
+   "start": 283.66,
+   "end": 288.58,
+   "line": "For the first time in your life, you're one of the biggest things in the water.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -6,
+       -5,
+       2
+      ],
+      "to": [
+       4,
+       -5,
+       1
+      ],
+      "scar": true
+     },
+     {
+      "n": "gray_whale",
+      "L": 13,
+      "from": [
+       -30,
+       -9,
+       -20
+      ],
+      "to": [
+       -6,
+       -9,
+       -18
+      ],
+      "sp": 0.6
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      2.6,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      2.2,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "ONE OF THE BIGGEST THINGS HERE",
+      "at": 1.0,
+      "y": 0.84,
+      "z": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o99",
+   "start": 288.58,
+   "end": 290.66,
+   "line": "Then the water goes quiet.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "fog": [
+     3,
+     30
+    ],
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       -5,
+       0
+      ],
+      "to": [
+       0.5,
+       -5,
+       0
+      ],
+      "sp": 0.3,
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4.6,
+      6
+     ],
+     "p2": [
+      0,
+      -4.8,
+      4.5
+     ],
+     "l": [
+      0,
+      -5,
+      0
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "QUIET",
+      "at": 0.6,
+      "c": "#2c6fb0",
+      "y": 0.2
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o100",
+   "start": 290.66,
+   "end": 293.86,
+   "line": "Orcas, the biggest males can be around eight meters.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "orca",
+      "L": 8,
+      "from": [
+       -16,
+       -5,
+       -3
+      ],
+      "to": [
+       2,
+       -5,
+       -1
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      2,
+      -4.6,
+      10
+     ],
+     "l": [
+      -2,
+      -5,
+      -2
+     ],
+     "fov": 48
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "ORCAS",
+      "sub": "killer whales",
+      "at": 0.2
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "UP TO ~8 m",
+      "at": 1.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 1.3,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "o101",
+   "start": 293.86,
+   "end": 300.4,
+   "line": "Scientists watch 87 of their hunts in this canyon over 15 years. Most of the victims were sea lions and great whale calves.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "canyon": true,
+    "floor": -60,
+    "a": [
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -14,
+       -8,
+       -6
+      ],
+      "to": [
+       10,
+       -8,
+       -6
+      ]
+     },
+     {
+      "n": "orca",
+      "L": 6,
+      "from": [
+       -18,
+       -6,
+       -10
+      ],
+      "to": [
+       6,
+       -6,
+       -10
+      ],
+      "ph": 0.4
+     },
+     {
+      "n": "orca",
+      "L": 5,
+      "from": [
+       -20,
+       -10,
+       -3
+      ],
+      "to": [
+       4,
+       -10,
+       -3
+      ],
+      "ph": 0.9
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -6,
+      16
+     ],
+     "l": [
+      -2,
+      -8,
+      -6
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "count",
+      "v": 87,
+      "suf": " HUNTS",
+      "at": 0.3,
+      "d": 1.2,
+      "sub": "watched in Monterey Canyon over 15 years",
+      "y": 0.18
+     },
+     {
+      "k": "stamp",
+      "s": "VICTIMS: SEA LIONS + GRAY WHALE CALVES",
+      "at": 3.8,
+      "y": 0.85,
+      "z": 50
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 3.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o103",
+   "start": 300.4,
+   "end": 302.68,
+   "line": "They hunt as a team.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -10,
+       -5,
+       -3
+      ],
+      "to": [
+       6,
+       -5,
+       -3
+      ]
+     },
+     {
+      "n": "orca",
+      "L": 6,
+      "from": [
+       -12,
+       -4,
+       1
+      ],
+      "to": [
+       4,
+       -4,
+       1
+      ],
+      "ph": 0.3
+     },
+     {
+      "n": "orca",
+      "L": 6.5,
+      "from": [
+       -13,
+       -7,
+       4
+      ],
+      "to": [
+       3,
+       -7,
+       4
+      ],
+      "ph": 0.6
+     },
+     {
+      "n": "orca",
+      "L": 5,
+      "from": [
+       -15,
+       -3,
+       -6
+      ],
+      "to": [
+       1,
+       -3,
+       -6
+      ],
+      "ph": 0.9
+     }
+    ],
+    "c": {
+     "p": [
+      -4,
+      -2,
+      16
+     ],
+     "l": [
+      0,
+      -5,
+      0
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "THEY HUNT AS A TEAM",
+      "at": 0.4,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o104",
+   "start": 302.68,
+   "end": 312.18,
+   "line": "Every great white nearby is already leaving. When Orcas visited the Farallon Islands just up the coast, tagged white sharks fled within minutes and didn't come back for the rest of the season.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "gw",
+      "L": 4,
+      "from": [
+       0,
+       -5,
+       0
+      ],
+      "to": [
+       14,
+       -5,
+       -10
+      ],
+      "sp": 2,
+      "ph": 0.2
+     },
+     {
+      "n": "gw",
+      "L": 3.6,
+      "from": [
+       -3,
+       -7,
+       2
+      ],
+      "to": [
+       12,
+       -7,
+       -9
+      ],
+      "sp": 2
+     }
+    ],
+    "c": {
+     "p": [
+      -3,
+      -5,
+      4
+     ],
+     "l": [
+      3,
+      -5.5,
+      -3
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "EVERY GREAT WHITE LEAVES",
+      "at": 0.3,
+      "y": 0.84
+     },
+     {
+      "k": "name",
+      "s": "FARALLON ISLANDS",
+      "sub": "tagged white sharks fled within minutes",
+      "at": 2.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "swish",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o106",
+   "start": 312.18,
+   "end": 316.8,
+   "line": "You don't leave. You're big now. You stay to watch.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       -5,
+       2
+      ],
+      "to": [
+       0.4,
+       -5,
+       2
+      ],
+      "sp": 0.4,
+      "scar": true
+     },
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -18,
+       -7,
+       -8
+      ],
+      "to": [
+       12,
+       -7,
+       -8
+      ],
+      "ph": 0.2
+     }
+    ],
+    "c": {
+     "p": [
+      3,
+      -4.4,
+      7
+     ],
+     "l": [
+      0,
+      -5,
+      -2
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "YOU DON'T LEAVE",
+      "at": 0.2,
+      "c": "#e2352b",
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "YOU'RE BIG NOW",
+      "at": 1.3,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o109",
+   "start": 316.8,
+   "end": 320.08,
+   "line": "Honestly, this is the part I'd watch through my fingers.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "dark": true,
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       -5,
+       0
+      ],
+      "to": [
+       0.3,
+       -5,
+       0
+      ],
+      "sp": 0.4,
+      "scar": true
+     },
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -14,
+       -6,
+       -10
+      ],
+      "to": [
+       -2,
+       -6,
+       -6
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      2.5,
+      -4.6,
+      3
+     ],
+     "p2": [
+      2.0,
+      -4.7,
+      2.4
+     ],
+     "l": [
+      0,
+      -5,
+      -2
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "WATCH THROUGH YOUR FINGERS",
+      "at": 0.4,
+      "y": 0.84,
+      "z": 56
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o110",
+   "start": 320.08,
+   "end": 325.34,
+   "line": "A tail slams into your side, then another. You've never been hit by something that planned it.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       -5,
+       0
+      ],
+      "to": [
+       1.2,
+       -5.2,
+       0.4
+      ],
+      "scar": true
+     },
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -6,
+       -4.8,
+       -2
+      ],
+      "to": [
+       -1.5,
+       -4.8,
+       -0.5
+      ],
+      "t1": 0.8,
+      "sp": 2
+     },
+     {
+      "n": "orca",
+      "L": 6.5,
+      "from": [
+       6,
+       -5.3,
+       -2
+      ],
+      "to": [
+       1.8,
+       -5.1,
+       -0.4
+      ],
+      "t0": 0.9,
+      "t1": 1.7,
+      "sp": 2
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -3.6,
+      7
+     ],
+     "l": [
+      0,
+      -5,
+      0
+     ],
+     "fov": 50,
+     "sh": 0.3,
+     "sht": 0.8,
+     "shd": 1.4
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "SLAM",
+      "at": 0.8,
+      "c": "#e2352b",
+      "x": 0.3,
+      "y": 0.25
+     },
+     {
+      "k": "stamp",
+      "s": "SLAM",
+      "at": 1.7,
+      "c": "#e2352b",
+      "x": 0.7,
+      "y": 0.3
+     },
+     {
+      "k": "stamp",
+      "s": "PLANNED.",
+      "at": 3.2,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.7,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 0.8,
+     "name": "impact",
+     "gain": -9
+    }
+   ]
+  },
+  {
+   "id": "o112",
+   "start": 325.34,
+   "end": 327.9,
+   "line": "You run. They let you.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       0,
+       -5,
+       0
+      ],
+      "to": [
+       16,
+       -5,
+       -6
+      ],
+      "sp": 2.2,
+      "e": "in",
+      "scar": true
+     },
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -4,
+       -5,
+       -1
+      ],
+      "to": [
+       -2,
+       -5,
+       -1
+      ]
+     },
+     {
+      "n": "orca",
+      "L": 6.5,
+      "from": [
+       -5,
+       -6,
+       2
+      ],
+      "to": [
+       -3,
+       -6,
+       2
+      ],
+      "ph": 0.4
+     }
+    ],
+    "c": {
+     "p": [
+      -8,
+      -4.5,
+      6
+     ],
+     "l": [
+      4,
+      -5,
+      -2
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "RUN",
+      "at": 0.1,
+      "c": "#e2352b",
+      "z": 90,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "THEY LET YOU",
+      "at": 1.1,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.1,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l114",
+   "start": 327.9,
+   "end": 331.32,
+   "line": "Lesson three, when the Orcas come, leave.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -2,
+       -5,
+       0
+      ],
+      "to": [
+       2,
+       -5,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "les",
+      "n": 3,
+      "s": "WHEN THE ORCAS COME, LEAVE",
+      "at": 0.15
+     },
+     {
+      "k": "lesson",
+      "n": 3,
+      "at": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "v115",
+   "start": 331.32,
+   "end": 336.0,
+   "line": "A whale watching boat out of Moss Landing saw everything. 30 people, 30 foams.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "props": [
+     {
+      "k": "boat",
+      "at": [
+       0,
+       0,
+       -4
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -12,
+       -0.25,
+       6
+      ],
+      "to": [
+       8,
+       -0.25,
+       5
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      -14,
+      5,
+      22
+     ],
+     "l": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "MOSS LANDING",
+      "sub": "whale-watching boat",
+      "at": 0.3
+     },
+     {
+      "k": "stamp",
+      "s": "30 PEOPLE \u00b7 30 PHONES",
+      "at": 2.6,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 2.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "v117",
+   "start": 336.0,
+   "end": 345.44,
+   "line": "The last time a video from these waters went viral, it was 2015 and a humpback landed on two kayakers. They were fine. That video passed 600 ,000 views within days.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "props": [
+     {
+      "k": "kayak",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "rot": 1.5708,
+      "rate": 0
+     }
+    ],
+    "a": [
+     {
+      "n": "humpback",
+      "L": 14,
+      "from": [
+       -2,
+       -9,
+       -3
+      ],
+      "to": [
+       -1,
+       2.5,
+       -1
+      ],
+      "yaw": 1.2,
+      "e": "out",
+      "t1": 2.4
+     }
+    ],
+    "c": {
+     "p": [
+      6,
+      2.5,
+      24
+     ],
+     "l": [
+      0,
+      2,
+      0
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "2015",
+      "at": 0.2,
+      "sub": "a humpback landed on two kayakers",
+      "y": 0.16,
+      "z": 80
+     },
+     {
+      "k": "stamp",
+      "s": "THEY WERE FINE",
+      "at": 5.2,
+      "c": "#2e9b4f",
+      "y": 0.84
+     },
+     {
+      "k": "count",
+      "v": 600000,
+      "at": 5.8,
+      "d": 1.2,
+      "suf": " views",
+      "sub": "within days",
+      "x": 0.7,
+      "y": 0.55,
+      "z": 70
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 5.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 5.8,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "v120",
+   "start": 345.44,
+   "end": 352.46,
+   "line": "Yours does better. The comments are less impressed, fake. It's a basking shark. AI, look at the fins.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -3,
+       -0.25,
+       -2
+      ],
+      "to": [
+       0.5,
+       -0.25,
+       -2
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      2.4,
+      3,
+      7
+     ],
+     "l": [
+      2.4,
+      0,
+      -2
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "phone",
+      "views": "more than 600,000 views",
+      "cm": [
+       "fake",
+       "it's a basking shark",
+       "AI, look at the fins"
+      ],
+      "cat": 1.8,
+      "gap": 1.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0,
+     "name": "phonebuzz",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "v124",
+   "start": 352.46,
+   "end": 355.6,
+   "line": "Then a news helicopter finds you, live.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -4,
+       -0.25,
+       0
+      ],
+      "to": [
+       3,
+       -0.25,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      -8,
+      16,
+      14
+     ],
+     "p2": [
+      -5,
+      14,
+      10
+     ],
+     "l": [
+      -1,
+      0,
+      0
+     ],
+     "l2": [
+      1,
+      0,
+      0
+     ],
+     "fov": 34,
+     "sh": 0.15
+    },
+    "o": [
+     {
+      "k": "live",
+      "at": 0.4,
+      "s": "GIANT SHARK IN MONTEREY BAY?"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 0,
+     "name": "impact",
+     "gain": -9
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "l125",
+   "start": 355.6,
+   "end": 358.98,
+   "line": "Lesson four, everything with an engine has a camera.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "props": [
+     {
+      "k": "heli",
+      "at": [
+       -8,
+       12,
+       -12
+      ],
+      "to": [
+       10,
+       13,
+       -14
+      ]
+     },
+     {
+      "k": "boat",
+      "at": [
+       14,
+       0,
+       -20
+      ],
+      "rot": 0.4
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      3,
+      14
+     ],
+     "l": [
+      0,
+      6,
+      -12
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "les",
+      "n": 4,
+      "s": "EVERYTHING WITH AN ENGINE HAS A CAMERA",
+      "at": 0.15
+     },
+     {
+      "k": "lesson",
+      "n": 4,
+      "at": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "v126",
+   "start": 358.98,
+   "end": 364.44,
+   "line": "And here's what nobody points out. In every one of those videos, you never touch a kayak.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -8,
+       -3.2,
+       0
+      ],
+      "to": [
+       8,
+       -3.2,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "rot": 0
+     }
+    ],
+    "c": {
+     "p": [
+      2,
+      -9,
+      8
+     ],
+     "l": [
+      0,
+      -2,
+      0
+     ],
+     "fov": 52
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "NEVER TOUCHES A KAYAK",
+      "at": 2.2,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l128",
+   "start": 364.44,
+   "end": 367.3,
+   "line": "Lesson two, plastic isn't food.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -2,
+       -5,
+       0
+      ],
+      "to": [
+       2,
+       -5,
+       0
+      ],
+      "scar": true
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "p2": [
+      3.5,
+      0.15,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "les",
+      "n": 2,
+      "s": "PLASTIC ISN'T FOOD",
+      "at": 0.15
+     },
+     {
+      "k": "lesson",
+      "n": 2,
+      "at": 0.15
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.15,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "d129",
+   "start": 367.3,
+   "end": 370.28,
+   "line": "Now Monterey has to decide what to do with you.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "c": {
+     "p": [
+      40,
+      30,
+      50
+     ],
+     "p2": [
+      30,
+      24,
+      40
+     ],
+     "l": [
+      0,
+      0,
+      -40
+     ],
+     "fov": 42
+    },
+    "o": [
+     {
+      "k": "menu",
+      "title": "MONTEREY'S CHOICE",
+      "opts": [
+       "THE AQUARIUM",
+       "CATCH AND MOVE",
+       "LEAVE IT ALONE"
+      ],
+      "at": 0.3
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "d130",
+   "start": 370.28,
+   "end": 374.02,
+   "line": "Option one, the aquarium. It has done this before.",
+   "tpl": 1,
+   "p": {
+    "w": "tank",
+    "a": [
+     {
+      "n": "gw",
+      "L": 1.8,
+      "from": [
+       -4,
+       3,
+       -4
+      ],
+      "to": [
+       4,
+       3,
+       -4
+      ],
+      "sp": 0.8
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      2.8,
+      4.5
+     ],
+     "l": [
+      0,
+      3,
+      -4
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "menu",
+      "title": "MONTEREY'S CHOICE",
+      "opts": [
+       "THE AQUARIUM",
+       "CATCH AND MOVE",
+       "LEAVE IT ALONE"
+      ],
+      "pick": 0,
+      "pickAt": 0.4,
+      "at": 0,
+      "to": 2.2
+     },
+     {
+      "k": "stamp",
+      "s": "DONE IT BEFORE",
+      "at": 2.4,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "d132",
+   "start": 374.02,
+   "end": 381.22,
+   "line": "In 2004, it kept the young great white on display for 198 days, a world record. Then it let her go.",
+   "tpl": 1,
+   "p": {
+    "w": "tank",
+    "a": [
+     {
+      "n": "gw",
+      "L": 1.9,
+      "from": [
+       -5,
+       3.2,
+       -4
+      ],
+      "to": [
+       5,
+       2.8,
+       -4
+      ],
+      "sp": 0.8
+     }
+    ],
+    "c": {
+     "p": [
+      -2,
+      2.6,
+      7
+     ],
+     "p2": [
+      2,
+      2.6,
+      7
+     ],
+     "l": [
+      0,
+      3,
+      -4
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "2004",
+      "at": 0.2,
+      "sub": "a young great white on display",
+      "y": 0.15,
+      "z": 80
+     },
+     {
+      "k": "count",
+      "v": 198,
+      "suf": " DAYS",
+      "at": 1.6,
+      "d": 1.2,
+      "sub": "world record",
+      "x": 0.75,
+      "y": 0.5,
+      "z": 80
+     },
+     {
+      "k": "stamp",
+      "s": "THEN THEY LET HER GO",
+      "at": 5.0,
+      "c": "#2e9b4f",
+      "y": 0.86
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 5.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "d134",
+   "start": 381.22,
+   "end": 385.08,
+   "line": "She'd grown too big and she'd started eating her tank mates.",
+   "tpl": 1,
+   "p": {
+    "w": "tank",
+    "a": [
+     {
+      "n": "gw",
+      "L": 2.4,
+      "from": [
+       -4,
+       3,
+       -4
+      ],
+      "to": [
+       4,
+       3,
+       -4
+      ],
+      "bite": [
+       1.6,
+       0.7
+      ]
+     },
+     {
+      "n": "fish",
+      "L": 0.4,
+      "from": [
+       2,
+       3,
+       -4
+      ],
+      "to": [
+       3.5,
+       3,
+       -4
+      ],
+      "ph": 0.5
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      2.6,
+      6
+     ],
+     "l": [
+      0,
+      3,
+      -4
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "TOO BIG",
+      "at": 0.3,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "ATE HER TANK MATES",
+      "at": 1.6,
+      "c": "#e2352b",
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d135",
+   "start": 385.08,
+   "end": 391.5,
+   "line": "You wouldn't last that long. Lesson one, a tank is just an expensive way to stop moving.",
+   "tpl": 1,
+   "p": {
+    "w": "tank",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -2.5,
+       3,
+       -4
+      ],
+      "to": [
+       -2.2,
+       3,
+       -4
+      ],
+      "yaw": 1.5708,
+      "sp": 0.2,
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      2.6,
+      6
+     ],
+     "l": [
+      0,
+      3,
+      -4
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "YOU WOULDN'T LAST",
+      "at": 0.2,
+      "c": "#e2352b",
+      "y": 0.2
+     },
+     {
+      "k": "les",
+      "n": 1,
+      "s": "A TANK = AN EXPENSIVE WAY TO STOP MOVING",
+      "at": 1.6
+     },
+     {
+      "k": "lesson",
+      "n": 1,
+      "at": 1.6
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "ding",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "d137",
+   "start": 391.5,
+   "end": 398.98,
+   "line": "Option two, catch you and move you. Move you where exactly? Nobody else is asking for a shark the size of a kayak.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "props": [
+     {
+      "k": "boat",
+      "at": [
+       3,
+       0,
+       -2
+      ],
+      "rot": 1.2
+     }
+    ],
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -2,
+       -0.25,
+       4
+      ],
+      "to": [
+       0,
+       -0.25,
+       4
+      ],
+      "sp": 0.4,
+      "scar": true
+     }
+    ],
+    "c": {
+     "p": [
+      -9,
+      4,
+      14
+     ],
+     "l": [
+      0,
+      0,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "menu",
+      "title": "MONTEREY'S CHOICE",
+      "opts": [
+       "THE AQUARIUM",
+       "CATCH AND MOVE",
+       "LEAVE IT ALONE"
+      ],
+      "pick": 1,
+      "pickAt": 0.3,
+      "at": 0,
+      "to": 2.0
+     },
+     {
+      "k": "stamp",
+      "s": "MOVE YOU WHERE?",
+      "at": 2.4,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "NOBODY WANTS A KAYAK-SIZED SHARK",
+      "at": 4.2,
+      "y": 0.84,
+      "z": 54
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "d140",
+   "start": 398.98,
+   "end": 409.02,
+   "line": "Option three, leave you alone. You're inside the Monterey Bay National Marine Sanctuary, one of the biggest in the United States. It's larger than the whole state of Connecticut.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "c": {
+     "p": [
+      60,
+      70,
+      70
+     ],
+     "p2": [
+      45,
+      60,
+      55
+     ],
+     "l": [
+      0,
+      0,
+      -60
+     ],
+     "fov": 44
+    },
+    "o": [
+     {
+      "k": "menu",
+      "title": "MONTEREY'S CHOICE",
+      "opts": [
+       "THE AQUARIUM",
+       "CATCH AND MOVE",
+       "LEAVE IT ALONE"
+      ],
+      "pick": 2,
+      "pickAt": 0.3,
+      "at": 0,
+      "to": 2.4
+     },
+     {
+      "k": "name",
+      "s": "MONTEREY BAY",
+      "sub": "National Marine Sanctuary",
+      "at": 2.8
+     },
+     {
+      "k": "stamp",
+      "s": "BIGGER THAN CONNECTICUT",
+      "at": 7.6,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0,
+     "name": "blip",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 7.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "t143",
+   "start": 409.02,
+   "end": 418.08,
+   "line": "Then a kid on the beach finds something in the sand, a tooth, triangle shaped, bigger than her hand, and it's white.",
+   "tpl": 1,
+   "p": {
+    "w": "beach",
+    "props": [
+     {
+      "k": "person",
+      "look": {
+       "shirt": "#e8562e",
+       "hair": "#5a3a1e"
+      },
+      "at": [
+       0,
+       0.08,
+       6
+      ],
+      "rot": 0.3,
+      "s": 0.7
+     },
+     {
+      "k": "tooth",
+      "c": "#fbfbf6",
+      "at": [
+       0.6,
+       0.2,
+       6.6
+      ],
+      "s": 0.22
+     }
+    ],
+    "c": {
+     "p": [
+      -3,
+      2.4,
+      11
+     ],
+     "p2": [
+      0.9,
+      0.7,
+      7.6
+     ],
+     "l": [
+      0.3,
+      0.4,
+      6.2
+     ],
+     "l2": [
+      0.6,
+      0.2,
+      6.6
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "A TOOTH",
+      "at": 2.4,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "WHITE.",
+      "at": 6.6,
+      "c": "#e2352b",
+      "z": 90,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 6.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "t144",
+   "start": 418.08,
+   "end": 425.16,
+   "line": "Fossil megalodon teeth are gray or black because minerals slowly replace them. A white one is fresh.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "props": [
+     {
+      "k": "slab",
+      "at": [
+       0,
+       1.0,
+       -0.7
+      ]
+     },
+     {
+      "k": "tooth",
+      "c": "#6f6d68",
+      "at": [
+       -0.7,
+       0.45,
+       0
+      ],
+      "s": 0.8,
+      "spin": 0.4
+     },
+     {
+      "k": "tooth",
+      "c": "#fbfbf6",
+      "at": [
+       0.7,
+       0.45,
+       0
+      ],
+      "s": 0.8,
+      "spin": -0.4
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      0.9,
+      3.2
+     ],
+     "l": [
+      0,
+      0.45,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "lead",
+      "p": 1,
+      "s": "FOSSIL: GRAY",
+      "at": 0.4,
+      "dx": -140
+     },
+     {
+      "k": "lead",
+      "p": 2,
+      "s": "FRESH: WHITE",
+      "at": 4.3,
+      "dx": 140
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 4.3,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "t146",
+   "start": 425.16,
+   "end": 439.38,
+   "line": "Scientists, the same people who tag great whites in this bay compare it with teeth from inland. Near Bakersfield, there's a layer of bones called shark tooth heel. It's about 15 million years old from when that valley was sea. Megalodon teeth are common in it.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "props": [
+     {
+      "k": "strata",
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      2.6,
+      7
+     ],
+     "p2": [
+      0,
+      2.0,
+      5.6
+     ],
+     "l": [
+      0,
+      1.2,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "SHARKTOOTH HILL",
+      "sub": "near Bakersfield, California",
+      "at": 3.6
+     },
+     {
+      "k": "big",
+      "s": "~15 MILLION YEARS",
+      "at": 7.4,
+      "sub": "when the valley was sea",
+      "y": 0.15,
+      "z": 80
+     },
+     {
+      "k": "stamp",
+      "s": "MEGALODON TEETH: COMMON",
+      "at": 11.8,
+      "y": 0.86
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 3.6,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 7.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 11.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "t150",
+   "start": 439.38,
+   "end": 449.14,
+   "line": "Sharks drop teeth their whole lives so one shark can leave thousands behind, including you. Same shape, same sawtooth edges, different color.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "props": [
+     {
+      "k": "slab",
+      "at": [
+       0,
+       1.0,
+       -0.7
+      ]
+     },
+     {
+      "k": "tooth",
+      "c": "#6f6d68",
+      "at": [
+       -0.7,
+       0.45,
+       0
+      ],
+      "s": 0.8,
+      "spin": 0.3
+     },
+     {
+      "k": "tooth",
+      "c": "#fbfbf6",
+      "at": [
+       0.7,
+       0.45,
+       0
+      ],
+      "s": 0.8,
+      "spin": 0.3
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      0.8,
+      2.8
+     ],
+     "l": [
+      0,
+      0.45,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "REMEMBER THAT?",
+      "at": 0.6,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "SAME SHAPE",
+      "at": 5.8,
+      "x": 0.3,
+      "y": 0.84
+     },
+     {
+      "k": "stamp",
+      "s": "DIFFERENT COLOR",
+      "at": 7.0,
+      "c": "#e2352b",
+      "x": 0.7,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 5.8,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 7.0,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "t152",
+   "start": 449.14,
+   "end": 453.58,
+   "line": "So Monterey picks option three with one condition. You get a tag.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 3.5,
+      "from": [
+       -3,
+       -5,
+       0
+      ],
+      "to": [
+       3,
+       -5,
+       0
+      ],
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "c": {
+     "on": 0,
+     "p": [
+      1.5,
+      0.35,
+      0.0
+     ],
+     "p2": [
+      1.3,
+      0.35,
+      0.0
+     ],
+     "l": [
+      0,
+      0,
+      0.1
+     ]
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "OPTION 3",
+      "at": 0.3,
+      "y": 0.2
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "TAGGED",
+      "at": 3.0,
+      "off": [
+       0,
+       0.6,
+       0
+      ]
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.0,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "y154",
+   "start": 453.58,
+   "end": 461.16,
+   "line": "You're 25, about six meters, one and a half kayaks, as big as the biggest great whites ever measured.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 6,
+      "from": [
+       0,
+       1.2,
+       1.2
+      ],
+      "to": [
+       0,
+       1.2,
+       1.2
+      ],
+      "yaw": 1.5708,
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       3,
+       0.2,
+       -1.8
+      ],
+      "rot": 1.5708,
+      "s": 0.5
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       -1,
+       0.2,
+       -1.8
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.0,
+      2.582,
+      9.850000000000001
+     ],
+     "l": [
+      0.0,
+      0.84,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "YEAR 25",
+      "sub": "~6 m",
+      "f": 0.6,
+      "at": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "1\u00bd KAYAKS",
+      "at": 2.4,
+      "y": 0.86
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "AS BIG AS THE BIGGEST GREAT WHITES",
+      "at": 4.4,
+      "dx": 0,
+      "dy": -220
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.4,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "r155",
+   "start": 461.16,
+   "end": 468.08,
+   "line": "At A\u00f1o Nuevo, you meet an old shark. It's the one from day one. It takes one look at you and leaves you the seal.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 6,
+      "from": [
+       -10,
+       -6,
+       2
+      ],
+      "to": [
+       -2,
+       -6,
+       1
+      ],
+      "scar": true,
+      "tag": true
+     },
+     {
+      "n": "gw",
+      "L": 4.5,
+      "from": [
+       4,
+       -5.5,
+       -1
+      ],
+      "to": [
+       12,
+       -5.5,
+       -8
+      ],
+      "t0": 3.2,
+      "scar": true
+     },
+     {
+      "n": "elephant_seal",
+      "L": 3,
+      "from": [
+       1,
+       -1,
+       -2
+      ],
+      "to": [
+       1,
+       -1,
+       -2
+      ],
+      "yaw": 0.8,
+      "bob": 0.05
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -4.5,
+      14
+     ],
+     "l": [
+      0,
+      -5,
+      -1
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "name",
+      "s": "A\u00d1O NUEVO",
+      "sub": "the old shark from day one",
+      "at": 0.4
+     },
+     {
+      "k": "stamp",
+      "s": "LEAVES YOU THE SEAL",
+      "at": 3.8,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 3.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "r158",
+   "start": 468.08,
+   "end": 470.62,
+   "line": "Round three, yours.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 6,
+      "from": [
+       -1,
+       -4,
+       0
+      ],
+      "to": [
+       1,
+       -2.5,
+       0
+      ],
+      "scar": true,
+      "tag": true,
+      "bite": [
+       0.4,
+       0.8
+      ]
+     },
+     {
+      "n": "elephant_seal",
+      "L": 3,
+      "from": [
+       1.5,
+       -1,
+       0
+      ],
+      "to": [
+       1.5,
+       -1,
+       0
+      ],
+      "yaw": 0.8,
+      "bob": 0.05
+     }
+    ],
+    "c": {
+     "p": [
+      5,
+      -5,
+      9
+     ],
+     "l": [
+      0,
+      -3,
+      0
+     ],
+     "fov": 46
+    },
+    "o": [
+     {
+      "k": "score",
+      "l": "LOCALS",
+      "r": "YOU",
+      "a": 1,
+      "b": 2,
+      "at": 0.2,
+      "big": true
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -12
+    },
+    {
+     "at": 0.4,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "y159",
+   "start": 470.62,
+   "end": 481.17,
+   "line": "Year 50, your tag says about 10 meters, two and a half kayaks. One real fossil megalodon was about nine meters at 46 years old, and you're still not done.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 10,
+      "from": [
+       0,
+       2,
+       2
+      ],
+      "to": [
+       0,
+       2,
+       2
+      ],
+      "yaw": 1.5708,
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       1,
+       0.2,
+       -2.5
+      ],
+      "rot": 1.5708
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       4,
+       0.2,
+       -2.5
+      ],
+      "rot": 1.5708,
+      "s": 0.5
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       -3,
+       0.2,
+       -2.5
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0.0,
+      3.686,
+      14.05
+     ],
+     "l": [
+      0.0,
+      1.2,
+      0
+     ],
+     "fov": 36
+    },
+    "o": [
+     {
+      "k": "age",
+      "s": "YEAR 50",
+      "sub": "~10 m",
+      "f": 0.77,
+      "at": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "2\u00bd KAYAKS",
+      "at": 1.4,
+      "y": 0.86
+     },
+     {
+      "k": "big",
+      "s": "ONE REAL FOSSIL: 9 m AT 46",
+      "at": 4.6,
+      "sub": "and still growing",
+      "y": 0.15,
+      "z": 64
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 4.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "y161",
+   "start": 481.17,
+   "end": 487.62,
+   "line": "Adults may have reached 15 to 18 meters. One 2025 estimate goes up to 24.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       0,
+       3,
+       2
+      ],
+      "to": [
+       0,
+       3,
+       2
+      ],
+      "yaw": 1.5708,
+      "scar": true,
+      "tag": true
+     },
+     {
+      "n": "meg",
+      "L": 24,
+      "from": [
+       0,
+       5,
+       -8
+      ],
+      "to": [
+       0,
+       5,
+       -8
+      ],
+      "yaw": 1.5708,
+      "color": "#9fb3bf",
+      "ol": false
+     }
+    ],
+    "props": [
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       -6.0,
+       0.2,
+       6
+      ],
+      "rot": 1.5708
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       -1.9000000000000004,
+       0.2,
+       6
+      ],
+      "rot": 1.5708
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       2.1999999999999993,
+       0.2,
+       6
+      ],
+      "rot": 1.5708
+     },
+     {
+      "k": "kayak",
+      "empty": true,
+      "at": [
+       6.299999999999999,
+       0.2,
+       6
+      ],
+      "rot": 1.5708
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      6,
+      34
+     ],
+     "p2": [
+      0,
+      8,
+      44
+     ],
+     "l": [
+      0,
+      3,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "15\u201318 m",
+      "at": 0.2,
+      "sub": "adults may have reached",
+      "y": 0.13,
+      "z": 90
+     },
+     {
+      "k": "stamp",
+      "s": "ONE 2025 ESTIMATE: 24 m",
+      "at": 3.6,
+      "y": 0.86
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "y163",
+   "start": 487.62,
+   "end": 495.24,
+   "line": "At around 16 meters, one 3D model gives you a stomach of about 9 ,600 liters. That's roughly 60 bathtubs.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       0,
+       3,
+       -4
+      ],
+      "to": [
+       0,
+       3,
+       -4
+      ],
+      "yaw": 1.5708,
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "props": [
+     {
+      "k": "tubs",
+      "n": 60,
+      "at": [
+       0,
+       0,
+       3
+      ]
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      9,
+      26
+     ],
+     "l": [
+      0,
+      2,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "count",
+      "v": 9600,
+      "suf": " liters",
+      "at": 0.4,
+      "d": 1.4,
+      "sub": "stomach at ~16 m (one 3D model)",
+      "y": 0.13
+     },
+     {
+      "k": "stamp",
+      "s": "\u2248 60 BATHTUBS",
+      "at": 5.6,
+      "y": 0.88
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "counter",
+     "gain": -12
+    },
+    {
+     "at": 5.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "y165",
+   "start": 495.24,
+   "end": 499.82,
+   "line": "The same model says you could eat an entire orca in about five bites.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       -4,
+       3,
+       0
+      ],
+      "to": [
+       -4,
+       3,
+       0
+      ],
+      "yaw": 1.5708,
+      "scar": true,
+      "tag": true,
+      "bite": [
+       1.0,
+       0.9
+      ]
+     },
+     {
+      "n": "orca",
+      "L": 8,
+      "from": [
+       9,
+       1.6,
+       0
+      ],
+      "to": [
+       9,
+       1.6,
+       0
+      ],
+      "yaw": -1.5708
+     }
+    ],
+    "props": [],
+    "c": {
+     "p": [
+      0,
+      5,
+      28
+     ],
+     "l": [
+      2,
+      2,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "5 BITES",
+      "at": 1.6,
+      "sub": "one whole orca, says the same model",
+      "y": 0.14,
+      "z": 100
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 1.6,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.0,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "z166",
+   "start": 499.82,
+   "end": 505.22,
+   "line": "But the orcas come back every spring. And every spring, you leave.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "orca",
+      "L": 7,
+      "from": [
+       -16,
+       -4,
+       -6
+      ],
+      "to": [
+       4,
+       -4,
+       -6
+      ]
+     },
+     {
+      "n": "orca",
+      "L": 6,
+      "from": [
+       -18,
+       -6,
+       -2
+      ],
+      "to": [
+       2,
+       -6,
+       -2
+      ],
+      "ph": 0.4
+     },
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       0,
+       -9,
+       6
+      ],
+      "to": [
+       30,
+       -9,
+       18
+      ],
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "c": {
+     "p": [
+      -6,
+      -5,
+      30
+     ],
+     "l": [
+      4,
+      -6,
+      0
+     ],
+     "fov": 54
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "EVERY SPRING, THE ORCAS",
+      "at": 0.3,
+      "y": 0.2
+     },
+     {
+      "k": "stamp",
+      "s": "EVERY SPRING, YOU LEAVE",
+      "at": 2.8,
+      "y": 0.84
+     },
+     {
+      "k": "lesson",
+      "n": 3,
+      "at": 2.8
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 2.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "z168",
+   "start": 505.22,
+   "end": 507.58,
+   "line": "Some rules, you never outgrow.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       -10,
+       -9,
+       -6
+      ],
+      "to": [
+       12,
+       -9,
+       -8
+      ],
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -6,
+      30
+     ],
+     "l": [
+      0,
+      -8,
+      -6
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "SOME RULES YOU NEVER OUTGROW",
+      "at": 0.2,
+      "y": 0.84,
+      "z": 60
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "z169",
+   "start": 507.58,
+   "end": 516.42,
+   "line": "So somewhere in a gift shop, there's still a gray tooth with a little card that says extinct for over three million years. Somebody should update the card.",
+   "tpl": 1,
+   "p": {
+    "w": "shop",
+    "props": [
+     {
+      "k": "tooth",
+      "c": "#7d7b76",
+      "at": [
+       0,
+       1.45,
+       0.2
+      ],
+      "s": 0.8
+     },
+     {
+      "k": "card",
+      "lines": [
+       "EXTINCT",
+       "for over 3 million years",
+       "Megalodon tooth"
+      ],
+      "at": [
+       0.9,
+       1.35,
+       0.6
+      ],
+      "rot": -0.25
+     }
+    ],
+    "c": {
+     "p": [
+      2.5,
+      2.4,
+      5
+     ],
+     "p2": [
+      1.1,
+      1.5,
+      2.2
+     ],
+     "l": [
+      0.6,
+      1.3,
+      0.3
+     ],
+     "fov": 34
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "UPDATE THE CARD",
+      "at": 7.2,
+      "c": "#e2352b",
+      "y": 0.2,
+      "z": 80
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 7.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "z171",
+   "start": 516.42,
+   "end": 530.34,
+   "line": "Because out past the kelp, something with a tag and a scar on its snout is heading west, toward a patch of ocean halfway to Hawaii where great whites gather every year. Scientists call it the White Shark Cafe. Lesson five is waiting there.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "kelp": 20,
+    "floor": -18,
+    "fog": [
+     6,
+     70
+    ],
+    "a": [
+     {
+      "n": "meg",
+      "L": 16,
+      "from": [
+       -30,
+       -8,
+       10
+      ],
+      "to": [
+       6,
+       -8,
+       -30
+      ],
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "c": {
+     "p": [
+      -10,
+      -5,
+      30
+     ],
+     "p2": [
+      -4,
+      -5,
+      20
+     ],
+     "l": [
+      -6,
+      -8,
+      -6
+     ],
+     "fov": 54
+    },
+    "o": [
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "TAG + SCAR",
+      "at": 2.0
+     },
+     {
+      "k": "name",
+      "s": "THE WHITE SHARK CAF\u00c9",
+      "sub": "open Pacific, between California and Hawaii",
+      "at": 6.0
+     },
+     {
+      "k": "lesson",
+      "n": 5,
+      "at": 11.6
+     },
+     {
+      "k": "stamp",
+      "s": "LESSON 5: ?",
+      "at": 12.2,
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 2.0,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 6.0,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 12.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "q174",
+   "start": 530.34,
+   "end": 534.74,
+   "line": "Would you still kayak in Monterey Bay knowing it's down there? Tell me in the comments.",
+   "tpl": 1,
+   "p": {
+    "w": "sea",
+    "props": [
+     {
+      "k": "kayak",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "rot": 0.4,
+      "rate": 0.4
+     }
+    ],
+    "c": {
+     "p": [
+      6,
+      2.2,
+      7
+     ],
+     "l": [
+      0,
+      0.6,
+      -2
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "WOULD YOU STILL KAYAK HERE?",
+      "at": 0.3,
+      "y": 0.2,
+      "z": 62
+     },
+     {
+      "k": "stamp",
+      "s": "COMMENT \u2193",
+      "at": 3.4,
+      "c": "#2c6fb0",
+      "y": 0.84
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 3.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "q176",
+   "start": 534.74,
+   "end": 539.7,
+   "line": "Then vote for who's born next. Wooly Mammoth, Titanoboa, or Spinosaurus.",
+   "tpl": 1,
+   "p": {
+    "w": "studio",
+    "a": [
+     {
+      "n": "mammoth",
+      "L": 4.4,
+      "from": [
+       -4.2,
+       0.5,
+       0
+      ],
+      "to": [
+       -4.2,
+       0.5,
+       0
+      ],
+      "yaw": 0.5,
+      "ground": true
+     },
+     {
+      "n": "titanoboa",
+      "L": 6,
+      "from": [
+       0,
+       0.55,
+       0.3
+      ],
+      "to": [
+       0,
+       0.55,
+       0.3
+      ],
+      "yaw": 1.5708,
+      "ground": true
+     },
+     {
+      "n": "spinosaurus",
+      "L": 8,
+      "from": [
+       4.4,
+       0.5,
+       0
+      ],
+      "to": [
+       4.4,
+       0.5,
+       0
+      ],
+      "yaw": -0.9,
+      "ground": true
+     }
+    ],
+    "props": [
+     {
+      "k": "ped",
+      "at": [
+       -4.2,
+       0,
+       0
+      ],
+      "s": 2.2
+     },
+     {
+      "k": "ped",
+      "at": [
+       0,
+       0,
+       0.3
+      ],
+      "s": 2.2
+     },
+     {
+      "k": "ped",
+      "at": [
+       4.4,
+       0,
+       0
+      ],
+      "s": 2.2
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      3.2,
+      12
+     ],
+     "l": [
+      0,
+      1.4,
+      0
+     ],
+     "fov": 40
+    },
+    "o": [
+     {
+      "k": "big",
+      "s": "WHO IS BORN NEXT?",
+      "at": 0.2,
+      "sub": "vote in the comments",
+      "y": 0.12,
+      "z": 80
+     },
+     {
+      "k": "lead",
+      "a": 0,
+      "s": "1. WOOLLY MAMMOTH",
+      "at": 1.6,
+      "dy": -140
+     },
+     {
+      "k": "lead",
+      "a": 1,
+      "s": "2. TITANOBOA",
+      "at": 2.6,
+      "dy": -200,
+      "dx": 0
+     },
+     {
+      "k": "lead",
+      "a": 2,
+      "s": "3. SPINOSAURUS",
+      "at": 3.6,
+      "dy": -140,
+      "dx": -140
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    },
+    {
+     "at": 1.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 2.6,
+     "name": "tick",
+     "gain": -16
+    },
+    {
+     "at": 3.6,
+     "name": "tick",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "q178",
+   "start": 539.7,
+   "end": 541.87,
+   "line": "And subscribe so you're here when it arrives.",
+   "tpl": 1,
+   "p": {
+    "w": "uw",
+    "a": [
+     {
+      "n": "meg",
+      "L": 10,
+      "from": [
+       -20,
+       -6,
+       0
+      ],
+      "to": [
+       16,
+       -6,
+       0
+      ],
+      "scar": true,
+      "tag": true
+     }
+    ],
+    "c": {
+     "p": [
+      0,
+      -5,
+      18
+     ],
+     "l": [
+      0,
+      -6,
+      0
+     ],
+     "fov": 50
+    },
+    "o": [
+     {
+      "k": "stamp",
+      "s": "SUBSCRIBE",
+      "at": 0.2,
+      "c": "#e2352b",
+      "z": 96,
+      "y": 0.5
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "whoosh",
+     "gain": -18
+    },
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  }
+ ]
+}

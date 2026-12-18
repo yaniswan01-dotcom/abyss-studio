@@ -1,0 +1,48 @@
+{
+ "settings": {
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "duration": "8-10 min",
+  "cta": "comment + vote + subscribe",
+  "style": "abyss",
+  "fps": 24
+ },
+ "title": "What If a Therizinosaurus Was Born Today?",
+ "animal": "Therizinosaurus",
+ "habitat": "prehistoric / Gobi Desert",
+ "place": "Nemegt Basin, Gobi, Mongolia",
+ "stage": "delivered",
+ "cast": {
+  "rival": "Split-Ear (wolf, torn left ear)",
+  "mentor": "Arslan (bankhar dog, one white ear)",
+  "witness": "Temuulen (8 -> 19 -> adult)",
+  "grandmother": "calls you Turtle"
+ },
+ "facts": [
+  "claws ~50 cm to just under 1 m (incomplete)",
+  "up to ~10 m / ~5 t (Paul 2010)",
+  "named 1954 (Maleev) as turtle; dinosaur 1970",
+  "claws: pulling vegetation (Lautenschlager 2014); 2023 study: maybe decorative",
+  "Gobi bear 22-31 left",
+  "wild camels <700 in Great Gobi A",
+  "wolves take 1-4% of livestock/yr (Ikh Nart)",
+  "dzud 2023-24: 8.1 million livestock",
+  "Tarbosaurus auction 2012 >$1M, returned 2013"
+ ],
+ "voice": {
+  "type": "recorded",
+  "status": "uploaded (input/voiceover.wav, 512.1 s)"
+ },
+ "footage": "none",
+ "sample": {
+  "status": "approved",
+  "file": "build/sample_send.mp4"
+ },
+ "final": {
+  "folder": "/home/user/What If a Therizinosaurus Was Born Today",
+  "video": "/home/user/What If a Therizinosaurus Was Born Today/What If a Therizinosaurus Was Born Today.mp4",
+  "length_s": 512.1,
+  "loudness_lufs": -14.6,
+  "frozen_per_min": 0.0
+ }
+}

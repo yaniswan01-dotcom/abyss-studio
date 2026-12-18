@@ -1,0 +1,31 @@
+
+== A: 9.6 min, 214 shots, cuts/min 22.4, avg 2.68s, median 2.17s, p10 1.12, p90 4.65, max 16.7
+   moves: push-in 143 (67%), pull-out 21 (10%), near-static 31 (14%), whip/fast 20 (9%)
+   push speed median 5.3%/s ; lateral drift median 2.2% frame-width/s ; ease {'ease-in-out': 23, 'decel': 38, 'const': 115, 'accel': 38}
+   avg shot by minute: 2.4 2.2 2.7 2.2 2.8 2.8 3.0 2.3 4.6 3.2
+   words 1626, wpm 170
+
+== B: 10.3 min, 232 shots, cuts/min 22.6, avg 2.66s, median 2.27s, p10 1.33, p90 4.23, max 13.1
+   moves: push-in 154 (66%), pull-out 42 (18%), near-static 16 (7%), whip/fast 17 (7%)
+   push speed median 5.0%/s ; lateral drift median 2.8% frame-width/s ; ease {'decel': 37, 'ease-in-out': 138, 'accel': 24, 'const': 33}
+   avg shot by minute: 2.4 2.5 2.8 2.7 2.5 3.2 2.9 2.4 2.6 2.4 7.6
+   words 1728, wpm 168
+
+== C: 17.0 min, 152 shots, cuts/min 8.9, avg 6.71s, median 5.50s, p10 2.21, p90 12.18, max 26.1
+   moves: push-in 36 (24%), pull-out 17 (11%), near-static 89 (59%), whip/fast 12 (8%)
+   push speed median 3.3%/s ; lateral drift median 0.6% frame-width/s ; ease {'decel': 57, 'const': 57, 'ease-in-out': 26, 'accel': 12}
+   avg shot by minute: 5.7 6.5 7.9 7.3 6.7 9.1 6.0 9.7 6.8 8.1 9.9 5.4 7.4 8.2 6.8 4.1 4.8 -
+
+== D: 10.8 min, 254 shots, cuts/min 23.6, avg 2.54s, median 2.27s, p10 1.52, p90 3.37, max 12.9
+   moves: push-in 156 (61%), pull-out 25 (10%), near-static 26 (10%), whip/fast 11 (4%)
+   push speed median 3.8%/s ; lateral drift median 2.3% frame-width/s ; ease {'ease-in-out': 198, 'const': 37, 'accel': 14, 'decel': 5}
+   avg shot by minute: 2.5 2.3 2.5 2.4 2.4 2.4 2.5 4.0 2.6 2.2 2.9
+
+== OURS (Megalodon v3): 9.0 min, 85 shots, cuts/min 9.4, avg 6.38s, median 6.12s, max 21.2
+   push-in 19 (22%), pull-out 14, near-static 46 (54%); ease {'decel': 26, 'ease-in-out': 33, 'const': 17, 'accel': 9}
+   avg shot by minute: 4.4 6.9 7.6 6.2 5.5 5.8 8.7 8.0 6.7
+   mean subject motion (residual) 1.12
+   A mean subject motion 3.06
+   B mean subject motion 1.54
+   C mean subject motion 1.11
+   D mean subject motion 2.25

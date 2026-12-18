@@ -1,0 +1,2977 @@
+{
+ "title": "What If a Therizinosaurus Was Born Today?",
+ "duration": 512.1,
+ "music": [
+  {
+   "start": 0,
+   "end": 9.8,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 9.8,
+   "end": 23.6,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 23.6,
+   "end": 37.4,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 37.4,
+   "end": 61.1,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 61.1,
+   "end": 84.1,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 84.1,
+   "end": 151.2,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 151.2,
+   "end": 167.1,
+   "mood": "mystery",
+   "intensity": 0.5
+  },
+  {
+   "start": 167.1,
+   "end": 186.9,
+   "mood": "action",
+   "intensity": 0.75
+  },
+  {
+   "start": 186.9,
+   "end": 207.0,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 207.0,
+   "end": 222.2,
+   "mood": "action",
+   "intensity": 0.7
+  },
+  {
+   "start": 222.2,
+   "end": 241.4,
+   "mood": "sad",
+   "intensity": 0.45
+  },
+  {
+   "start": 241.4,
+   "end": 263.6,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 263.6,
+   "end": 280.1,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 280.1,
+   "end": 311.8,
+   "mood": "hopeful",
+   "intensity": 0.5
+  },
+  {
+   "start": 311.8,
+   "end": 345.5,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 345.5,
+   "end": 364.7,
+   "mood": "mystery",
+   "intensity": 0.45
+  },
+  {
+   "start": 364.7,
+   "end": 415.0,
+   "mood": "sad",
+   "intensity": 0.5
+  },
+  {
+   "start": 415.0,
+   "end": 441.6,
+   "mood": "dark",
+   "intensity": 0.7
+  },
+  {
+   "start": 441.6,
+   "end": 461.7,
+   "mood": "epic",
+   "intensity": 0.6
+  },
+  {
+   "start": 461.7,
+   "end": 486.8,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 486.8,
+   "end": 502.5,
+   "mood": "triumph",
+   "intensity": 0.5
+  },
+  {
+   "start": 502.5,
+   "end": 512.1,
+   "mood": "hopeful",
+   "intensity": 0.4
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0,
+   "end": 2.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -14,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2.3,
+   "end": 4.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s03",
+   "start": 4.6,
+   "end": 7.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.56,
+     "name": "ding",
+     "gain": -12,
+     "dur": 1.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s04",
+   "start": 7.2,
+   "end": 9.8,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s05",
+   "start": 9.8,
+   "end": 11.55,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.36,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.36,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s06",
+   "start": 11.55,
+   "end": 13.25,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "stinger",
+     "gain": -10,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s07",
+   "start": 13.25,
+   "end": 15.4,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 15.4,
+   "end": 17.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s09",
+   "start": 17.5,
+   "end": 20.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s10",
+   "start": 20.0,
+   "end": 23.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "start": 23.6,
+   "end": 25.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.65,
+     "name": "impact",
+     "gain": -10,
+     "dur": 2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s12",
+   "start": 25.9,
+   "end": 28.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -12
+    },
+    {
+     "at": 1.8,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "start": 28.9,
+   "end": 32.3,
+   "line": ""
+  },
+  {
+   "id": "s14",
+   "start": 32.3,
+   "end": 37.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "swish",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "riser",
+     "gain": -12,
+     "dur": 1.1
+    },
+    {
+     "at": 2.4,
+     "name": "impact",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "start": 37.4,
+   "end": 40.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "a02",
+   "start": 40.5,
+   "end": 44.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "a03",
+   "start": 44.5,
+   "end": 46.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "b01",
+   "start": 46.0,
+   "end": 48.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b02",
+   "start": 48.1,
+   "end": 49.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b03",
+   "start": 49.5,
+   "end": 53.7,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b04",
+   "start": 53.7,
+   "end": 56.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b05",
+   "start": 56.6,
+   "end": 58.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "b06",
+   "start": 58.9,
+   "end": 61.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "c01",
+   "start": 61.1,
+   "end": 63.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c02",
+   "start": 63.8,
+   "end": 66.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c03",
+   "start": 66.5,
+   "end": 67.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c04",
+   "start": 67.7,
+   "end": 69.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c05",
+   "start": 69.7,
+   "end": 71.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c06",
+   "start": 71.4,
+   "end": 74.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c07",
+   "start": 74.9,
+   "end": 77.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c08",
+   "start": 77.1,
+   "end": 79.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "clock",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c09",
+   "start": 79.9,
+   "end": 81.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -8
+    },
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "c10",
+   "start": 81.8,
+   "end": 84.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "d01",
+   "start": 84.1,
+   "end": 88.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 3.3,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d02",
+   "start": 88.6,
+   "end": 90.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "d03",
+   "start": 90.5,
+   "end": 95.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "whoosh",
+     "gain": -16
+    },
+    {
+     "at": 1.9,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "start": 95.7,
+   "end": 96.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "start": 96.9,
+   "end": 99.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "start": 99.9,
+   "end": 103.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "start": 103.1,
+   "end": 106.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -14
+    },
+    {
+     "at": 2.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "start": 106.6,
+   "end": 108.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e01",
+   "start": 108.9,
+   "end": 112.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e02",
+   "start": 112.5,
+   "end": 114.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "hit",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e03",
+   "start": 114.1,
+   "end": 117.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e04",
+   "start": 117.2,
+   "end": 119.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "start": 119.6,
+   "end": 122.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "start": 122.6,
+   "end": 126.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "start": 126.3,
+   "end": 128.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e08",
+   "start": 128.3,
+   "end": 130.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "swish",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e09",
+   "start": 130.8,
+   "end": 133.4,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "e10",
+   "start": 133.4,
+   "end": 137.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "start": 137.5,
+   "end": 139.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "start": 139.5,
+   "end": 143.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "start": 143.0,
+   "end": 145.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "start": 145.7,
+   "end": 148.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "start": 148.3,
+   "end": 151.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "f01",
+   "start": 151.2,
+   "end": 153.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f02",
+   "start": 153.6,
+   "end": 155.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f03",
+   "start": 155.8,
+   "end": 159.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "f04",
+   "start": 159.0,
+   "end": 161.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "f05",
+   "start": 161.2,
+   "end": 167.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 1.7,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.2,
+     "name": "blip",
+     "gain": -10
+    },
+    {
+     "at": 2.7,
+     "name": "blip",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "start": 167.1,
+   "end": 170.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f07",
+   "start": 170.2,
+   "end": 171.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f08",
+   "start": 171.3,
+   "end": 172.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f09",
+   "start": 172.5,
+   "end": 174.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f10",
+   "start": 174.2,
+   "end": 176.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f11",
+   "start": 176.6,
+   "end": 179.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -6
+    },
+    {
+     "at": 0.7,
+     "name": "whoosh",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f12",
+   "start": 179.1,
+   "end": 180.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.45,
+     "name": "hit",
+     "gain": -8
+    },
+    {
+     "at": 0.9,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f13",
+   "start": 180.6,
+   "end": 182.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "f14",
+   "start": 182.3,
+   "end": 184.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "start": 184.7,
+   "end": 186.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "g01",
+   "start": 186.9,
+   "end": 190.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g02",
+   "start": 190.5,
+   "end": 192.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g03",
+   "start": 192.8,
+   "end": 197.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g04",
+   "start": 197.5,
+   "end": 198.7,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g05",
+   "start": 198.7,
+   "end": 202.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g06",
+   "start": 202.8,
+   "end": 207.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g07",
+   "start": 207.0,
+   "end": 208.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -6
+    },
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g08",
+   "start": 208.4,
+   "end": 211.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "swish",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g09",
+   "start": 211.5,
+   "end": 215.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g10",
+   "start": 215.8,
+   "end": 216.7,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g11",
+   "start": 216.7,
+   "end": 219.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "g12",
+   "start": 219.1,
+   "end": 222.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "h01",
+   "start": 222.2,
+   "end": 224.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h02",
+   "start": 224.5,
+   "end": 228.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h03",
+   "start": 228.1,
+   "end": 230.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h04",
+   "start": 230.0,
+   "end": 232.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "hit",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h05",
+   "start": 232.5,
+   "end": 235.2,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h06",
+   "start": 235.2,
+   "end": 237.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "glitch",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h07",
+   "start": 237.8,
+   "end": 239.4,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "h08",
+   "start": 239.4,
+   "end": 241.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "i01",
+   "start": 241.4,
+   "end": 245.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "i02",
+   "start": 245.1,
+   "end": 247.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i03",
+   "start": 247.1,
+   "end": 252.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i04",
+   "start": 252.0,
+   "end": 254.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i05",
+   "start": 254.5,
+   "end": 257.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i06",
+   "start": 257.6,
+   "end": 261.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i07",
+   "start": 261.3,
+   "end": 263.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i08",
+   "start": 263.6,
+   "end": 265.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "i09",
+   "start": 265.6,
+   "end": 270.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.8,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "start": 270.3,
+   "end": 271.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i11",
+   "start": 271.8,
+   "end": 273.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i12",
+   "start": 273.9,
+   "end": 276.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i13",
+   "start": 276.1,
+   "end": 280.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 2.0,
+     "name": "whoosh",
+     "gain": -16
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "i14",
+   "start": 280.1,
+   "end": 283.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "j01",
+   "start": 283.8,
+   "end": 286.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "j02",
+   "start": 286.5,
+   "end": 289.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "j03",
+   "start": 289.1,
+   "end": 293.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "j04",
+   "start": 293.1,
+   "end": 295.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "k01",
+   "start": 295.7,
+   "end": 297.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -10
+    },
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "k02",
+   "start": 297.7,
+   "end": 300.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "k03",
+   "start": 300.6,
+   "end": 303.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "start": 303.5,
+   "end": 307.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "start": 307.2,
+   "end": 309.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "start": 309.4,
+   "end": 311.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "l01",
+   "start": 311.8,
+   "end": 316.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "carpass",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "city",
+    "gain": -30
+   }
+  },
+  {
+   "id": "l02",
+   "start": 316.7,
+   "end": 318.2,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "l03",
+   "start": 318.2,
+   "end": 322.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "l04",
+   "start": 322.1,
+   "end": 324.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "counter",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "start": 324.6,
+   "end": 326.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "start": 326.8,
+   "end": 328.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "start": 328.3,
+   "end": 330.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "phonering",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "l08",
+   "start": 330.8,
+   "end": 333.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m01",
+   "start": 333.7,
+   "end": 335.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m02",
+   "start": 335.6,
+   "end": 338.3,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m03",
+   "start": 338.3,
+   "end": 339.9,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m04",
+   "start": 339.9,
+   "end": 341.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "m05",
+   "start": 341.2,
+   "end": 345.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "stinger",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "n01",
+   "start": 345.5,
+   "end": 348.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "n02",
+   "start": 348.6,
+   "end": 351.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "start": 351.7,
+   "end": 355.2,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "impact",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "n04",
+   "start": 355.2,
+   "end": 358.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "start": 358.0,
+   "end": 360.4,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "n06",
+   "start": 360.4,
+   "end": 362.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "n07",
+   "start": 362.1,
+   "end": 364.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "o01",
+   "start": 364.7,
+   "end": 367.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "riser",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o02",
+   "start": 367.3,
+   "end": 368.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o03",
+   "start": 368.9,
+   "end": 371.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o04",
+   "start": 371.5,
+   "end": 374.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "freeze",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o05",
+   "start": 374.7,
+   "end": 378.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "start": 378.0,
+   "end": 381.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o07",
+   "start": 381.6,
+   "end": 385.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "flash",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   },
+   "in": {
+    "type": "flash",
+    "dur": 0.3
+   }
+  },
+  {
+   "id": "o08",
+   "start": 385.4,
+   "end": 388.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o09",
+   "start": 388.6,
+   "end": 390.8,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o10",
+   "start": 390.8,
+   "end": 394.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o11",
+   "start": 394.1,
+   "end": 395.7,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o12",
+   "start": 395.7,
+   "end": 397.3,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o13",
+   "start": 397.3,
+   "end": 399.3,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o14",
+   "start": 399.3,
+   "end": 404.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o15",
+   "start": 404.4,
+   "end": 407.3,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o16",
+   "start": 407.3,
+   "end": 409.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "swish",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o17",
+   "start": 409.0,
+   "end": 411.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o18",
+   "start": 411.1,
+   "end": 412.7,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "o19",
+   "start": 412.7,
+   "end": 415.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p01",
+   "start": 415.0,
+   "end": 416.8,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p02",
+   "start": 416.8,
+   "end": 419.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "riser",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p03",
+   "start": 419.1,
+   "end": 421.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p04",
+   "start": 421.3,
+   "end": 424.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p05",
+   "start": 424.5,
+   "end": 427.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "heartbeat",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p06",
+   "start": 427.3,
+   "end": 429.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "impact",
+     "gain": -8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p07",
+   "start": 429.1,
+   "end": 431.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "swish",
+     "gain": -6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p08",
+   "start": 431.0,
+   "end": 433.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p09",
+   "start": 433.1,
+   "end": 434.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p10",
+   "start": 434.5,
+   "end": 435.8,
+   "line": ""
+  },
+  {
+   "id": "p11",
+   "start": 435.8,
+   "end": 438.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "start": 438.6,
+   "end": 441.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "hit",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "start": 441.6,
+   "end": 442.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "hit",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p14",
+   "start": 442.9,
+   "end": 444.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p15",
+   "start": 444.5,
+   "end": 445.6,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p16",
+   "start": 445.6,
+   "end": 446.8,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p17",
+   "start": 446.8,
+   "end": 450.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p18",
+   "start": 450.1,
+   "end": 454.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p19",
+   "start": 454.5,
+   "end": 457.1,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p20",
+   "start": 457.1,
+   "end": 459.3,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "p21",
+   "start": 459.3,
+   "end": 461.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -20
+   }
+  },
+  {
+   "id": "q01",
+   "start": 461.7,
+   "end": 463.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "start": 463.3,
+   "end": 466.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "start": 466.4,
+   "end": 470.7,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 1.3,
+     "name": "blip",
+     "gain": -14
+    },
+    {
+     "at": 2.3,
+     "name": "blip",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "start": 470.7,
+   "end": 474.4,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "start": 474.4,
+   "end": 476.8,
+   "line": ""
+  },
+  {
+   "id": "q06",
+   "start": 476.8,
+   "end": 480.5,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "counter",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "start": 480.5,
+   "end": 484.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "start": 484.1,
+   "end": 486.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "shimmer",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "r01",
+   "start": 486.8,
+   "end": 489.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r02",
+   "start": 489.5,
+   "end": 491.9,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r03",
+   "start": 491.9,
+   "end": 493.6,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r04",
+   "start": 493.6,
+   "end": 495.0,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "blip",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r05",
+   "start": 495.0,
+   "end": 498.3,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "stinger",
+     "gain": -10
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r06",
+   "start": 498.3,
+   "end": 499.9,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "r07",
+   "start": 499.9,
+   "end": 502.5,
+   "line": "",
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "z01",
+   "start": 502.5,
+   "end": 504.9,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "z02",
+   "start": 504.9,
+   "end": 508.8,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "pop",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "z03",
+   "start": 508.8,
+   "end": 512.1,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -12
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  }
+ ]
+}

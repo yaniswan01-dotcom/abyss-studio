@@ -1,0 +1,4338 @@
+{
+ "title": "What If a Dinosaur Had Every Animal's Superpower?",
+ "duration": 649.5,
+ "music": [
+  {
+   "start": 0,
+   "end": 12.25,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 12.25,
+   "end": 32.55,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 32.55,
+   "end": 56.51,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 56.51,
+   "end": 83.23,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 83.23,
+   "end": 100.84,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 100.84,
+   "end": 110.03,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 110.03,
+   "end": 121.43,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 121.43,
+   "end": 164.55,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 164.55,
+   "end": 198.25,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 198.25,
+   "end": 219.61,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 219.61,
+   "end": 228.83,
+   "mood": "dark",
+   "intensity": 0.35
+  },
+  {
+   "start": 228.83,
+   "end": 238.47,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 238.47,
+   "end": 262.17,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 262.17,
+   "end": 273.67,
+   "mood": "epic",
+   "intensity": 0.45
+  },
+  {
+   "start": 273.67,
+   "end": 293.41,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 293.41,
+   "end": 322.75,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 322.75,
+   "end": 350.49,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 350.49,
+   "end": 362.11,
+   "mood": "triumph",
+   "intensity": 0.45
+  },
+  {
+   "start": 362.11,
+   "end": 382.77,
+   "mood": "playful",
+   "intensity": 0.5
+  },
+  {
+   "start": 382.77,
+   "end": 391.23,
+   "mood": "tension",
+   "intensity": 0.65
+  },
+  {
+   "start": 391.23,
+   "end": 408.65,
+   "mood": "action",
+   "intensity": 0.8
+  },
+  {
+   "start": 408.65,
+   "end": 430.51,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 430.51,
+   "end": 444.37,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 444.37,
+   "end": 459.37,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 459.37,
+   "end": 475.21,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 475.21,
+   "end": 488.85,
+   "mood": "epic",
+   "intensity": 0.5
+  },
+  {
+   "start": 488.85,
+   "end": 521.55,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 521.55,
+   "end": 541.11,
+   "mood": "triumph",
+   "intensity": 0.45
+  },
+  {
+   "start": 541.11,
+   "end": 585.71,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 585.71,
+   "end": 616.03,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 616.03,
+   "end": 636.07,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 636.07,
+   "end": 649.5,
+   "mood": "hopeful",
+   "intensity": 0.5
+  }
+ ],
+ "shots": [
+  {
+   "id": "f01",
+   "start": 0.0,
+   "end": 5.77,
+   "line": "Night exterior: a small lab building at the edge of the Hell Creek badlands, one lit window, slow push in.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    },
+    {
+     "at": 3.63,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    },
+    {
+     "at": 2.42,
+     "name": "input/sfx/owl.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "est": [
+    0,
+    6.2
+   ]
+  },
+  {
+   "id": "f02",
+   "start": 5.77,
+   "end": 9.45,
+   "line": "Security camera in the lab corner, red REC light blinking; cut into its CCTV view of the egg (grainy, timestamp 02:00:14).",
+   "sfx": [
+    {
+     "at": 1.64,
+     "name": "glitch",
+     "gain": -30
+    },
+    {
+     "at": 1.64,
+     "name": "buzz",
+     "gain": -30,
+     "dur": 2.5
+    },
+    {
+     "at": 2.78,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    6.2,
+    10.7
+   ]
+  },
+  {
+   "id": "f03",
+   "start": 9.45,
+   "end": 12.25,
+   "line": "CCTV view of the empty desk: chair turned away, coffee cup, monitors. Nobody is watching.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "buzz",
+     "gain": -32,
+     "dur": 2.5
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    10.7,
+    13.2
+   ]
+  },
+  {
+   "id": "f04",
+   "start": 12.25,
+   "end": 15.79,
+   "line": "Close-up: the egg cracks. Text \"BUILT, NOT LAID\".",
+   "sfx": [
+    {
+     "at": 0.56,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.61,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -28
+    },
+    {
+     "at": 1.49,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -24
+    },
+    {
+     "at": 2.42,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -21
+    },
+    {
+     "at": 2.47,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -24
+    },
+    {
+     "at": 3.07,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    13.2,
+    17.0
+   ]
+  },
+  {
+   "id": "f05",
+   "start": 15.79,
+   "end": 19.69,
+   "line": "The hatchling climbs out of the egg (skull of a T. rex).",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.23,
+     "name": "hit",
+     "gain": -28,
+     "pitch": 1.8
+    },
+    {
+     "at": 0.65,
+     "name": "input/sfx/peeps.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.94,
+     "name": "swish",
+     "gain": -30
+    },
+    {
+     "at": 1.24,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -30
+    },
+    {
+     "at": 2.86,
+     "name": "input/sfx/peep.wav",
+     "gain": -22
+    },
+    {
+     "at": 2.86,
+     "name": "input/sfx/hatch_gravel.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    17.0,
+    23.0
+   ]
+  },
+  {
+   "id": "f06",
+   "start": 19.69,
+   "end": 26.09,
+   "line": "Macro on the face: smooth pale skin, the two heat pits between eye and nostril; small labels \"WET-GLASS SKIN\", \"HEAT PITS\".",
+   "sfx": [
+    {
+     "at": 0.52,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -26
+    },
+    {
+     "at": 1.26,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 3.57,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 5.04,
+     "name": "input/sfx/peep.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    23.0,
+    29.1
+   ]
+  },
+  {
+   "id": "f07",
+   "start": 26.09,
+   "end": 27.81,
+   "line": "\"That's you.\" Hatchling looks into the lens; tag \"YOU\".",
+   "sfx": [
+    {
+     "at": 0.27,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 0.54,
+     "name": "input/sfx/peep.wav",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    29.1,
+    31.0
+   ]
+  },
+  {
+   "id": "f08",
+   "start": 27.81,
+   "end": 32.55,
+   "line": "\"You're a hybrid. Body plan: T. rex.\" Hatchling side view with a faint outline of the adult T. rex body behind it.",
+   "sfx": [
+    {
+     "at": 0.62,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    31.0,
+    35.6
+   ]
+  },
+  {
+   "id": "f09",
+   "start": 32.55,
+   "end": 39.43,
+   "line": "Board: five empty power slots with question marks, \"5 UPGRADES · BORROWED FROM LIVING ANIMALS\".",
+   "sfx": [
+    {
+     "at": 0.31,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.8
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    35.6,
+    43.3
+   ]
+  },
+  {
+   "id": "f10",
+   "start": 39.43,
+   "end": 41.29,
+   "line": "Slot 1 fills: a T. rex (trex model) snaps its jaws; label \"BITE · T. REX\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 0.13,
+     "name": "ding",
+     "gain": -26,
+     "pitch": 1.0,
+     "dur": 1.2
+    },
+    {
+     "at": 0.45,
+     "name": "hit",
+     "gain": -22,
+     "pitch": 0.6
+    },
+    {
+     "at": 0.58,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    43.3,
+    46.2
+   ]
+  },
+  {
+   "id": "f11",
+   "start": 41.29,
+   "end": 43.43,
+   "line": "Slot 2: cuttlefish swimming with rippling colour bands; label \"SKIN · CUTTLEFISH\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 0.17,
+     "name": "ding",
+     "gain": -26,
+     "pitch": 1.12,
+     "dur": 1.2
+    },
+    {
+     "at": 0.34,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    46.2,
+    48.7
+   ]
+  },
+  {
+   "id": "f12",
+   "start": 43.43,
+   "end": 45.69,
+   "line": "Slot 3: prairie rattlesnake coiled, rattling, heat-vision tint; label \"HEAT SENSE · RATTLESNAKE\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 0.16,
+     "name": "ding",
+     "gain": -26,
+     "pitch": 1.24,
+     "dur": 1.2
+    },
+    {
+     "at": 0.31,
+     "name": "input/sfx/rattle.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    48.7,
+    51.6
+   ]
+  },
+  {
+   "id": "f13",
+   "start": 45.69,
+   "end": 48.29,
+   "line": "Slot 4: axolotl, a leg regrowing (glow); label \"REGROWTH · AXOLOTL\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 0.19,
+     "name": "ding",
+     "gain": -26,
+     "pitch": 1.3599999999999999,
+     "dur": 1.2
+    },
+    {
+     "at": 0.65,
+     "name": "shimmer",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    51.6,
+    54.4
+   ]
+  },
+  {
+   "id": "f14",
+   "start": 48.29,
+   "end": 52.01,
+   "line": "Slot 5: glass frog, see-through belly; label \"SEE-THROUGH · GLASS FROG\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 0.2,
+     "name": "ding",
+     "gain": -26,
+     "pitch": 1.48,
+     "dur": 1.2
+    },
+    {
+     "at": 0.49,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    54.4,
+    58.2
+   ]
+  },
+  {
+   "id": "f15",
+   "start": 52.01,
+   "end": 56.51,
+   "line": "All five slots filled, with empty check boxes: \"HOW MANY ACTUALLY WORK?\".",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "ding",
+     "gain": -30,
+     "dur": 0.8,
+     "pitch": 1.4
+    },
+    {
+     "at": 0.72,
+     "name": "ding",
+     "gain": -30,
+     "dur": 0.8,
+     "pitch": 1.52
+    },
+    {
+     "at": 0.84,
+     "name": "ding",
+     "gain": -30,
+     "dur": 0.8,
+     "pitch": 1.64
+    },
+    {
+     "at": 0.96,
+     "name": "ding",
+     "gain": -30,
+     "dur": 0.8,
+     "pitch": 1.7599999999999998
+    },
+    {
+     "at": 1.08,
+     "name": "ding",
+     "gain": -30,
+     "dur": 0.8,
+     "pitch": 1.88
+    },
+    {
+     "at": 1.3,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -30
+   },
+   "est": [
+    58.2,
+    62.7
+   ]
+  },
+  {
+   "id": "f16",
+   "start": 56.51,
+   "end": 63.11,
+   "line": "Size: adult Patch beside two pickups parked nose to tail (length match), then \"HEAVIER THAN 3 PICKUPS\" (three pickups on a scale vs Patch).",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -28
+    },
+    {
+     "at": 0.39,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -22
+    },
+    {
+     "at": 3.26,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.8
+    },
+    {
+     "at": 3.88,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    },
+    {
+     "at": 5.2,
+     "name": "hit",
+     "gain": -28,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   },
+   "est": [
+    62.7,
+    71.2
+   ]
+  },
+  {
+   "id": "f17",
+   "start": 63.11,
+   "end": 66.63,
+   "line": "\"Today\": the hatchling next to the pickup's side mirror, same size. Close, low angle.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -28
+    },
+    {
+     "at": 0.78,
+     "name": "input/sfx/peep.wav",
+     "gain": -22
+    },
+    {
+     "at": 1.96,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "est": [
+    71.2,
+    75.7
+   ]
+  },
+  {
+   "id": "f18",
+   "start": 66.63,
+   "end": 69.79,
+   "line": "Map: Montana outline, pin on Hell Creek near Jordan; then aerial over the badlands with the lab.",
+   "sfx": [
+    {
+     "at": 0.69,
+     "name": "pop",
+     "gain": -22
+    },
+    {
+     "at": 1.22,
+     "name": "whoosh",
+     "gain": -24,
+     "dur": 1.2,
+     "pitch": 0.7
+    },
+    {
+     "at": 1.73,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -28
+    }
+   ],
+   "est": [
+    75.7,
+    81.9
+   ]
+  },
+  {
+   "id": "f19",
+   "start": 69.79,
+   "end": 74.95,
+   "line": "1902 dig: fossil T. rex bones half dug out of a banded badlands slope, picks and a tent; label \"1902 · FIRST T. REX BONES FOUND\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.68,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -24
+    },
+    {
+     "at": 2.04,
+     "name": "input/sfx/brush.wav",
+     "gain": -26
+    },
+    {
+     "at": 3.53,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   },
+   "est": [
+    81.9,
+    89.5
+   ]
+  },
+  {
+   "id": "f20",
+   "start": 74.95,
+   "end": 79.05,
+   "line": "Night: the lab back door left ajar, a clock reads 3:10; the hatchling noses it open.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "clock",
+     "gain": -26
+    },
+    {
+     "at": 1.8,
+     "name": "input/sfx/sniff.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.4,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -26
+   },
+   "est": [
+    89.5,
+    93.6
+   ]
+  },
+  {
+   "id": "f21",
+   "start": 79.05,
+   "end": 83.23,
+   "line": "The hatchling walks out into the moonlit badlands, tiny under the stars, following the cool air.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    },
+    {
+     "at": 1.08,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/hatch_gravel.wav",
+     "gain": -30
+    },
+    {
+     "at": 1.55,
+     "name": "input/sfx/owl.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   },
+   "est": [
+    93.6,
+    99.0
+   ]
+  },
+  {
+   "id": "f22",
+   "start": 83.23,
+   "end": 86.71,
+   "line": "Sunrise: three coyotes on a ridge spot the hatchling (sniffing, then stalking).",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -26
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/sniff.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.33,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -28
+    },
+    {
+     "at": 2.46,
+     "name": "input/sfx/coyote_growl.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "est": [
+    99.0,
+    102.4
+   ]
+  },
+  {
+   "id": "f23",
+   "start": 86.71,
+   "end": 90.09,
+   "line": "Title card \"POWER 1 · CUTTLEFISH SKIN\" over the hatchling crouched in the dirt.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.27,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.7
+    },
+    {
+     "at": 0.44,
+     "name": "stinger",
+     "gain": -20
+    },
+    {
+     "at": 1.33,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   },
+   "est": [
+    102.4,
+    106.2
+   ]
+  },
+  {
+   "id": "f24",
+   "start": 90.09,
+   "end": 94.19,
+   "line": "Explainer: a cuttlefish changing its whole pattern in a flash (bands ripple, colour swaps); stat \"FULL PATTERN CHANGE IN A FRACTION OF A SECOND\".",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.42,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.92,
+     "name": "shimmer",
+     "gain": -26,
+     "dur": 0.8
+    },
+    {
+     "at": 1.77,
+     "name": "shimmer",
+     "gain": -26,
+     "dur": 0.8
+    },
+    {
+     "at": 2.55,
+     "name": "shimmer",
+     "gain": -26,
+     "dur": 0.8
+    },
+    {
+     "at": 3.25,
+     "name": "shimmer",
+     "gain": -26,
+     "dur": 0.8
+    },
+    {
+     "at": 3.82,
+     "name": "shimmer",
+     "gain": -26,
+     "dur": 0.8
+    }
+   ],
+   "est": [
+    106.2,
+    112.0
+   ]
+  },
+  {
+   "id": "f25",
+   "start": 94.19,
+   "end": 100.84,
+   "line": "Diagram: cuttlefish colour cells (chromatophores) wired straight to the brain (glowing nerve lines); text \"IT DOESN'T DECIDE. IT JUST DOES.\"",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.5,
+     "name": "powerup",
+     "gain": -30
+    },
+    {
+     "at": 5.61,
+     "name": "hit",
+     "gain": -24,
+     "pitch": 0.8
+    }
+   ],
+   "est": [
+    112.0,
+    120.0
+   ]
+  },
+  {
+   "start": 100.84,
+   "line": "You think, rock, be a rock. You turn bright blue.",
+   "section": "3",
+   "id": "g001",
+   "end": 105.61,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -30
+    },
+    {
+     "at": 3.76,
+     "name": "shimmer",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 105.61,
+   "line": "The coyotes have never seen a blue rock. They want a closer look.",
+   "section": "3",
+   "id": "g002",
+   "end": 110.03,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -28
+    },
+    {
+     "at": 3.05,
+     "name": "input/sfx/sniff.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 110.03,
+   "line": "Then the ground starts to shake. A rancher's bison bull is walking down to the creek for a drink.",
+   "section": "3",
+   "id": "g003",
+   "end": 115.91,
+   "sfx": [
+    {
+     "at": 1.27,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.27,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.12,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 115.91,
+   "line": "He doesn't notice you, he doesn't notice the coyotes. He just walks straight through all of you.",
+   "section": "3",
+   "id": "g004",
+   "end": 121.43,
+   "sfx": [
+    {
+     "at": 1.06,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -22
+    },
+    {
+     "at": 3.47,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -30
+    },
+    {
+     "at": 2.2,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 121.43,
+   "line": "The coyotes decide this morning is over.",
+   "section": "3",
+   "id": "g005",
+   "end": 124.45,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.04,
+     "name": "input/sfx/coyote_yips.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 124.45,
+   "line": "Power one, half working. Lesson one,",
+   "section": "3",
+   "id": "g006",
+   "end": 128.45,
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -24,
+     "pitch": 0.6
+    },
+    {
+     "at": 2.83,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 128.45,
+   "line": "color only hides you if you know what you're hiding against.",
+   "section": "3",
+   "id": "g007",
+   "end": 132.37,
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 132.37,
+   "line": "That afternoon a girl finds you under her family's stock trailer.",
+   "section": "4",
+   "id": "g008",
+   "end": 135.67,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/ruby_gravel.wav",
+     "gain": -28
+    },
+    {
+     "at": 2.88,
+     "name": "input/sfx/gasp.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 135.67,
+   "line": "Her name is Ruby Haugen, she's nine. Her Uncle Dale takes one look at you.",
+   "section": "4",
+   "id": "g009",
+   "end": 140.43,
+   "sfx": [
+    {
+     "at": 0.59,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 3.33,
+     "name": "input/sfx/dale_boots.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 140.43,
+   "line": "That, he says, is the biggest turkey in Garfield County.",
+   "section": "4",
+   "id": "g010",
+   "end": 145.77,
+   "sfx": [
+    {
+     "at": 4.52,
+     "name": "input/sfx/gobble.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 145.77,
+   "line": "You are not a turkey. You are, to be fair, about the size of one.",
+   "section": "4",
+   "id": "g011",
+   "end": 151.15,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/peep.wav",
+     "gain": -26
+    },
+    {
+     "at": 3.69,
+     "name": "input/sfx/gobble.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 151.15,
+   "line": "Ruby notices a pale patch on your neck where the skin is clear.",
+   "section": "4",
+   "id": "g012",
+   "end": 155.13,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 155.13,
+   "line": "You can see your own pulse through it. She calls you patch.",
+   "section": "4",
+   "id": "g013",
+   "end": 159.51,
+   "sfx": [
+    {
+     "at": 1.86,
+     "name": "heartbeat",
+     "gain": -22,
+     "dur": 3.0
+    },
+    {
+     "at": 3.07,
+     "name": "pop",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 159.51,
+   "line": "Uncle Dale calls you turkey. You answer to both because they both bring food.",
+   "section": "4",
+   "id": "g014",
+   "end": 164.55,
+   "sfx": [
+    {
+     "at": 1.05,
+     "name": "input/sfx/gobble.wav",
+     "gain": -30
+    },
+    {
+     "at": 4.19,
+     "name": "input/sfx/peeps.wav",
+     "gain": -26
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 164.55,
+   "line": "That night you find power number two.",
+   "section": "5",
+   "id": "g015",
+   "end": 168.15,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    },
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 168.15,
+   "line": "Your face has two small pits copied from the prairie rattlesnake.",
+   "section": "5",
+   "id": "g016",
+   "end": 172.83,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 172.83,
+   "line": "Rattlesnakes live right here under the rocks of Hell Creek.",
+   "section": "5",
+   "id": "g017",
+   "end": 176.01,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/rattle.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 176.01,
+   "line": "Their pits can sense a temperature change smaller than a thousandth of a degree.",
+   "section": "5",
+   "id": "g018",
+   "end": 180.77,
+   "sfx": [
+    {
+     "at": 2.97,
+     "name": "counter",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 180.77,
+   "line": "A real rattlesnake can feel a mouse in total darkness in about half a second.",
+   "section": "5",
+   "id": "g019",
+   "end": 185.61,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -28
+    },
+    {
+     "at": 1.67,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 185.61,
+   "line": "So for you, the night prairie glows.",
+   "section": "5",
+   "id": "g020",
+   "end": 189.31,
+   "sfx": [
+    {
+     "at": 2.17,
+     "name": "glitch",
+     "gain": -28
+    },
+    {
+     "at": 2.17,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.8
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 189.31,
+   "line": "Mice, rabbits, the ranch dog asleep on the porch.",
+   "section": "5",
+   "id": "g021",
+   "end": 193.41,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -28
+    },
+    {
+     "at": 2.37,
+     "name": "input/sfx/sniff.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 193.41,
+   "line": "And one shape on a rock above the creek, glowing back at you.",
+   "section": "5",
+   "id": "g022",
+   "end": 198.25,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -30
+    },
+    {
+     "at": 3.17,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 198.25,
+   "line": "She's a cougar. The ranchers call her cinder. Her left ear is burned at the tip.",
+   "section": "5",
+   "id": "g023",
+   "end": 203.47,
+   "sfx": [
+    {
+     "at": 0.51,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -24
+    },
+    {
+     "at": 4.72,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 203.47,
+   "line": "In the summer of 2017, the lodgepole complex fire burned around 270 ,000 acres out here.",
+   "section": "5",
+   "id": "g024",
+   "end": 210.13,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/fire.wav",
+     "gain": -30
+    },
+    {
+     "at": 2.63,
+     "name": "thunder",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 210.13,
+   "line": "That's bigger than New York City. Cinder walked out of it.",
+   "section": "5",
+   "id": "g025",
+   "end": 214.17,
+   "sfx": [
+    {
+     "at": 0.33,
+     "name": "pop",
+     "gain": -28
+    },
+    {
+     "at": 2.19,
+     "name": "input/sfx/cougar_paws.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 214.17,
+   "line": "A baby dinosaur does not impress her. One paw, you're in the creek.",
+   "section": "5",
+   "id": "g026",
+   "end": 219.61,
+   "sfx": [
+    {
+     "at": 3.74,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    },
+    {
+     "at": 4.96,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    },
+    {
+     "at": 4.75,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 219.61,
+   "line": "She takes the rabbit you are watching. Power two, working.",
+   "section": "5",
+   "id": "g027",
+   "end": 224.61,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.71,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -28
+    },
+    {
+     "at": 2.87,
+     "name": "hit",
+     "gain": -24,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 224.61,
+   "line": "Lesson two, seeing danger is not the same as beating it.",
+   "section": "5",
+   "id": "g028",
+   "end": 228.83,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 228.83,
+   "line": "At one year old, you can see over the pickup's hood.",
+   "section": "6",
+   "id": "g029",
+   "end": 231.99,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.0,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 231.99,
+   "line": "Power three gets tested by a barbed wire fence. You hit it at full speed.",
+   "section": "6",
+   "id": "g030",
+   "end": 236.61,
+   "sfx": [
+    {
+     "at": 2.05,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -24
+    },
+    {
+     "at": 4.17,
+     "name": "input/sfx/fence_crash.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 236.61,
+   "line": "It takes the tip of your tail.",
+   "section": "6",
+   "id": "g031",
+   "end": 238.47,
+   "sfx": [
+    {
+     "at": 1.26,
+     "name": "input/sfx/tail_snap.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 238.47,
+   "line": "A real axolotl, a salamander from the canals of Mexico City, can regrow a lost leg.",
+   "section": "6",
+   "id": "g032",
+   "end": 244.09,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/river.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.63,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 244.09,
+   "line": "It can regrow its spinal cord and even parts of its heart and brain.",
+   "section": "6",
+   "id": "g033",
+   "end": 248.29,
+   "sfx": [
+    {
+     "at": 0.91,
+     "name": "shimmer",
+     "gain": -26
+    },
+    {
+     "at": 2.61,
+     "name": "powerup",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "start": 248.29,
+   "line": "A few weeks later, the tip of your tail is back. The fence is not.",
+   "section": "6",
+   "id": "g034",
+   "end": 253.19,
+   "sfx": [
+    {
+     "at": 2.03,
+     "name": "shimmer",
+     "gain": -26
+    },
+    {
+     "at": 3.33,
+     "name": "hit",
+     "gain": -28,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 253.19,
+   "line": "Uncle Dale fixes the fence. Turkeys, he says, are getting stronger every year.",
+   "section": "6",
+   "id": "g035",
+   "end": 259.87,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.47,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -30
+    },
+    {
+     "at": 5.8,
+     "name": "input/sfx/gobble.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 259.87,
+   "line": "Power three, working.",
+   "section": "6",
+   "id": "g036",
+   "end": 262.17,
+   "sfx": [
+    {
+     "at": 0.54,
+     "name": "hit",
+     "gain": -22,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.1,
+     "name": "stinger",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 262.17,
+   "line": "At three, you're as long as the pickup, and your bite starts to matter.",
+   "section": "7",
+   "id": "g037",
+   "end": 266.83,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch3_steps.wav",
+     "gain": -24
+    },
+    {
+     "at": 3.07,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 266.83,
+   "line": "A young t -rex could bite with around 4 ,000 newtons.",
+   "section": "7",
+   "id": "g038",
+   "end": 270.17,
+   "sfx": [
+    {
+     "at": 2.47,
+     "name": "counter",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 270.17,
+   "line": "That's like five grown men standing on one tooth.",
+   "section": "7",
+   "id": "g039",
+   "end": 273.67,
+   "sfx": [
+    {
+     "at": 2.23,
+     "name": "hit",
+     "gain": -24,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 273.67,
+   "line": "Cinder finds you again at the creek. This time, she doesn't swing.",
+   "section": "7",
+   "id": "g040",
+   "end": 278.05,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/cougar_paws.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 278.05,
+   "line": "She circles. You circle.",
+   "section": "7",
+   "id": "g041",
+   "end": 281.49,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/cougar_paws.wav",
+     "gain": -28
+    },
+    {
+     "at": 0.41,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.55,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 281.49,
+   "line": "Nobody blinks. Then, the bison bull walks down for his drink, right between you.",
+   "section": "7",
+   "id": "g042",
+   "end": 288.83,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "heartbeat",
+     "gain": -24,
+     "dur": 3.0
+    },
+    {
+     "at": 2.85,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 288.83,
+   "line": "Cinder leaves. You both decide that was your own idea.",
+   "section": "7",
+   "id": "g043",
+   "end": 293.41,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -28
+    },
+    {
+     "at": 3.07,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 293.41,
+   "line": "Power four is the strangest one.",
+   "section": "8",
+   "id": "g044",
+   "end": 296.71,
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    },
+    {
+     "at": 1.61,
+     "name": "shimmer",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 296.71,
+   "line": "Glass frogs live in the rainforests of Central and South America.",
+   "section": "8",
+   "id": "g045",
+   "end": 300.43,
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.59,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -34
+   }
+  },
+  {
+   "start": 300.43,
+   "line": "They're about the size of your thumb, and you can see straight through them.",
+   "section": "8",
+   "id": "g046",
+   "end": 304.51,
+   "sfx": [
+    {
+     "at": 1.17,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -34
+   }
+  },
+  {
+   "start": 304.51,
+   "line": "In 2022, scientists found out how.",
+   "section": "8",
+   "id": "g047",
+   "end": 307.83,
+   "sfx": [
+    {
+     "at": 1.61,
+     "name": "input/sfx/shutter.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -34
+   }
+  },
+  {
+   "start": 307.83,
+   "line": "When a glass frog sleeps, it pulls about 89 % of its red blood cells out of its body and packs them into its liver.",
+   "section": "8",
+   "id": "g048",
+   "end": 315.61,
+   "sfx": [
+    {
+     "at": 6.99,
+     "name": "powerup",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -36
+   }
+  },
+  {
+   "start": 315.61,
+   "line": "Its liver is coated in tiny, mirror -like crystals, so the blood just vanishes.",
+   "section": "8",
+   "id": "g049",
+   "end": 322.75,
+   "sfx": [
+    {
+     "at": 3.43,
+     "name": "shimmer",
+     "gain": -24
+    },
+    {
+     "at": 5.43,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -36
+   }
+  },
+  {
+   "start": 322.75,
+   "line": "It works perfectly on a frog the size of your thumb.",
+   "section": "8",
+   "id": "g050",
+   "end": 325.89,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "rain",
+    "gain": -34
+   }
+  },
+  {
+   "start": 325.89,
+   "line": "On you, at three meters long, it works less well.",
+   "section": "8",
+   "id": "g051",
+   "end": 330.21,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch3_steps.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 330.21,
+   "line": "When you stand still, your skin clears.",
+   "section": "8",
+   "id": "g052",
+   "end": 332.93,
+   "sfx": [
+    {
+     "at": 1.55,
+     "name": "shimmer",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 332.93,
+   "line": "Ruby can see your ribs and your liver, which is now the size of a backpack and very, very red.",
+   "section": "8",
+   "id": "g053",
+   "end": 340.45,
+   "sfx": [
+    {
+     "at": 2.27,
+     "name": "heartbeat",
+     "gain": -24,
+     "dur": 3.0
+    },
+    {
+     "at": 6.8,
+     "name": "input/sfx/gasp.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 340.45,
+   "line": "You're not invisible. You're a walking science class.",
+   "section": "8",
+   "id": "g054",
+   "end": 343.87,
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 343.87,
+   "line": "Power four? Broken. Lesson three.",
+   "section": "8",
+   "id": "g055",
+   "end": 347.15,
+   "sfx": [
+    {
+     "at": 1.01,
+     "name": "hit",
+     "gain": -20,
+     "pitch": 0.5
+    },
+    {
+     "at": 2.27,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 347.15,
+   "line": "Some powers only work if you stay small.",
+   "section": "8",
+   "id": "g056",
+   "end": 350.49,
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 350.49,
+   "line": "At five, you're heavier than the pickup. A Realty Rex teenager put on around two kilograms a day.",
+   "section": "9",
+   "id": "g057",
+   "end": 356.45,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -28
+    },
+    {
+     "at": 4.77,
+     "name": "counter",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 356.45,
+   "line": "You started early. Out on the prairie, you are the biggest thing anyone's ever seen.",
+   "section": "9",
+   "id": "g058",
+   "end": 362.11,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -26
+    },
+    {
+     "at": 3.11,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 362.11,
+   "line": "You are not the fastest. One morning, a herd of pronghorn passes you like you're parked.",
+   "section": "9",
+   "id": "g059",
+   "end": 367.87,
+   "sfx": [
+    {
+     "at": 2.3,
+     "name": "input/sfx/hooves.wav",
+     "gain": -20
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 367.87,
+   "line": "Pronghorn are the fastest land animals in North America. They can hit around 88 kilometers an hour.",
+   "section": "9",
+   "id": "g060",
+   "end": 373.53,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -24
+    },
+    {
+     "at": 3.63,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 373.53,
+   "line": "You try to keep up for about four seconds. Then you just sit down.",
+   "section": "9",
+   "id": "g061",
+   "end": 378.61,
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -26
+    },
+    {
+     "at": 4.01,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 378.61,
+   "line": "Nobody gave you a pronghorn upgrade. You make a note.",
+   "section": "9",
+   "id": "g062",
+   "end": 382.77,
+   "sfx": [
+    {
+     "at": 3.09,
+     "name": "pop",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 382.77,
+   "line": "Then, in a dry August, the sky turns orange.",
+   "section": "9",
+   "id": "g063",
+   "end": 387.15,
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/fire.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 387.15,
+   "line": "Lightning has started a fire on the ridge. Your heat pits go white.",
+   "section": "9",
+   "id": "g064",
+   "end": 391.23,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "thunder",
+     "gain": -18
+    },
+    {
+     "at": 1.17,
+     "name": "input/sfx/fire.wav",
+     "gain": -24
+    },
+    {
+     "at": 3.43,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 391.23,
+   "line": "Everything glows at once. You can't see a mouse.",
+   "section": "9",
+   "id": "g065",
+   "end": 394.43,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/fire.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.49,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 394.43,
+   "line": "You can't see the creek. Here, you're not the biggest thing.",
+   "section": "9",
+   "id": "g066",
+   "end": 398.23,
+   "sfx": [
+    {
+     "at": 0.96,
+     "name": "input/sfx/fire.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 398.23,
+   "line": "You're the one running. And running next to you, in the same direction, is cinder.",
+   "section": "9",
+   "id": "g067",
+   "end": 404.27,
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/fire.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -24
+    },
+    {
+     "at": 4.89,
+     "name": "input/sfx/cougar_paws.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 404.27,
+   "line": "For one night, nobody hunts anybody. You both reach the river.",
+   "section": "9",
+   "id": "g068",
+   "end": 408.65,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/fire.wav",
+     "gain": -26
+    },
+    {
+     "at": 4.08,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    },
+    {
+     "at": 4.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "start": 408.65,
+   "line": "You both pretend the other one isn't there.",
+   "section": "9",
+   "id": "g069",
+   "end": 411.31,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 411.31,
+   "line": "The next spring, a trail camera on the Haughgan Ranch catches you at 4 .52 in the morning.",
+   "section": "10",
+   "id": "g070",
+   "end": 416.65,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "buzz",
+     "gain": -34,
+     "dur": 4.0
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/owl.wav",
+     "gain": -30
+    },
+    {
+     "at": 2.73,
+     "name": "input/sfx/shutter.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 416.65,
+   "line": "You're standing still, so you're mostly clear.",
+   "section": "10",
+   "id": "g071",
+   "end": 420.09,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "buzz",
+     "gain": -34,
+     "dur": 3.0
+    },
+    {
+     "at": 1.0,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 420.09,
+   "line": "The camera catches a backpack -shaped red liver, walking.",
+   "section": "10",
+   "id": "g072",
+   "end": 425.65,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -28
+    },
+    {
+     "at": 4.35,
+     "name": "input/sfx/patch3_steps.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 425.65,
+   "line": "And a pale patch on a neck. Uncle Dale posts it online.",
+   "section": "10",
+   "id": "g073",
+   "end": 430.51,
+   "sfx": [
+    {
+     "at": 0.71,
+     "name": "heartbeat",
+     "gain": -26,
+     "dur": 2.0
+    },
+    {
+     "at": 4.05,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 430.51,
+   "line": "He calls it Biggest Turkey in Garfield County.",
+   "section": "10",
+   "id": "g074",
+   "end": 434.49,
+   "sfx": [
+    {
+     "at": 3.2,
+     "name": "input/sfx/gobble.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "start": 434.49,
+   "line": "20 million people watch it. Most of them say it's fake.",
+   "section": "10",
+   "id": "g075",
+   "end": 439.13,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "counter",
+     "gain": -24,
+     "dur": 2.0
+    },
+    {
+     "at": 3.73,
+     "name": "input/sfx/notif.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 439.13,
+   "line": "Then the TV vans arrive in Jordan. The county meets in the school gym.",
+   "section": "10",
+   "id": "g076",
+   "end": 444.37,
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "carpass",
+     "gain": -24
+    },
+    {
+     "at": 4.31,
+     "name": "murmur",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 444.37,
+   "line": "Catch it or leave it be. Ruby is 14 now.",
+   "section": "10",
+   "id": "g077",
+   "end": 448.15,
+   "sfx": [],
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "start": 448.15,
+   "line": "She stands up. He's lived here five years.",
+   "section": "10",
+   "id": "g078",
+   "end": 452.03,
+   "sfx": [
+    {
+     "at": 0.73,
+     "name": "swish",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -34
+   }
+  },
+  {
+   "start": 452.03,
+   "line": "He's never hurt anybody. He grew his own tail back.",
+   "section": "10",
+   "id": "g079",
+   "end": 456.03,
+   "sfx": [],
+   "amb": {
+    "name": "murmur",
+    "gain": -36
+   }
+  },
+  {
+   "start": 456.03,
+   "line": "The vote is close. You stay.",
+   "section": "10",
+   "id": "g080",
+   "end": 459.37,
+   "sfx": [
+    {
+     "at": 2.17,
+     "name": "applause",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "murmur",
+    "gain": -32
+   }
+  },
+  {
+   "start": 459.37,
+   "line": "A week later, scientists arrive with tape measures.",
+   "section": "10",
+   "id": "g081",
+   "end": 462.55,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "carpass",
+     "gain": -30
+    },
+    {
+     "at": 0.97,
+     "name": "input/sfx/dale_boots.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -32
+   }
+  },
+  {
+   "start": 462.55,
+   "line": "They hold your skull up against a cast of the T -Rex dug up a few miles away in 1902.",
+   "section": "10",
+   "id": "g082",
+   "end": 468.39,
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "swish",
+     "gain": -28
+    },
+    {
+     "at": 1.81,
+     "name": "tick",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -34
+   }
+  },
+  {
+   "start": 468.39,
+   "line": "The tape measure says T -Rex. The scanner says frog.",
+   "section": "10",
+   "id": "g083",
+   "end": 472.89,
+   "sfx": [
+    {
+     "at": 0.37,
+     "name": "swish",
+     "gain": -30
+    },
+    {
+     "at": 2.65,
+     "name": "counter",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -34
+   }
+  },
+  {
+   "start": 472.89,
+   "line": "They're quiet for a long time.",
+   "section": "10",
+   "id": "g084",
+   "end": 475.21,
+   "sfx": [],
+   "amb": {
+    "name": "wind",
+    "gain": -34
+   }
+  },
+  {
+   "start": 475.21,
+   "line": "At 10, you're grown. Two pickups long, heavier than three.",
+   "section": "11",
+   "id": "g085",
+   "end": 479.93,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -24
+    },
+    {
+     "at": 3.99,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "start": 479.93,
+   "line": "Your bite now lands somewhere between 35 and 57 ,000 Newtons.",
+   "section": "11",
+   "id": "g086",
+   "end": 484.79,
+   "sfx": [
+    {
+     "at": 1.91,
+     "name": "counter",
+     "gain": -30
+    },
+    {
+     "at": 4.05,
+     "name": "hit",
+     "gain": -26,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "start": 484.79,
+   "line": "That's like balancing a pickup and a half on one back tooth.",
+   "section": "11",
+   "id": "g087",
+   "end": 488.85,
+   "sfx": [
+    {
+     "at": 3.4,
+     "name": "impact",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "start": 488.85,
+   "line": "It's January and minus 30. On a night that cold, your heat pits are perfect.",
+   "section": "11",
+   "id": "g088",
+   "end": 495.41,
+   "sfx": [
+    {
+     "at": 1.67,
+     "name": "freeze",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -22
+   }
+  },
+  {
+   "start": 495.41,
+   "line": "Every calf in Ruby's pasture glows.",
+   "section": "11",
+   "id": "g089",
+   "end": 498.39,
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "glitch",
+     "gain": -30
+    },
+    {
+     "at": 0.53,
+     "name": "input/sfx/calf_bleat.wav",
+     "gain": -28
+    },
+    {
+     "at": 1.51,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 498.39,
+   "line": "So does one shape, low and slow, creeping in from the ridge.",
+   "section": "11",
+   "id": "g090",
+   "end": 503.27,
+   "sfx": [
+    {
+     "at": 2.95,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -26
+    },
+    {
+     "at": 3.96,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 503.27,
+   "line": "Cinder is old now. Her muzzle is gray. And she's hungry.",
+   "section": "11",
+   "id": "g091",
+   "end": 507.89,
+   "sfx": [
+    {
+     "at": 3.61,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 507.89,
+   "line": "You don't run at her. You stand still. And you think, snow on rock.",
+   "section": "11",
+   "id": "g092",
+   "end": 513.39,
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "heartbeat",
+     "gain": -24,
+     "dur": 4.0
+    },
+    {
+     "at": 4.07,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 513.39,
+   "line": "And this time, your skin gets it exactly right.",
+   "section": "11",
+   "id": "g093",
+   "end": 517.01,
+   "sfx": [
+    {
+     "at": 2.88,
+     "name": "shimmer",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 517.01,
+   "line": "Cinder doesn't see you until she's one step away. You open your jaws.",
+   "section": "11",
+   "id": "g094",
+   "end": 521.55,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -28
+    },
+    {
+     "at": 1.69,
+     "name": "input/sfx/sniff.wav",
+     "gain": -26
+    },
+    {
+     "at": 4.02,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -22
+    },
+    {
+     "at": 4.04,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 521.55,
+   "line": "You don't bite. You don't need to. Cinder backs away into the dark.",
+   "section": "11",
+   "id": "g095",
+   "end": 526.15,
+   "sfx": [
+    {
+     "at": 3.05,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -24
+    },
+    {
+     "at": 4.05,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 526.15,
+   "line": "And she doesn't come back. The next morning, the bison bull steps off the path to let you pass.",
+   "section": "11",
+   "id": "g096",
+   "end": 532.07,
+   "sfx": [
+    {
+     "at": 2.09,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -32
+    },
+    {
+     "at": 2.62,
+     "name": "input/sfx/bison_steps.wav",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "start": 532.07,
+   "line": "Final score? Three working, one half, one broken.",
+   "section": "11",
+   "id": "g097",
+   "end": 536.81,
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "hit",
+     "gain": -24,
+     "pitch": 0.7
+    },
+    {
+     "at": 0.65,
+     "name": "tick",
+     "gain": -24
+    },
+    {
+     "at": 2.71,
+     "name": "tick",
+     "gain": -24
+    },
+    {
+     "at": 3.79,
+     "name": "tick",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 536.81,
+   "line": "And the power that saved the calves was the one that failed first.",
+   "section": "11",
+   "id": "g098",
+   "end": 541.11,
+   "sfx": [
+    {
+     "at": 1.61,
+     "name": "input/sfx/calf_bleat.wav",
+     "gain": -28
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "start": 541.11,
+   "line": "Now, the honest part. Nobody can actually build you.",
+   "section": "12",
+   "id": "g099",
+   "end": 545.47,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 545.47,
+   "line": "DNA falls apart.",
+   "section": "12",
+   "id": "g100",
+   "end": 547.19,
+   "sfx": [
+    {
+     "at": 0.95,
+     "name": "glitch",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 547.19,
+   "line": "A 2012 study of 158 fossil bones found that DNA has a half -life of around 521 years.",
+   "section": "12",
+   "id": "g101",
+   "end": 554.57,
+   "sfx": [
+    {
+     "at": 1.17,
+     "name": "counter",
+     "gain": -30
+    },
+    {
+     "at": 4.21,
+     "name": "glitch",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 554.57,
+   "line": "Even frozen, every strand should be gone within about 6 .8 million years.",
+   "section": "12",
+   "id": "g102",
+   "end": 559.73,
+   "sfx": [
+    {
+     "at": 0.41,
+     "name": "freeze",
+     "gain": -24
+    },
+    {
+     "at": 2.43,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 0.7
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 559.73,
+   "line": "The last T -Rex died 66 million years ago.",
+   "section": "12",
+   "id": "g103",
+   "end": 563.35,
+   "sfx": [
+    {
+     "at": 1.51,
+     "name": "whoosh",
+     "gain": -24,
+     "dur": 0.8
+    },
+    {
+     "at": 2.77,
+     "name": "hit",
+     "gain": -26,
+     "pitch": 0.5
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 563.35,
+   "line": "The closest anyone has come was in 2015.",
+   "section": "12",
+   "id": "g104",
+   "end": 567.45,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "whoosh",
+     "gain": -28,
+     "dur": 0.6
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "start": 567.45,
+   "line": "Scientists switched off two signals in chicken embryos.",
+   "section": "12",
+   "id": "g105",
+   "end": 571.03,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "powerup",
+     "gain": -28
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "start": 571.03,
+   "line": "And the beak grew back into a dinosaur -like snout.",
+   "section": "12",
+   "id": "g106",
+   "end": 575.47,
+   "sfx": [
+    {
+     "at": 3.09,
+     "name": "shimmer",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -32
+   }
+  },
+  {
+   "start": 575.47,
+   "line": "Those embryos never hatched. And some things we still don't know.",
+   "section": "12",
+   "id": "g107",
+   "end": 581.01,
+   "sfx": [],
+   "amb": {
+    "name": "hum",
+    "gain": -34
+   }
+  },
+  {
+   "start": 581.01,
+   "line": "What color was a real T -Rex?",
+   "section": "12",
+   "id": "g108",
+   "end": 584.13,
+   "sfx": [
+    {
+     "at": 0.47,
+     "name": "shimmer",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 584.13,
+   "line": "Nobody knows.",
+   "section": "12",
+   "id": "g109",
+   "end": 585.71,
+   "sfx": [],
+   "amb": {
+    "name": "roomtone",
+    "gain": -32
+   }
+  },
+  {
+   "start": 585.71,
+   "line": "But here's the part I love.",
+   "section": "13",
+   "id": "g110",
+   "end": 587.35,
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "whoosh",
+     "gain": -30,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "start": 587.35,
+   "line": "Every one of your five powers is real and alive today.",
+   "section": "13",
+   "id": "g111",
+   "end": 593.15,
+   "sfx": [
+    {
+     "at": 3.77,
+     "name": "shimmer",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "start": 593.15,
+   "line": "Cuddlefish in the sea, rattlesnakes under the rocks of Hell Creek, glass frogs in the rainforest, and the axolotl, the animal that can regrow almost anything, is critically endangered in the wild.",
+   "section": "13",
+   "id": "g112",
+   "end": 607.03,
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.75,
+     "name": "input/sfx/rattle.wav",
+     "gain": -26
+    },
+    {
+     "at": 4.57,
+     "name": "input/sfx/glassfrog.wav",
+     "gain": -26
+    },
+    {
+     "at": 7.11,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 607.03,
+   "line": "Its last wild home is a few canals in Mexico City.",
+   "section": "13",
+   "id": "g113",
+   "end": 611.53,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    },
+    {
+     "at": 2.07,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "start": 611.53,
+   "line": "It can regrow a leg. It can't regrow a canal.",
+   "section": "13",
+   "id": "g114",
+   "end": 616.03,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    },
+    {
+     "at": 1.29,
+     "name": "shimmer",
+     "gain": -28
+    },
+    {
+     "at": 4.04,
+     "name": "input/sfx/splash.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "start": 616.03,
+   "line": "It's two in the morning in eastern Montana and a calf is being born.",
+   "section": "14",
+   "id": "g115",
+   "end": 621.53,
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -30
+    },
+    {
+     "at": 4.55,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "start": 621.53,
+   "line": "A camera in the corner of the barn is recording.",
+   "section": "14",
+   "id": "g116",
+   "end": 624.75,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "buzz",
+     "gain": -32,
+     "dur": 3.0
+    },
+    {
+     "at": 2.11,
+     "name": "input/sfx/calf_bleat.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "start": 624.75,
+   "line": "This time, somebody is watching the camera.",
+   "section": "14",
+   "id": "g117",
+   "end": 628.13,
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "buzz",
+     "gain": -34,
+     "dur": 3.0
+    },
+    {
+     "at": 1.73,
+     "name": "input/sfx/ruby_gravel.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "start": 628.13,
+   "line": "It's Ruby.",
+   "section": "14",
+   "id": "g118",
+   "end": 629.45,
+   "sfx": [
+    {
+     "at": 0.74,
+     "name": "input/sfx/calf_bleat.wav",
+     "gain": -30
+    }
+   ],
+   "amb": {
+    "name": "roomtone",
+    "gain": -28
+   }
+  },
+  {
+   "start": 629.45,
+   "line": "And outside against the snow, something the exact color of a rock is watching too.",
+   "section": "14",
+   "id": "g119",
+   "end": 636.07,
+   "sfx": [
+    {
+     "at": 1.57,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -32
+    },
+    {
+     "at": 4.09,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -30
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/owl.wav",
+     "gain": -32
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "start": 636.07,
+   "line": "Which power would you have given it? Tell me in the comments.",
+   "section": "CTA",
+   "id": "g120",
+   "end": 639.75,
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 0.5,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 0.7,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 0.9,
+     "name": "pop",
+     "gain": -30
+    },
+    {
+     "at": 1.1,
+     "name": "pop",
+     "gain": -30
+    }
+   ]
+  },
+  {
+   "start": 639.75,
+   "line": "Next one's your call. Spinosaurus or Argentinosaurus?",
+   "section": "CTA",
+   "id": "g121",
+   "end": 643.77,
+   "sfx": [
+    {
+     "at": 1.67,
+     "name": "pop",
+     "gain": -28
+    },
+    {
+     "at": 3.81,
+     "name": "tick",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "start": 643.77,
+   "line": "Vote in the poll. And subscribe so you don't miss what hatches next.",
+   "section": "CTA",
+   "id": "g122",
+   "end": 649.5,
+   "sfx": [
+    {
+     "at": 0.67,
+     "name": "tick",
+     "gain": -24
+    },
+    {
+     "at": 1.77,
+     "name": "tick",
+     "gain": -24,
+     "pitch": 0.8
+    },
+    {
+     "at": 4.9,
+     "name": "stinger",
+     "gain": -26
+    },
+    {
+     "at": 5.0,
+     "name": "impact",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "start": 2000,
+   "end": 2002,
+   "line": ""
+  },
+  {
+   "id": "a02",
+   "start": 2002,
+   "end": 2004,
+   "line": ""
+  },
+  {
+   "id": "a03",
+   "start": 2004,
+   "end": 2006,
+   "line": ""
+  },
+  {
+   "id": "a04",
+   "start": 2006,
+   "end": 2008,
+   "line": ""
+  },
+  {
+   "id": "a05",
+   "start": 2008,
+   "end": 2010,
+   "line": ""
+  },
+  {
+   "id": "a06",
+   "start": 2010,
+   "end": 2012,
+   "line": ""
+  },
+  {
+   "id": "a07",
+   "start": 2012,
+   "end": 2014,
+   "line": ""
+  },
+  {
+   "id": "a08",
+   "start": 2014,
+   "end": 2016,
+   "line": ""
+  },
+  {
+   "id": "a09",
+   "start": 2016,
+   "end": 2018,
+   "line": ""
+  },
+  {
+   "id": "a10",
+   "start": 2018,
+   "end": 2020,
+   "line": ""
+  },
+  {
+   "id": "a11",
+   "start": 2020,
+   "end": 2022,
+   "line": ""
+  },
+  {
+   "id": "a12",
+   "start": 2022,
+   "end": 2024,
+   "line": ""
+  },
+  {
+   "id": "a13",
+   "start": 2024,
+   "end": 2026,
+   "line": ""
+  },
+  {
+   "id": "a14",
+   "start": 2026,
+   "end": 2028,
+   "line": ""
+  },
+  {
+   "id": "a15",
+   "start": 2028,
+   "end": 2030,
+   "line": ""
+  },
+  {
+   "id": "a16",
+   "start": 2030,
+   "end": 2032,
+   "line": ""
+  },
+  {
+   "id": "p01",
+   "start": 2032,
+   "end": 2034,
+   "line": ""
+  },
+  {
+   "id": "p02",
+   "start": 2034,
+   "end": 2036,
+   "line": ""
+  },
+  {
+   "id": "p03",
+   "start": 2036,
+   "end": 2038,
+   "line": ""
+  },
+  {
+   "id": "p04",
+   "start": 2038,
+   "end": 2040,
+   "line": ""
+  },
+  {
+   "id": "p05",
+   "start": 2040,
+   "end": 2042,
+   "line": ""
+  },
+  {
+   "id": "p06",
+   "start": 2042,
+   "end": 2044,
+   "line": ""
+  },
+  {
+   "id": "p07",
+   "start": 2044,
+   "end": 2046,
+   "line": ""
+  },
+  {
+   "id": "p08",
+   "start": 2046,
+   "end": 2048,
+   "line": ""
+  },
+  {
+   "id": "p09",
+   "start": 2048,
+   "end": 2050,
+   "line": ""
+  },
+  {
+   "id": "p10",
+   "start": 2050,
+   "end": 2052,
+   "line": ""
+  },
+  {
+   "id": "h01",
+   "start": 2052,
+   "end": 2054,
+   "line": ""
+  },
+  {
+   "id": "h02",
+   "start": 2054,
+   "end": 2056,
+   "line": ""
+  },
+  {
+   "id": "h03",
+   "start": 2056,
+   "end": 2058,
+   "line": ""
+  },
+  {
+   "id": "h04",
+   "start": 2058,
+   "end": 2060,
+   "line": ""
+  },
+  {
+   "id": "h05",
+   "start": 2060,
+   "end": 2062,
+   "line": ""
+  },
+  {
+   "id": "h06",
+   "start": 2062,
+   "end": 2064,
+   "line": ""
+  },
+  {
+   "id": "h07",
+   "start": 2064,
+   "end": 2066,
+   "line": ""
+  },
+  {
+   "id": "h08",
+   "start": 2066,
+   "end": 2068,
+   "line": ""
+  },
+  {
+   "id": "h09",
+   "start": 2068,
+   "end": 2070,
+   "line": ""
+  },
+  {
+   "id": "h10",
+   "start": 2070,
+   "end": 2072,
+   "line": ""
+  },
+  {
+   "id": "l01",
+   "start": 2072,
+   "end": 2074,
+   "line": ""
+  },
+  {
+   "id": "l02",
+   "start": 2074,
+   "end": 2076,
+   "line": ""
+  },
+  {
+   "id": "s01",
+   "start": 2100,
+   "end": 2104,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "whoosh",
+     "gain": -26,
+     "dur": 1.6,
+     "seed": 3,
+     "pitch": 0.6
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -24
+   }
+  },
+  {
+   "id": "s02",
+   "start": 2104,
+   "end": 2108,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.75,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -20
+    },
+    {
+     "at": 2.15,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.7,
+     "name": "input/sfx/peeps.wav",
+     "gain": -16
+    },
+    {
+     "at": 3.2,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -24
+    }
+   ],
+   "amb": {
+    "name": "hum",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s03",
+   "start": 2108,
+   "end": 2112,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.05,
+     "name": "input/sfx/ruby_gravel.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "tick",
+     "gain": -16,
+     "pitch": 0.6
+    },
+    {
+     "at": 1.0,
+     "name": "input/sfx/owl.wav",
+     "gain": -24
+    },
+    {
+     "at": 2.85,
+     "name": "input/sfx/gasp.wav",
+     "gain": -16
+    },
+    {
+     "at": 3.2,
+     "name": "input/sfx/peep.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s04",
+   "start": 2112,
+   "end": 2116,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.3,
+     "name": "heartbeat",
+     "gain": -16,
+     "dur": 1.0
+    },
+    {
+     "at": 1.1,
+     "name": "input/sfx/peeps.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.8,
+     "name": "heartbeat",
+     "gain": -16,
+     "dur": 1.0
+    },
+    {
+     "at": 2.6,
+     "name": "input/sfx/peep.wav",
+     "gain": -20
+    },
+    {
+     "at": 3.3,
+     "name": "heartbeat",
+     "gain": -16,
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "start": 2116,
+   "end": 2120,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -22
+    },
+    {
+     "at": 1.8,
+     "name": "shimmer",
+     "gain": -18
+    },
+    {
+     "at": 1.95,
+     "name": "input/sfx/peep.wav",
+     "gain": -18
+    },
+    {
+     "at": 2.2,
+     "name": "input/sfx/dale_huh.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.5,
+     "name": "input/sfx/dale_boots.wav",
+     "gain": -22
+    },
+    {
+     "at": 3.0,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s06",
+   "start": 2120,
+   "end": 2124,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/coyote_yips.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.95,
+     "name": "whoosh",
+     "gain": -18,
+     "dur": 0.9
+    },
+    {
+     "at": 1.05,
+     "name": "glitch",
+     "gain": -26
+    },
+    {
+     "at": 2.4,
+     "name": "input/sfx/coyote_growl.wav",
+     "gain": -16
+    },
+    {
+     "at": 3.2,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "start": 2124,
+   "end": 2128,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -26
+    },
+    {
+     "at": 1.0,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -14
+    },
+    {
+     "at": 2.8,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -18
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -26
+   }
+  },
+  {
+   "id": "s08",
+   "start": 2128,
+   "end": 2132,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/cougar_paws.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.7,
+     "name": "heartbeat",
+     "gain": -20,
+     "dur": 3.3
+    },
+    {
+     "at": 0.9,
+     "name": "shimmer",
+     "gain": -18
+    },
+    {
+     "at": 2.0,
+     "name": "input/sfx/cougar_growl.wav",
+     "gain": -26
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s09",
+   "start": 2132,
+   "end": 2136,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.9,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -18
+    },
+    {
+     "at": 2.0,
+     "name": "riser",
+     "gain": -18,
+     "dur": 2.2
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  },
+  {
+   "id": "s10",
+   "start": 2136,
+   "end": 2140,
+   "line": "",
+   "sfx": [
+    {
+     "at": 0.45,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -9
+    },
+    {
+     "at": 2.0,
+     "name": "impact",
+     "gain": -16
+    },
+    {
+     "at": 2.0,
+     "name": "stinger",
+     "gain": -22
+    }
+   ],
+   "amb": {
+    "name": "wind",
+    "gain": -28
+   }
+  }
+ ],
+ "sfx": []
+}

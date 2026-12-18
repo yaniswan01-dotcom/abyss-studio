@@ -1,0 +1,109 @@
+{
+ "stage": "part 1 (0-2 min, estimated timing) built; waiting for voice recording, then build whole video",
+ "settings": {
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "duration": "8-10 min",
+  "cta": "comment + vote + subscribe",
+  "style": "abyss",
+  "fps": 24
+ },
+ "title": "What If a Dinosaur Had Every Animal's Superpower?",
+ "concept": "original hybrid (T. rex body + cuttlefish skin, rattlesnake heat pits, axolotl regrowth, glass-frog blood trick); replaces the user's Indominus rex idea to avoid Jurassic World IP",
+ "place": "Hell Creek near Jordan, Garfield County, Montana",
+ "viewer_game": "power check (5 powers: working / half / broken)",
+ "cast": {
+  "witness": "Ruby Haugen (9 -> 14)",
+  "doubter": "Uncle Dale (calls you a turkey)",
+  "rival": "Cinder, cougar with a burned ear (2017 fire)",
+  "bigger_animal": "a rancher's bison bull",
+  "mark": "clear patch on the neck (Patch)"
+ },
+ "facts": [
+  [
+   "T. rex bite 35,000-57,000 N adult; juvenile ~880 lb",
+   "https://www.nationalgeographic.com/science/article/120228-t-rex-bite-bates-science-biology-letters-dinosaurs"
+  ],
+  [
+   "Cuttlefish change pattern in a fraction of a second (neural control)",
+   "https://www.cam.ac.uk/research/news/scientists-discover-the-secrets-behind-the-cuttlefishs-3d-invisibility-cloak"
+  ],
+  [
+   "Pit vipers sense <0.001 C; a 10 C warmer animal in ~0.5 s in darkness",
+   "https://en.wikipedia.org/wiki/Infrared_sensing_in_snakes"
+  ],
+  [
+   "Axolotl regrows limbs, spinal cord, parts of heart and brain",
+   "https://nigms.nih.gov/node/145281"
+  ],
+  [
+   "Glassfrogs pack ~89% of red blood cells into a reflective liver (Taboada et al. 2022, Science)",
+   "https://www.amnh.org/about/press-center/glassfrogs-transparency"
+  ],
+  [
+   "DNA half-life ~521 years; all bonds gone by ~6.8 million years (Allentoft et al. 2012)",
+   "https://pubmed.ncbi.nlm.nih.gov/23055061/"
+  ],
+  [
+   "Chicken embryos with dinosaur-like snouts, never hatched (Bhullar et al. 2015)",
+   "https://news.yale.edu/2015/05/12/tweaking-beak-retracing-bird-s-beak-its-dinosaur-origins-laboratory"
+  ],
+  [
+   "First T. rex remains found 1902 by Barnum Brown, Hell Creek near Jordan, MT",
+   "https://www.amnh.org/explore/ology/ology-cards/003-tyrannosaurus-rex"
+  ],
+  [
+   "Lodgepole Complex fire 2017, ~270,000 acres, larger than NYC",
+   "https://en.wikipedia.org/wiki/Lodgepole_Complex_Fire"
+  ],
+  [
+   "Pronghorn up to ~88 km/h, fastest land animal in North America",
+   "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Pronghorn"
+  ],
+  [
+   "T. rex peak growth ~2.1 kg/day, age ~14-18 (Erickson et al. 2004, Nature)",
+   "https://www.scientificamerican.com/article/growth-study-shows-t-rex/"
+  ],
+  [
+   "Axolotl Critically Endangered (IUCN 2019), wild mainly in Xochimilco canals",
+   "https://www.worldwildlife.org/resources/facts/where-do-axolotls-live-and-6-other-axolotl-facts/"
+  ]
+ ],
+ "script": {
+  "words": 1650,
+  "approved": true
+ },
+ "voice": "user records",
+ "footage": "none",
+ "sample": {
+  "approved": true,
+  "file": "/home/user/What If a Dinosaur Had Every Animal's Superpower/What If a Dinosaur Had Every Animal's Superpower - sample 40s v2.mp4",
+  "shots": "s01-s10 at 100-140 s (no VO)",
+  "open_issues": [
+   "Ruby 9 looks older",
+   "s08 rock skin vs orange cliffs",
+   "hatchling small/dark in egg",
+   "Cinder ear scorch is a dot",
+   "s06 coyotes dark before thermal"
+  ]
+ },
+ "decisions": [
+  {
+   "patch_design": "v3 approved: pale ash grey, own slate bands, longer skull, lower stance, 1.9x arms, double spike rows; never copy Indominus (no white body + its head, no brow horns, no thumbs)"
+  }
+ ],
+ "pending_from_user": [
+  "coyote coat: texture or paint in code",
+  "dog model with walk animation",
+  "credit lines (author + licence) for coyote_sf and labrador",
+  "voice recording",
+  "choice: build full video now (timed to script) or after voice"
+ ],
+ "plan_after_voice": [
+  "align voice to script (Whisper) -> timeline/words.json + sentences.json",
+  "re-time f01-f25 to the voice, captions off",
+  "build remaining shots in 2-min batches with 2-3 agents",
+  "render in chunks, mix voice+music+sfx, deliver full video + 2-min parts for review",
+  "upload kit with teal thumbnail prompt"
+ ]
+}
