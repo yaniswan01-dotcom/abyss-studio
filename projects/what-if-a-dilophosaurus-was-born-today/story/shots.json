@@ -1,0 +1,2700 @@
+{
+ "title": "What If a Dilophosaurus Was Born Today?",
+ "duration": 594.0,
+ "music": [
+  {
+   "start": 0,
+   "end": 16.4,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 16.4,
+   "end": 27,
+   "mood": "tension",
+   "intensity": 0.35
+  },
+  {
+   "start": 27.0,
+   "end": 44.7,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 44.7,
+   "end": 77.6,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 77.6,
+   "end": 97.85,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 97.85,
+   "end": 143.0,
+   "mood": "dark",
+   "intensity": 0.55
+  },
+  {
+   "start": 143.0,
+   "end": 150.4,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 150.4,
+   "end": 177.9,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 177.9,
+   "end": 193.9,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 193.9,
+   "end": 208.78,
+   "mood": "action",
+   "intensity": 0.55
+  },
+  {
+   "start": 208.78,
+   "end": 226.3,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 226.3,
+   "end": 243.56,
+   "mood": "playful",
+   "intensity": 0.45
+  },
+  {
+   "start": 243.56,
+   "end": 265.16,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 265.16,
+   "end": 282.68,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 282.68,
+   "end": 299.26,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 299.26,
+   "end": 332.76,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 332.76,
+   "end": 339.98,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 339.98,
+   "end": 368.62,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 368.62,
+   "end": 389.6,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 389.6,
+   "end": 404.54,
+   "mood": "action",
+   "intensity": 0.75
+  },
+  {
+   "start": 404.54,
+   "end": 413.06,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 413.06,
+   "end": 421.1,
+   "mood": "epic",
+   "intensity": 0.5
+  },
+  {
+   "start": 421.1,
+   "end": 437.46,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 437.46,
+   "end": 441.4,
+   "mood": "triumph",
+   "intensity": 0.5
+  },
+  {
+   "start": 441.4,
+   "end": 467.38,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 467.38,
+   "end": 487.38,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 487.38,
+   "end": 511.36,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 511.36,
+   "end": 529.94,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 529.94,
+   "end": 553.96,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 553.96,
+   "end": 563.2,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 563.2,
+   "end": 581.16,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 581.16,
+   "end": 594.0,
+   "mood": "calm",
+   "intensity": 0.4
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.9,
+   "line": "Night: a fresh three-toed print in wet mud by the river, wisps rising.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.9,
+   "end": 9.6,
+   "line": "Museum hall in St. George: Tessa (9) at the rail over the fossil prints."
+  },
+  {
+   "id": "s03",
+   "start": 9.6,
+   "end": 13.0,
+   "line": "Close on the fossil print: three long toes in red stone."
+  },
+  {
+   "id": "s04",
+   "start": 13.0,
+   "end": 16.4,
+   "line": "Data card: about 200 million years old."
+  },
+  {
+   "id": "s05",
+   "start": 16.4,
+   "end": 20.4,
+   "line": "Wide night river, red cliffs, a fresh print on the bank.",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s06",
+   "start": 20.4,
+   "end": 23.9,
+   "line": "Low tracking along the fresh trail toward the reeds."
+  },
+  {
+   "id": "s07",
+   "start": 23.9,
+   "end": 27.0,
+   "line": "The hatchling Dilophosaurus in the reeds turns to camera. Name card.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/peep.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "a001",
+   "start": 27.0,
+   "end": 32.3,
+   "line": "Hatchling in the night reeds, moon behind; card counts to 190 million years.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "a002",
+   "start": 32.3,
+   "end": 34.3,
+   "line": "Low angle: the hatchling lifts its head to the moon. 'And tonight, you're here.'"
+  },
+  {
+   "id": "a003",
+   "start": 34.3,
+   "end": 38.2,
+   "line": "Title: SO WHAT IF... the hatchling steps out onto the moonlit mud."
+  },
+  {
+   "id": "a004",
+   "start": 38.2,
+   "end": 41.0,
+   "line": "The hatchling walks past camera along the river bank."
+  },
+  {
+   "id": "a005",
+   "start": 41.0,
+   "end": 44.7,
+   "line": "Wide: the tiny hatchling walks away toward the dark cliffs.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "a006",
+   "start": 44.7,
+   "end": 47.4,
+   "line": "Size board: the hatchling beside a shoebox ('you'd fit in a shoebox')."
+  },
+  {
+   "id": "a007",
+   "start": 47.4,
+   "end": 50.3,
+   "line": "Size board: the hatchling grows into the 7 m adult."
+  },
+  {
+   "id": "a008",
+   "start": 50.3,
+   "end": 52.8,
+   "line": "Size board: the 7 m adult beside the minivan, nose to tail."
+  },
+  {
+   "id": "a009",
+   "start": 52.8,
+   "end": 55.4,
+   "line": "The minivan alone on the board: our measuring stick."
+  },
+  {
+   "id": "a010",
+   "start": 55.4,
+   "end": 57.4,
+   "line": "Close on the hatchling's head: red \u2717 NO FRILL."
+  },
+  {
+   "id": "a011",
+   "start": 57.4,
+   "end": 59.6,
+   "line": "Hatchling hisses: red \u2717 NO VENOM ('That was a movie')."
+  },
+  {
+   "id": "a012",
+   "start": 59.6,
+   "end": 61.2,
+   "line": "The real you: the 7 m adult walks on the board, low angle."
+  },
+  {
+   "id": "a013",
+   "start": 61.2,
+   "end": 64.8,
+   "line": "Two scientists argue over the fossil slab in the museum."
+  },
+  {
+   "id": "a014",
+   "start": 64.8,
+   "end": 67.1,
+   "line": "An adult wades in the river, trout around its legs: fish?",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "a015",
+   "start": 67.1,
+   "end": 69.2,
+   "line": "An adult stalks toward a bighorn ram on the desert: big animals?"
+  },
+  {
+   "id": "a016",
+   "start": 69.2,
+   "end": 72.3,
+   "line": "Score card: FISHER 0 : 0 HUNTER.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a017",
+   "start": 72.3,
+   "end": 74.8,
+   "line": "The hatchling walks on, small score pill top centre."
+  },
+  {
+   "id": "a018",
+   "start": 74.8,
+   "end": 77.6,
+   "line": "Wide night by the river: the hatchling alone.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a019",
+   "start": 77.6,
+   "end": 80.5,
+   "line": "9:00 PM: wide desert night, the hatchling on the mud flat.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a020",
+   "start": 80.5,
+   "end": 82.5,
+   "line": "Close: the hatchling, thin and hungry, breathing."
+  },
+  {
+   "id": "a021",
+   "start": 82.5,
+   "end": 84.1,
+   "line": "The hatchling lifts its snout and sniffs.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/sniff.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a022",
+   "start": 84.1,
+   "end": 86.1,
+   "line": "The Virgin River runs past town: wide, name tag.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a023",
+   "start": 86.1,
+   "end": 88.3,
+   "line": "Trout flick in the shallows.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a024",
+   "start": 88.3,
+   "end": 89.4,
+   "line": "You wade in.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a025",
+   "start": 89.4,
+   "end": 90.5,
+   "line": "You lunge: a snap at the trout.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a026",
+   "start": 90.5,
+   "end": 91.4,
+   "line": "You miss: the trout darts away."
+  },
+  {
+   "id": "a027",
+   "start": 91.4,
+   "end": 92.5,
+   "line": "You go under: rings on the water.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a028",
+   "start": 92.5,
+   "end": 96.0,
+   "line": "The hatchling crawls out soaked, shaking.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "a029",
+   "start": 96.0,
+   "end": 97.85,
+   "line": "Score card: FISHING 0.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a030",
+   "start": 97.85,
+   "end": 99.7,
+   "line": "11:40 PM: the moon higher, the bank dark.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/owl.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "a031",
+   "start": 99.7,
+   "end": 102.2,
+   "line": "A coyote on the ridge above the bank yips.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/coyote_yips.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a032",
+   "start": 102.2,
+   "end": 103.9,
+   "line": "Another coyote answers from across the ridge.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/coyote_yips.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a033",
+   "start": 103.9,
+   "end": 106.0,
+   "line": "Three coyotes trot along the ridge: name tag COYOTE.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a034",
+   "start": 106.0,
+   "end": 107.6,
+   "line": "The hatchling looks tiny: the size of a chicken."
+  },
+  {
+   "id": "a035",
+   "start": 107.6,
+   "end": 109.7,
+   "line": "Coyote's eye level: the hatchling below. Dinner.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/coyote_growl.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a036",
+   "start": 109.7,
+   "end": 110.9,
+   "line": "A coyote sniffs the air.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/sniff.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a037",
+   "start": 110.9,
+   "end": 112.0,
+   "line": "The coyotes come down the bank.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a038",
+   "start": 112.0,
+   "end": 113.1,
+   "line": "You run: the hatchling sprints along the mud.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hatch_gravel.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a039",
+   "start": 113.1,
+   "end": 115.2,
+   "line": "Rocks. A gap. The hatchling squeezes inside the crack.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a040",
+   "start": 115.2,
+   "end": 117.0,
+   "line": "Inside the crack: a paw reaches in.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a041",
+   "start": 117.0,
+   "end": 119.8,
+   "line": "Claws scrape stone an inch from the hatchling's face.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a042",
+   "start": 119.8,
+   "end": 121.5,
+   "line": "Then a snout. Teeth.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/coyote_growl.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "a043",
+   "start": 121.5,
+   "end": 123.5,
+   "line": "It grabs the tail and pulls: the hatchling slides back.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/coyote_growl.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a044",
+   "start": 123.5,
+   "end": 125.8,
+   "line": "The hatchling hooks its claws into the rock and holds.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a045",
+   "start": 125.8,
+   "end": 129.0,
+   "line": "Close on the hand: three working fingers, curved claws."
+  },
+  {
+   "id": "a046",
+   "start": 129.0,
+   "end": 131.5,
+   "line": "Live counter: 10 seconds, 20 seconds."
+  },
+  {
+   "id": "a047",
+   "start": 131.5,
+   "end": 133.6,
+   "line": "The grip slips: claws scrape back across the stone.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a048",
+   "start": 133.6,
+   "end": 135.2,
+   "line": "The ground shakes: pebbles jump.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "a049",
+   "start": 135.2,
+   "end": 137.0,
+   "line": "A ranch bull comes down the bank to drink.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a050",
+   "start": 137.0,
+   "end": 139.6,
+   "line": "The bull drinks at the river, ignoring everything.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a051",
+   "start": 139.6,
+   "end": 141.8,
+   "line": "Coyotes back away from the bull."
+  },
+  {
+   "id": "a052",
+   "start": 141.8,
+   "end": 142.8,
+   "line": "They're gone: coyotes run up the bank.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/coyote_paws.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a053",
+   "start": 142.8,
+   "end": 145.8,
+   "line": "Sunrise: the hatchling peeks out of the crack.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a054",
+   "start": 145.8,
+   "end": 147.8,
+   "line": "Green stamp NIGHT 1 \u00b7 SURVIVED; nights counter.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a055",
+   "start": 147.8,
+   "end": 150.4,
+   "line": "Only about 3,000 more to go: the counter and the long road."
+  },
+  {
+   "id": "a056",
+   "start": 150.4,
+   "end": 152.8,
+   "line": "TWO DAYS LATER: footsteps on the river trail.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/ruby_gravel.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a057",
+   "start": 152.8,
+   "end": 154.6,
+   "line": "Small sneakers walk closer.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/ruby_gravel.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a058",
+   "start": 154.6,
+   "end": 158.1,
+   "line": "The hatchling freezes in the reeds, watching."
+  },
+  {
+   "id": "a059",
+   "start": 158.1,
+   "end": 161.2,
+   "line": "It's a girl: name tag TESSA HOLT, 9."
+  },
+  {
+   "id": "a060",
+   "start": 161.2,
+   "end": 162.3,
+   "line": "She doesn't scream."
+  },
+  {
+   "id": "a061",
+   "start": 162.3,
+   "end": 164.8,
+   "line": "She crouches and holds out half a sandwich."
+  },
+  {
+   "id": "a062",
+   "start": 164.8,
+   "end": 166.8,
+   "line": "You take the ham. You leave the bread."
+  },
+  {
+   "id": "a063",
+   "start": 166.8,
+   "end": 168.4,
+   "line": "Her grandpa jogs up the trail.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dale_boots.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a064",
+   "start": 168.4,
+   "end": 170.5,
+   "line": "Grandpa squints: name tag GRANDPA."
+  },
+  {
+   "id": "a065",
+   "start": 170.5,
+   "end": 173.5,
+   "line": "Orange stamp: 'AN ESCAPED EMU.'",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/dale_huh.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a066",
+   "start": 173.5,
+   "end": 175.2,
+   "line": "Red \u2717 NOT AN EMU over the hatchling."
+  },
+  {
+   "id": "a067",
+   "start": 175.2,
+   "end": 177.9,
+   "line": "Tessa walks away with grandpa and looks back."
+  },
+  {
+   "id": "a068",
+   "start": 177.9,
+   "end": 180.8,
+   "line": "Size board: age 1, as long as the minivan's hood.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "a069",
+   "start": 180.8,
+   "end": 182.8,
+   "line": "Red sandstone cliffs above town, day.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a070",
+   "start": 182.8,
+   "end": 184.3,
+   "line": "The young dilo on the rocks, looking around."
+  },
+  {
+   "id": "a071",
+   "start": 184.3,
+   "end": 186.2,
+   "line": "A desert bighorn ram on the cliff.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "a072",
+   "start": 186.2,
+   "end": 188.3,
+   "line": "Close: the ram's snapped left horn tip."
+  },
+  {
+   "id": "a073",
+   "start": 188.3,
+   "end": 189.7,
+   "line": "Name tag OLD CROOK."
+  },
+  {
+   "id": "a074",
+   "start": 189.7,
+   "end": 191.3,
+   "line": "The ledge: Old Crook stands on it."
+  },
+  {
+   "id": "a075",
+   "start": 191.3,
+   "end": 192.8,
+   "line": "You step onto it anyway."
+  },
+  {
+   "id": "a076",
+   "start": 192.8,
+   "end": 193.9,
+   "line": "He lowers his head.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/patch_snort.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a077",
+   "start": 193.9,
+   "end": 194.8,
+   "line": "One hit.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/swat.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "a078",
+   "start": 194.8,
+   "end": 195.9,
+   "line": "You're in the air."
+  },
+  {
+   "id": "a079",
+   "start": 195.9,
+   "end": 198.1,
+   "line": "Two metres down, a thornbush catches you.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/brush.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "a080",
+   "start": 198.1,
+   "end": 200.2,
+   "line": "Bare rock below the bush."
+  },
+  {
+   "id": "a081",
+   "start": 200.2,
+   "end": 202.9,
+   "line": "Close: a notch in the left crest."
+  },
+  {
+   "id": "a082",
+   "start": 202.9,
+   "end": 204.4,
+   "line": "It never grows back."
+  },
+  {
+   "id": "a083",
+   "start": 204.4,
+   "end": 206.9,
+   "line": "The young dilo on the cliff over town."
+  },
+  {
+   "id": "a084",
+   "start": 206.9,
+   "end": 208.78,
+   "line": "Score card: HUNTER 0 too.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a085",
+   "start": 208.78,
+   "end": 210.6,
+   "line": "Dusk: the young dilo hunts small.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "a086",
+   "start": 210.6,
+   "end": 211.3,
+   "line": "Lizards: one darts off."
+  },
+  {
+   "id": "a087",
+   "start": 211.3,
+   "end": 212.0,
+   "line": "Beetles."
+  },
+  {
+   "id": "a088",
+   "start": 212.0,
+   "end": 213.4,
+   "line": "A packrat, once."
+  },
+  {
+   "id": "a089",
+   "start": 213.4,
+   "end": 217.0,
+   "line": "Under a creosote bush, a slow lizard."
+  },
+  {
+   "id": "a090",
+   "start": 217.0,
+   "end": 219.4,
+   "line": "Close: orange and black, beaded skin."
+  },
+  {
+   "id": "a091",
+   "start": 219.4,
+   "end": 220.6,
+   "line": "It looks easy: the dilo creeps closer."
+  },
+  {
+   "id": "a092",
+   "start": 220.6,
+   "end": 222.6,
+   "line": "It's a Gila monster: name card."
+  },
+  {
+   "id": "a093",
+   "start": 222.6,
+   "end": 226.3,
+   "line": "Map: southwest corner of Utah, where Gila monsters live."
+  },
+  {
+   "id": "a094",
+   "start": 226.3,
+   "end": 228.0,
+   "line": "It bites your lip.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/swat.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "a095",
+   "start": 228.0,
+   "end": 229.9,
+   "line": "And it doesn't let go.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a096",
+   "start": 229.9,
+   "end": 230.6,
+   "line": "You shake.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/brush.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a097",
+   "start": 230.6,
+   "end": 231.6,
+   "line": "It holds."
+  },
+  {
+   "id": "a098",
+   "start": 231.6,
+   "end": 232.9,
+   "line": "You shake harder.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/brush.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "a099",
+   "start": 232.9,
+   "end": 234.6,
+   "line": "It still holds."
+  },
+  {
+   "id": "a100",
+   "start": 234.6,
+   "end": 236.0,
+   "line": "Here's the funny part."
+  },
+  {
+   "id": "a101",
+   "start": 236.0,
+   "end": 238.1,
+   "line": "The movie: a frilled, spitting dilo, film grain."
+  },
+  {
+   "id": "a102",
+   "start": 238.1,
+   "end": 240.4,
+   "line": "In real life: the dilo with the Gila hanging off its face."
+  },
+  {
+   "id": "a103",
+   "start": 240.4,
+   "end": 243.56,
+   "line": "Orange stamp: THE VENOMOUS ONE IS THE LIZARD."
+  },
+  {
+   "id": "b001",
+   "start": 243.56,
+   "end": 244.64,
+   "line": "Studio board: the adult dilo breathing on cream. 'So are you weak?'",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b002",
+   "start": 244.64,
+   "end": 246.82,
+   "line": "Studio: a scientist with a clipboard beside the dilo."
+  },
+  {
+   "id": "b003",
+   "start": 246.82,
+   "end": 249.2,
+   "line": "Close on the jaws, tag JAWS: FLIMSY?"
+  },
+  {
+   "id": "b004",
+   "start": 249.2,
+   "end": 250.86,
+   "line": "Close on the crests, tag CRESTS: FRAGILE?"
+  },
+  {
+   "id": "b005",
+   "start": 250.86,
+   "end": 253.2,
+   "line": "Dark data card: 2020 \u00b7 A TEAM IN TEXAS, source Marsh & Rowe 2020.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b006",
+   "start": 253.2,
+   "end": 255.74,
+   "line": "Bone-white skeleton on a plinth, two scientists look again."
+  },
+  {
+   "id": "b007",
+   "start": 255.74,
+   "end": 258.0,
+   "line": "Studio close on the crest, tag REINFORCED."
+  },
+  {
+   "id": "b008",
+   "start": 258.0,
+   "end": 260.84,
+   "line": "Cutaway inside the crest: honeycomb of air pockets, tag AIR POCKETS."
+  },
+  {
+   "id": "b009",
+   "start": 260.84,
+   "end": 263.72,
+   "line": "Dilo bites on the studio board, tag A REAL BITE.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/tail_snap.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b010",
+   "start": 263.72,
+   "end": 265.16,
+   "line": "Score card FISHER 0 : 1 HUNTER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b011",
+   "start": 265.16,
+   "end": 266.92,
+   "line": "Museum hall, St. George Dinosaur Discovery Site."
+  },
+  {
+   "id": "b012",
+   "start": 266.92,
+   "end": 268.98,
+   "line": "Close on the swim-track scratch slab, tag SWIM TRACKS.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b013",
+   "start": 268.98,
+   "end": 272.42,
+   "line": "Ancient lake: a dilo paddles, toes scratching the shallow bottom.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b014",
+   "start": 272.42,
+   "end": 274.48,
+   "line": "Aerial of the ancient lake, tag LAKE DIXIE.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b015",
+   "start": 274.48,
+   "end": 277.1,
+   "line": "Slab covered in fish fossils, THOUSANDS."
+  },
+  {
+   "id": "b016",
+   "start": 277.1,
+   "end": 280.38,
+   "line": "Big ancient fish glides in the lake, card UP TO ~4 FT.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b017",
+   "start": 280.38,
+   "end": 281.48,
+   "line": "Score card FISHER 1 : 1 HUNTER, dilo in the shallows.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b018",
+   "start": 281.48,
+   "end": 282.68,
+   "line": "Dilo in the shallows, small score pill 1:1.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b019",
+   "start": 282.68,
+   "end": 285.5,
+   "line": "Size stage: AGE 3 dilo beside the minivan, half a minivan long."
+  },
+  {
+   "id": "b020",
+   "start": 285.5,
+   "end": 286.96,
+   "line": "Dusk: the dilo climbs onto the ledge.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b021",
+   "start": 286.96,
+   "end": 288.44,
+   "line": "Old Crook waiting on the ledge.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b022",
+   "start": 288.44,
+   "end": 289.46,
+   "line": "Old Crook stamps, dust.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/hooves.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b023",
+   "start": 289.46,
+   "end": 290.5,
+   "line": "The dilo hisses, jaws open.",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b024",
+   "start": 290.5,
+   "end": 291.7,
+   "line": "Wide two-shot on the ledge, nobody moves, timer starts."
+  },
+  {
+   "id": "b025",
+   "start": 291.7,
+   "end": 292.74,
+   "line": "Timer runs to 1:00."
+  },
+  {
+   "id": "b026",
+   "start": 292.74,
+   "end": 294.62,
+   "line": "Old Crook turns.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/hooves.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b027",
+   "start": 294.62,
+   "end": 296.62,
+   "line": "Old Crook walks off slowly."
+  },
+  {
+   "id": "b028",
+   "start": 296.62,
+   "end": 297.88,
+   "line": "Dilo watches, orange stamp DRAW."
+  },
+  {
+   "id": "b029",
+   "start": 297.88,
+   "end": 299.26,
+   "line": "Ram strolls off, orange stamp WIN."
+  },
+  {
+   "id": "b030",
+   "start": 299.26,
+   "end": 300.8,
+   "line": "Museum building on an autumn day.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b031",
+   "start": 300.8,
+   "end": 302.88,
+   "line": "Inside the hall: Tessa's class at the rail."
+  },
+  {
+   "id": "b032",
+   "start": 302.88,
+   "end": 305.7,
+   "line": "Year 2000: a small loader moving dirt on a lot."
+  },
+  {
+   "id": "b033",
+   "start": 305.7,
+   "end": 307.94,
+   "line": "Closer: the loader driver, name tag SHELDON JOHNSON."
+  },
+  {
+   "id": "b034",
+   "start": 307.94,
+   "end": 309.68,
+   "line": "A slab of rock flips over.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b035",
+   "start": 309.68,
+   "end": 312.06,
+   "line": "The underside is covered in footprints."
+  },
+  {
+   "id": "b036",
+   "start": 312.06,
+   "end": 315.12,
+   "line": "The museum rises over the slab."
+  },
+  {
+   "id": "b037",
+   "start": 315.12,
+   "end": 317.58,
+   "line": "Hall: the rare trackway, tag EXTREMELY RARE."
+  },
+  {
+   "id": "b038",
+   "start": 317.58,
+   "end": 320.9,
+   "line": "Data card: about 198 million years ago."
+  },
+  {
+   "id": "b039",
+   "start": 320.9,
+   "end": 322.12,
+   "line": "Ancient lakeshore: a big meat-eater walks to the edge."
+  },
+  {
+   "id": "b040",
+   "start": 322.12,
+   "end": 323.78,
+   "line": "It sits down."
+  },
+  {
+   "id": "b041",
+   "start": 323.78,
+   "end": 325.2,
+   "line": "The sitting trace: tag HIPS."
+  },
+  {
+   "id": "b042",
+   "start": 325.2,
+   "end": 327.62,
+   "line": "The sitting trace: tag HANDS."
+  },
+  {
+   "id": "b043",
+   "start": 327.62,
+   "end": 329.94,
+   "line": "Wide on the trace, WHO MADE IT?"
+  },
+  {
+   "id": "b044",
+   "start": 329.94,
+   "end": 332.76,
+   "line": "Night by the river: the dilo in profile.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b045",
+   "start": 332.76,
+   "end": 335.78,
+   "line": "Tessa (9) watches the dilo settle by the river.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b046",
+   "start": 335.78,
+   "end": 336.86,
+   "line": "Hips first."
+  },
+  {
+   "id": "b047",
+   "start": 336.86,
+   "end": 338.26,
+   "line": "Then hands."
+  },
+  {
+   "id": "b048",
+   "start": 338.26,
+   "end": 339.98,
+   "line": "Match cut to the fossil trace, green stamp EXACTLY THE SAME."
+  },
+  {
+   "id": "b049",
+   "start": 339.98,
+   "end": 342.78,
+   "line": "Size stage: AGE 5, as long as the minivan."
+  },
+  {
+   "id": "b050",
+   "start": 342.78,
+   "end": 344.94,
+   "line": "Studio: the dilo against four Old Crooks, about four big rams."
+  },
+  {
+   "id": "b051",
+   "start": 344.94,
+   "end": 347.66,
+   "line": "The town at dusk, a neighbour looks."
+  },
+  {
+   "id": "b052",
+   "start": 347.66,
+   "end": 348.96,
+   "line": "Big prints in a dry wash."
+  },
+  {
+   "id": "b053",
+   "start": 348.96,
+   "end": 350.28,
+   "line": "Fish heads on the riverbank.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "b054",
+   "start": 350.28,
+   "end": 351.92,
+   "line": "A backyard pool, float missing."
+  },
+  {
+   "id": "b055",
+   "start": 351.92,
+   "end": 353.42,
+   "line": "Tessa at fourteen walks with a fish."
+  },
+  {
+   "id": "b056",
+   "start": 353.42,
+   "end": 355.54,
+   "line": "She leaves fish behind the old orchard."
+  },
+  {
+   "id": "b057",
+   "start": 355.54,
+   "end": 357.32,
+   "line": "The dilo snaps at the river and misses.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b058",
+   "start": 357.32,
+   "end": 359.14,
+   "line": "The dilo eats her fish by the orchard.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/tail_snap.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b059",
+   "start": 359.14,
+   "end": 362.18,
+   "line": "Score card FISHER 2 : 1 HUNTER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b060",
+   "start": 362.18,
+   "end": 364.6,
+   "line": "Dusk road: the dilo crosses, grandpa by his pickup."
+  },
+  {
+   "id": "b061",
+   "start": 364.6,
+   "end": 366.44,
+   "line": "Grandpa takes off his cap."
+  },
+  {
+   "id": "b062",
+   "start": 366.44,
+   "end": 368.62,
+   "line": "Orange stamp BIG EMU."
+  },
+  {
+   "id": "b063",
+   "start": 368.62,
+   "end": 370.94,
+   "line": "Winter rain on the river."
+  },
+  {
+   "id": "b064",
+   "start": 370.94,
+   "end": 373.0,
+   "line": "Warm rain on deep mountain snow."
+  },
+  {
+   "id": "b065",
+   "start": 373.0,
+   "end": 374.6,
+   "line": "The snow melts."
+  },
+  {
+   "id": "b066",
+   "start": 374.6,
+   "end": 377.08,
+   "line": "The river rises brown and fast.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b067",
+   "start": 377.08,
+   "end": 378.52,
+   "line": "Wide on the flooded valley."
+  },
+  {
+   "id": "b068",
+   "start": 378.52,
+   "end": 381.38,
+   "line": "BREAKING frame: Santa Clara River flood."
+  },
+  {
+   "id": "b069",
+   "start": 381.38,
+   "end": 384.34,
+   "line": "Data card: January 2005, Santa Clara River flood."
+  },
+  {
+   "id": "b070",
+   "start": 384.34,
+   "end": 386.32,
+   "line": "Count-up: about 30 homes lost."
+  },
+  {
+   "id": "b071",
+   "start": 386.32,
+   "end": 389.6,
+   "line": "The dilo on the bank in the rain, low angle.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b072",
+   "start": 389.6,
+   "end": 392.16,
+   "line": "The dilo runs from the rising water.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b073",
+   "start": 392.16,
+   "end": 393.8,
+   "line": "The bank collapses.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/fence_crash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b074",
+   "start": 393.8,
+   "end": 395.34,
+   "line": "The current rolls the dilo over.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b075",
+   "start": 395.34,
+   "end": 397.22,
+   "line": "A cottonwood trunk swings past.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b076",
+   "start": 397.22,
+   "end": 399.46,
+   "line": "Claws hook into the trunk.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b077",
+   "start": 399.46,
+   "end": 401.16,
+   "line": "Everything pulls: shaking, debris.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b078",
+   "start": 401.16,
+   "end": 402.58,
+   "line": "The dilo holds on."
+  },
+  {
+   "id": "b079",
+   "start": 402.58,
+   "end": 404.54,
+   "line": "Flashback: the hatchling holding on, the first night."
+  },
+  {
+   "id": "b080",
+   "start": 404.54,
+   "end": 407.66,
+   "line": "Morning: the dilo crawls out a mile downstream.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b081",
+   "start": 407.66,
+   "end": 409.56,
+   "line": "The town safe on high ground."
+  },
+  {
+   "id": "b082",
+   "start": 409.56,
+   "end": 410.78,
+   "line": "Green stamp EVERYBODY'S SAFE."
+  },
+  {
+   "id": "b083",
+   "start": 410.78,
+   "end": 413.06,
+   "line": "The dilo shakes off, the only swimmer.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b084",
+   "start": 413.06,
+   "end": 415.48,
+   "line": "Size stage: AGE 8, fully grown."
+  },
+  {
+   "id": "b085",
+   "start": 415.48,
+   "end": 418.86,
+   "line": "Data card: SEVEN METRES \u00b7 ~400 KG."
+  },
+  {
+   "id": "b086",
+   "start": 418.86,
+   "end": 421.1,
+   "line": "Wider: a minivan and a half."
+  },
+  {
+   "id": "b087",
+   "start": 421.1,
+   "end": 423.4,
+   "line": "Dusk ledge: Old Crook again.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b088",
+   "start": 423.4,
+   "end": 425.4,
+   "line": "Close: Old Crook, older and slower."
+  },
+  {
+   "id": "b089",
+   "start": 425.4,
+   "end": 426.4,
+   "line": "He charges.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b090",
+   "start": 426.4,
+   "end": 427.38,
+   "line": "The charge, head-on.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b091",
+   "start": 427.38,
+   "end": 429.36,
+   "line": "Memory: age three on the edge."
+  },
+  {
+   "id": "b092",
+   "start": 429.36,
+   "end": 431.54,
+   "line": "This time the dilo steps aside."
+  },
+  {
+   "id": "b093",
+   "start": 431.54,
+   "end": 433.02,
+   "line": "Old Crook skids past, dust.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b094",
+   "start": 433.02,
+   "end": 434.2,
+   "line": "The dilo pins him.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b095",
+   "start": 434.2,
+   "end": 435.58,
+   "line": "Close on the three-fingered hands."
+  },
+  {
+   "id": "b096",
+   "start": 435.58,
+   "end": 437.46,
+   "line": "One bite would end it: jaws over the ram.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b097",
+   "start": 437.46,
+   "end": 439.02,
+   "line": "The dilo lets go; the ram trots off.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/hooves.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b098",
+   "start": 439.02,
+   "end": 441.4,
+   "line": "Score card HUNTER 2 : 2 FISHER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c001",
+   "start": 441.4,
+   "end": 443.82,
+   "line": "Night street in St. George, porch lights on, next spring.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "start": 443.82,
+   "end": 445.64,
+   "line": "Doorbell camera REC 04:10 AM: the 7 m dilo walks along the sidewalk."
+  },
+  {
+   "id": "c003",
+   "start": 445.64,
+   "end": 448.14,
+   "line": "Doorbell cam close on the head: two crests, ONE NOTCH tagged.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "start": 448.14,
+   "end": 452.18,
+   "line": "Doorbell cam: the dilo sniffs the blue recycling bin.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/sniff.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.7,
+     "name": "input/sfx/sniff.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "start": 452.18,
+   "end": 454.78,
+   "line": "Phone feed: the clip, views counting up to 6,000,000.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "start": 454.78,
+   "end": 456.64,
+   "line": "Phone feed: comments 'FAKE'.",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "start": 456.64,
+   "end": 459.06,
+   "line": "Phone feed: \"Where's the frill?\" \"It's not even spitting.\"",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.7,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "start": 459.06,
+   "end": 461.48,
+   "line": "A news van rolls in and parks, its mast goes up."
+  },
+  {
+   "id": "c009",
+   "start": 461.48,
+   "end": 463.04,
+   "line": "Three more vans pull up, masts rising."
+  },
+  {
+   "id": "c010",
+   "start": 463.04,
+   "end": 464.9,
+   "line": "LIVE news shot of the dilo in the street, BREAKING banner."
+  },
+  {
+   "id": "c011",
+   "start": 464.9,
+   "end": 467.38,
+   "line": "Choice menu over the dilo by the river: CATCH IT / PROTECT IT."
+  },
+  {
+   "id": "c012",
+   "start": 467.38,
+   "end": 469.94,
+   "line": "Daytime St. George, town and cliffs.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "start": 469.94,
+   "end": 472.38,
+   "line": "2025: the fossil dig site, crews at work.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "start": 472.38,
+   "end": 474.46,
+   "line": "Low past the prints to the new house frames behind."
+  },
+  {
+   "id": "c015",
+   "start": 474.46,
+   "end": 476.94,
+   "line": "The excavator rolls up and stops short: STOP.",
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "start": 476.94,
+   "end": 479.94,
+   "line": "Data card: 1,000+ fossils saved from a building site, St. George 2025.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "start": 479.94,
+   "end": 482.76,
+   "line": "Council picks PROTECT IT, green check."
+  },
+  {
+   "id": "c018",
+   "start": 482.76,
+   "end": 485.58,
+   "line": "The river trail gets a fence and a sign.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "start": 485.58,
+   "end": 487.38,
+   "line": "Tessa (14) paints DINOSAUR CROSSING on the sign.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "start": 487.38,
+   "end": 489.48,
+   "line": "The scientists walk up the river trail."
+  },
+  {
+   "id": "c021",
+   "start": 489.48,
+   "end": 492.6,
+   "line": "A scientist holds up the old photo of the first Dilophosaurus."
+  },
+  {
+   "id": "c022",
+   "start": 492.6,
+   "end": 495.1,
+   "line": "Card: 1940 \u00b7 Jesse Williams \u00b7 near Tuba City, Arizona."
+  },
+  {
+   "id": "c023",
+   "start": 495.1,
+   "end": 498.0,
+   "line": "Aerial of northern Arizona desert, pin TUBA CITY."
+  },
+  {
+   "id": "c024",
+   "start": 498.0,
+   "end": 501.65,
+   "line": "Card: 1970 \u00b7 named Dilophosaurus."
+  },
+  {
+   "id": "c025",
+   "start": 501.65,
+   "end": 504.26,
+   "line": "Studio board: the dilo's head, 'TWO-CRESTED LIZARD'."
+  },
+  {
+   "id": "c026",
+   "start": 504.26,
+   "end": 505.8,
+   "line": "By the river: the scientist holds the photo up beside the dilo.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/shutter.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "start": 505.8,
+   "end": 507.04,
+   "line": "Comparison board fossil cast vs dilo: SAME SKULL."
+  },
+  {
+   "id": "c028",
+   "start": 507.04,
+   "end": 508.2,
+   "line": "Comparison board: NOTCHED UPPER JAW."
+  },
+  {
+   "id": "c029",
+   "start": 508.2,
+   "end": 509.74,
+   "line": "Comparison board: TWO CRESTS."
+  },
+  {
+   "id": "c030",
+   "start": 509.74,
+   "end": 511.36,
+   "line": "Green check: MATCH."
+  },
+  {
+   "id": "c031",
+   "start": 511.36,
+   "end": 512.98,
+   "line": "Answer card: WOULD YOU SURVIVE?"
+  },
+  {
+   "id": "c032",
+   "start": 512.98,
+   "end": 514.96,
+   "line": "YES \u00b7 only just."
+  },
+  {
+   "id": "c033",
+   "start": 514.96,
+   "end": 515.78,
+   "line": "Recap: the bull.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c034",
+   "start": 515.78,
+   "end": 516.52,
+   "line": "Recap: the thornbush."
+  },
+  {
+   "id": "c035",
+   "start": 516.52,
+   "end": 519.08,
+   "line": "Recap: the cottonwood tree."
+  },
+  {
+   "id": "c036",
+   "start": 519.08,
+   "end": 520.82,
+   "line": "Answer card: HOW LONG?"
+  },
+  {
+   "id": "c037",
+   "start": 520.82,
+   "end": 523.78,
+   "line": "Counter: 9 years \u00b7 3,000+ nights."
+  },
+  {
+   "id": "c038",
+   "start": 523.78,
+   "end": 525.66,
+   "line": "Night sky over the resting dilo, the nights counter still ticking.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c039",
+   "start": 525.66,
+   "end": 527.28,
+   "line": "Answer card: WHAT HAPPENS NEXT?"
+  },
+  {
+   "id": "c040",
+   "start": 527.28,
+   "end": 529.94,
+   "line": "The town at dusk with the fence and sign: a town protects you."
+  },
+  {
+   "id": "c041",
+   "start": 529.94,
+   "end": 531.8,
+   "line": "Dark close on the dilo: THE HONEST PART."
+  },
+  {
+   "id": "c042",
+   "start": 531.8,
+   "end": 534.27,
+   "line": "An egg in the sand: nobody can hatch you."
+  },
+  {
+   "id": "c043",
+   "start": 534.27,
+   "end": 537.88,
+   "line": "Over the fossil print: NO DNA LEFT."
+  },
+  {
+   "id": "c044",
+   "start": 537.88,
+   "end": 540.46,
+   "line": "The dilo at dusk, silhouetted."
+  },
+  {
+   "id": "c045",
+   "start": 540.46,
+   "end": 542.12,
+   "line": "Studio head: what colour were the crests?"
+  },
+  {
+   "id": "c046",
+   "start": 542.12,
+   "end": 543.74,
+   "line": "Crests cycle RED? BROWN?"
+  },
+  {
+   "id": "c047",
+   "start": 543.74,
+   "end": 545.0,
+   "line": "Crests STRIPED?"
+  },
+  {
+   "id": "c048",
+   "start": 545.0,
+   "end": 546.72,
+   "line": "Crests back to plain: NOBODY KNOWS ?"
+  },
+  {
+   "id": "c049",
+   "start": 546.72,
+   "end": 549.72,
+   "line": "Through a window at night: two crests pass by.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/owl.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c050",
+   "start": 549.72,
+   "end": 551.06,
+   "line": "Closer: the head turns to the window.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c051",
+   "start": 551.06,
+   "end": 553.96,
+   "line": "Viewer question card: FILM IT or CLOSE THE CURTAINS?"
+  },
+  {
+   "id": "c052",
+   "start": 553.96,
+   "end": 555.54,
+   "line": "Score pill FISHER vs HUNTER over the river."
+  },
+  {
+   "id": "c053",
+   "start": 555.54,
+   "end": 556.74,
+   "line": "Big score card FISHER 2 : 2 HUNTER."
+  },
+  {
+   "id": "c054",
+   "start": 556.74,
+   "end": 559.2,
+   "line": "The dilo walks the shore by day."
+  },
+  {
+   "id": "c055",
+   "start": 559.2,
+   "end": 560.66,
+   "line": "Fish in the lake: trout in the shallows by its feet.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c056",
+   "start": 560.66,
+   "end": 562.08,
+   "line": "Animals on the shore: a packrat on the bank."
+  },
+  {
+   "id": "c057",
+   "start": 562.08,
+   "end": 563.2,
+   "line": "Big card: DRAW."
+  },
+  {
+   "id": "c058",
+   "start": 563.2,
+   "end": 565.72,
+   "line": "Dawn on the Virgin River, wide.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c059",
+   "start": 565.72,
+   "end": 568.76,
+   "line": "Standing in the shallows, perfectly still.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c060",
+   "start": 568.76,
+   "end": 570.4,
+   "line": "A trout flicks past its feet."
+  },
+  {
+   "id": "c061",
+   "start": 570.4,
+   "end": 571.72,
+   "line": "Lunge (Bite) with a splash.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c062",
+   "start": 571.72,
+   "end": 574.12,
+   "line": "Head up with the trout: green check."
+  },
+  {
+   "id": "c063",
+   "start": 574.12,
+   "end": 576.2,
+   "line": "The museum: a girl at the rail. ST. GEORGE, UTAH \u00b7 TODAY."
+  },
+  {
+   "id": "c064",
+   "start": 576.2,
+   "end": 579.3,
+   "line": "Close: her hand in the fossil footprint."
+  },
+  {
+   "id": "c065",
+   "start": 579.3,
+   "end": 581.16,
+   "line": "A fresh wet print by the river at dawn.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c066",
+   "start": 581.16,
+   "end": 584.3,
+   "line": "Comment card: FISHER or HUNTER?"
+  },
+  {
+   "id": "c067",
+   "start": 584.3,
+   "end": 585.56,
+   "line": "Tell me in the comments: a comment being typed."
+  },
+  {
+   "id": "c068",
+   "start": 585.56,
+   "end": 587.66,
+   "line": "Poll card: NEXT."
+  },
+  {
+   "id": "c069",
+   "start": 587.66,
+   "end": 590.2,
+   "line": "Poll: ARGENTINOSAURUS vs MOSASAURUS \u00b7 vote in the poll."
+  },
+  {
+   "id": "c070",
+   "start": 590.2,
+   "end": 594.0,
+   "line": "Subscribe end card over the calm dawn river and the wet print."
+  }
+ ],
+ "sfx": []
+}

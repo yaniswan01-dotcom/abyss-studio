@@ -1,0 +1,20 @@
+{
+ "title": "What If a Spinosaurus Had 5 Animal Superpowers?",
+ "duration": 30,
+ "music": [],
+ "sfx": [],
+ "shots": [
+  {
+   "id": "look1",
+   "start": 0,
+   "end": 3,
+   "line": "look test"
+  },
+  {
+   "id": "look2",
+   "start": 3,
+   "end": 6,
+   "line": "look test close"
+  }
+ ]
+}

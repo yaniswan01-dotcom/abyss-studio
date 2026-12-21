@@ -2,3 +2,8 @@ bighorn: "BigHorn Animated Cel Shading 3D Model" by WildMesh_3D, CC Attribution,
 bull: "Bull" by stealth86, CC Attribution, https://sketchfab.com/3d-models/d0f2ff31252a4c9cb084b1ac3a2e4d8b
 tortoise: "Desert Tortoise" by Nyilonelycompany, CC Attribution, https://sketchfab.com/3d-models/03ef6aec70d14fb6a0b7850d1615dd32
 dilophosaurus: "Dilophosaurus" by mschanz, CC Attribution, https://sketchfab.com/3d-models/d09b3aa874db4e1cbf29a14797ca351f (rigged and animated by us)
+trout: "Rainbow Trout - Redband" by E.A.Cornell, CC Attribution, https://sketchfab.com/3d-models/442ab10476d0486e8eb689941bc4ad6e
+farmer: "Farmer" by LxNazarov, CC Attribution, https://sketchfab.com/3d-models/ae5182ccddfd47acb59400f739581743
+Rattlesnake — Old- Snake — hiton123 — https://sketchfab.com/3d-models/2a81186134c549ae8c1009d12fb3edef — CC BY 4.0
+Mouse — Rat — Artise1 — https://sketchfab.com/3d-models/5deb007a05a946d28ce6403616f9629b — CC BY 4.0
+gila_lowpoly: "Low-Poly Gila Monster" by AlicePandaArt, CC Attribution, https://sketchfab.com/3d-models/90ed46e9fcc7460e97e746bedc3ecb9a (fallback until a licensed photo is confirmed)

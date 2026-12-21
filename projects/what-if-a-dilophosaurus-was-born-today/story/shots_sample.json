@@ -1,0 +1,86 @@
+{
+ "title": "What If a Dilophosaurus Was Born Today?",
+ "duration": 594.0,
+ "music": [
+  {
+   "start": 0,
+   "end": 16.4,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 16.4,
+   "end": 27,
+   "mood": "tension",
+   "intensity": 0.35
+  }
+ ],
+ "shots": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "end": 4.9,
+   "line": "Night: a fresh three-toed print in wet mud by the river, wisps rising.",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "start": 4.9,
+   "end": 9.6,
+   "line": "Museum hall in St. George: Tessa (9) at the rail over the fossil prints."
+  },
+  {
+   "id": "s03",
+   "start": 9.6,
+   "end": 13.0,
+   "line": "Close on the fossil print: three long toes in red stone."
+  },
+  {
+   "id": "s04",
+   "start": 13.0,
+   "end": 16.4,
+   "line": "Data card: about 200 million years old."
+  },
+  {
+   "id": "s05",
+   "start": 16.4,
+   "end": 20.4,
+   "line": "Wide night river, red cliffs, a fresh print on the bank.",
+   "amb": {
+    "name": "wind",
+    "gain": -30
+   }
+  },
+  {
+   "id": "s06",
+   "start": 20.4,
+   "end": 23.9,
+   "line": "Low tracking along the fresh trail toward the reeds."
+  },
+  {
+   "id": "s07",
+   "start": 23.9,
+   "end": 27.0,
+   "line": "The hatchling Dilophosaurus in the reeds turns to camera. Name card.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/peep.wav",
+     "gain": -14
+    }
+   ]
+  }
+ ],
+ "sfx": []
+}

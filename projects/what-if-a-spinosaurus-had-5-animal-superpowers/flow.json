@@ -1,0 +1,64 @@
+{
+ "stage": "waiting_for_voice",
+ "title": {
+  "text": "What If a Spinosaurus Had 5 Animal Superpowers?",
+  "place": "Tapajos River, Brazil"
+ },
+ "setup": {
+  "resolution": "1080p",
+  "aspect": "16:9",
+  "duration": "~10 min",
+  "fps": 24,
+  "cta": "comment + vote + subscribe"
+ },
+ "voice": "user records in Google AI Studio (Charon)",
+ "look": "APPROVED: scenes/river.js dawn look (look.mp4). To improve: tree variety + near palms/vines, stronger swim, ripples and foam at the skin",
+ "hero": "Spinosaurus by FreddyFoxFreddy, CC BY, https://sketchfab.com/3d-models/4f2332ee93874d59a55fb60ed2873ec2 (static, needs rig)",
+ "facts": [
+  [
+   "Eel 860 V, E. voltai, collected Rio Tapajos",
+   "https://www.guinnessworldrecords.com/world-records/70715-most-electric-fish"
+  ],
+  [
+   "Boto water visibility <10 cm; echolocation",
+   "https://cob.silverchair.com/jeb/article-pdf/218/19/3091/1915636/jeb120501.pdf"
+  ],
+  [
+   "Arapaima scales resist piranha; grain-of-rice thick",
+   "https://today.ucsd.edu/story/piranha-proof-fish-scales-offer-inspiration-for-better-armor"
+  ],
+  [
+   "Dart frog poison comes from diet; lost on crickets and fruit flies",
+   "https://nationalzoo.si.edu/center-species-survival/news/after-insect-detox-can-once-poisonous-frogs-get-their-spice-back"
+  ],
+  [
+   "Pistol shrimp snap, bubble as hot as the sun's surface",
+   "https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/"
+  ],
+  [
+   "Spinosaurus 1912/1915/April 1944; ~14 m, 7.4 t",
+   "https://en.wikipedia.org/wiki/Spinosaurus"
+  ],
+  [
+   "2020 paddle tail",
+   "https://www.nationalgeographic.com/science/article/first-spinosaurus-tail-found-confirms-dinosaur-was-swimming"
+  ],
+  [
+   "Heron-like wader debate",
+   "https://www.nationalgeographic.com/science/article/did-the-river-monster-spinosaurus-hunt-like-a-stork"
+  ],
+  [
+   "Irritator name",
+   "https://en.wikipedia.org/wiki/Irritator"
+  ],
+  [
+   "River level 7.77 m flood vs 2.28 m dry, Santarem",
+   "https://periodicos.ufam.edu.br/index.php/revista-geonorte/article/download/2076/1953/6109"
+  ],
+  [
+   "Lake Tefe 2023: 209 dolphins, 41 C",
+   "https://news.mongabay.com/short-article/2025/12/the-amazons-lakes-are-heating-up-at-alarming-rate-research-finds/"
+  ]
+ ],
+ "script": "approved (draft 1)"
+}

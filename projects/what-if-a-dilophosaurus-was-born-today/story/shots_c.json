@@ -1,0 +1,638 @@
+{
+ "shots": [
+  {
+   "id": "c001",
+   "start": 441.4,
+   "end": 443.82,
+   "line": "Night street in St. George, porch lights on, next spring.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c002",
+   "start": 443.82,
+   "end": 445.64,
+   "line": "Doorbell camera REC 04:10 AM: the 7 m dilo walks along the sidewalk."
+  },
+  {
+   "id": "c003",
+   "start": 445.64,
+   "end": 448.14,
+   "line": "Doorbell cam close on the head: two crests, ONE NOTCH tagged.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c004",
+   "start": 448.14,
+   "end": 452.18,
+   "line": "Doorbell cam: the dilo sniffs the blue recycling bin.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/sniff.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.7,
+     "name": "input/sfx/sniff.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c005",
+   "start": 452.18,
+   "end": 454.78,
+   "line": "Phone feed: the clip, views counting up to 6,000,000.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c006",
+   "start": 454.78,
+   "end": 456.64,
+   "line": "Phone feed: comments 'FAKE'.",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c007",
+   "start": 456.64,
+   "end": 459.06,
+   "line": "Phone feed: \"Where's the frill?\" \"It's not even spitting.\"",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    },
+    {
+     "at": 0.7,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c008",
+   "start": 459.06,
+   "end": 461.48,
+   "line": "A news van rolls in and parks, its mast goes up."
+  },
+  {
+   "id": "c009",
+   "start": 461.48,
+   "end": 463.04,
+   "line": "Three more vans pull up, masts rising."
+  },
+  {
+   "id": "c010",
+   "start": 463.04,
+   "end": 464.9,
+   "line": "LIVE news shot of the dilo in the street, BREAKING banner."
+  },
+  {
+   "id": "c011",
+   "start": 464.9,
+   "end": 467.38,
+   "line": "Choice menu over the dilo by the river: CATCH IT / PROTECT IT."
+  },
+  {
+   "id": "c012",
+   "start": 467.38,
+   "end": 469.94,
+   "line": "Daytime St. George, town and cliffs.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c013",
+   "start": 469.94,
+   "end": 472.38,
+   "line": "2025: the fossil dig site, crews at work.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c014",
+   "start": 472.38,
+   "end": 474.46,
+   "line": "Low past the prints to the new house frames behind."
+  },
+  {
+   "id": "c015",
+   "start": 474.46,
+   "end": 476.94,
+   "line": "The excavator rolls up and stops short: STOP.",
+   "sfx": [
+    {
+     "at": 1.3,
+     "name": "input/sfx/pick_clink.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c016",
+   "start": 476.94,
+   "end": 479.94,
+   "line": "Data card: 1,000+ fossils saved from a building site, St. George 2025.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c017",
+   "start": 479.94,
+   "end": 482.76,
+   "line": "Council picks PROTECT IT, green check."
+  },
+  {
+   "id": "c018",
+   "start": 482.76,
+   "end": 485.58,
+   "line": "The river trail gets a fence and a sign.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c019",
+   "start": 485.58,
+   "end": 487.38,
+   "line": "Tessa (14) paints DINOSAUR CROSSING on the sign.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c020",
+   "start": 487.38,
+   "end": 489.48,
+   "line": "The scientists walk up the river trail."
+  },
+  {
+   "id": "c021",
+   "start": 489.48,
+   "end": 492.6,
+   "line": "A scientist holds up the old photo of the first Dilophosaurus."
+  },
+  {
+   "id": "c022",
+   "start": 492.6,
+   "end": 495.1,
+   "line": "Card: 1940 \u00b7 Jesse Williams \u00b7 near Tuba City, Arizona."
+  },
+  {
+   "id": "c023",
+   "start": 495.1,
+   "end": 498.0,
+   "line": "Aerial of northern Arizona desert, pin TUBA CITY."
+  },
+  {
+   "id": "c024",
+   "start": 498.0,
+   "end": 501.65,
+   "line": "Card: 1970 \u00b7 named Dilophosaurus."
+  },
+  {
+   "id": "c025",
+   "start": 501.65,
+   "end": 504.26,
+   "line": "Studio board: the dilo's head, 'TWO-CRESTED LIZARD'."
+  },
+  {
+   "id": "c026",
+   "start": 504.26,
+   "end": 505.8,
+   "line": "By the river: the scientist holds the photo up beside the dilo.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/shutter.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c027",
+   "start": 505.8,
+   "end": 507.04,
+   "line": "Comparison board fossil cast vs dilo: SAME SKULL."
+  },
+  {
+   "id": "c028",
+   "start": 507.04,
+   "end": 508.2,
+   "line": "Comparison board: NOTCHED UPPER JAW."
+  },
+  {
+   "id": "c029",
+   "start": 508.2,
+   "end": 509.74,
+   "line": "Comparison board: TWO CRESTS."
+  },
+  {
+   "id": "c030",
+   "start": 509.74,
+   "end": 511.36,
+   "line": "Green check: MATCH."
+  },
+  {
+   "id": "c031",
+   "start": 511.36,
+   "end": 512.98,
+   "line": "Answer card: WOULD YOU SURVIVE?"
+  },
+  {
+   "id": "c032",
+   "start": 512.98,
+   "end": 514.96,
+   "line": "YES \u00b7 only just."
+  },
+  {
+   "id": "c033",
+   "start": 514.96,
+   "end": 515.78,
+   "line": "Recap: the bull.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/cow_moo.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c034",
+   "start": 515.78,
+   "end": 516.52,
+   "line": "Recap: the thornbush."
+  },
+  {
+   "id": "c035",
+   "start": 516.52,
+   "end": 519.08,
+   "line": "Recap: the cottonwood tree."
+  },
+  {
+   "id": "c036",
+   "start": 519.08,
+   "end": 520.82,
+   "line": "Answer card: HOW LONG?"
+  },
+  {
+   "id": "c037",
+   "start": 520.82,
+   "end": 523.78,
+   "line": "Counter: 9 years \u00b7 3,000+ nights."
+  },
+  {
+   "id": "c038",
+   "start": 523.78,
+   "end": 525.66,
+   "line": "Night sky over the resting dilo, the nights counter still ticking.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c039",
+   "start": 525.66,
+   "end": 527.28,
+   "line": "Answer card: WHAT HAPPENS NEXT?"
+  },
+  {
+   "id": "c040",
+   "start": 527.28,
+   "end": 529.94,
+   "line": "The town at dusk with the fence and sign: a town protects you."
+  },
+  {
+   "id": "c041",
+   "start": 529.94,
+   "end": 531.8,
+   "line": "Dark close on the dilo: THE HONEST PART."
+  },
+  {
+   "id": "c042",
+   "start": 531.8,
+   "end": 534.27,
+   "line": "An egg in the sand: nobody can hatch you."
+  },
+  {
+   "id": "c043",
+   "start": 534.27,
+   "end": 537.88,
+   "line": "Over the fossil print: NO DNA LEFT."
+  },
+  {
+   "id": "c044",
+   "start": 537.88,
+   "end": 540.46,
+   "line": "The dilo at dusk, silhouetted."
+  },
+  {
+   "id": "c045",
+   "start": 540.46,
+   "end": 542.12,
+   "line": "Studio head: what colour were the crests?"
+  },
+  {
+   "id": "c046",
+   "start": 542.12,
+   "end": 543.74,
+   "line": "Crests cycle RED? BROWN?"
+  },
+  {
+   "id": "c047",
+   "start": 543.74,
+   "end": 545.0,
+   "line": "Crests STRIPED?"
+  },
+  {
+   "id": "c048",
+   "start": 545.0,
+   "end": 546.72,
+   "line": "Crests back to plain: NOBODY KNOWS ?"
+  },
+  {
+   "id": "c049",
+   "start": 546.72,
+   "end": 549.72,
+   "line": "Through a window at night: two crests pass by.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/owl.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c050",
+   "start": 549.72,
+   "end": 551.06,
+   "line": "Closer: the head turns to the window.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c051",
+   "start": 551.06,
+   "end": 553.96,
+   "line": "Viewer question card: FILM IT or CLOSE THE CURTAINS?"
+  },
+  {
+   "id": "c052",
+   "start": 553.96,
+   "end": 555.54,
+   "line": "Score pill FISHER vs HUNTER over the river."
+  },
+  {
+   "id": "c053",
+   "start": 555.54,
+   "end": 556.74,
+   "line": "Big score card FISHER 2 : 2 HUNTER."
+  },
+  {
+   "id": "c054",
+   "start": 556.74,
+   "end": 559.2,
+   "line": "The dilo walks the shore by day."
+  },
+  {
+   "id": "c055",
+   "start": 559.2,
+   "end": 560.66,
+   "line": "Fish in the lake: trout in the shallows by its feet.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c056",
+   "start": 560.66,
+   "end": 562.08,
+   "line": "Animals on the shore: a packrat on the bank."
+  },
+  {
+   "id": "c057",
+   "start": 562.08,
+   "end": 563.2,
+   "line": "Big card: DRAW."
+  },
+  {
+   "id": "c058",
+   "start": 563.2,
+   "end": 565.72,
+   "line": "Dawn on the Virgin River, wide.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "c059",
+   "start": 565.72,
+   "end": 568.76,
+   "line": "Standing in the shallows, perfectly still.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "c060",
+   "start": 568.76,
+   "end": 570.4,
+   "line": "A trout flicks past its feet."
+  },
+  {
+   "id": "c061",
+   "start": 570.4,
+   "end": 571.72,
+   "line": "Lunge (Bite) with a splash.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c062",
+   "start": 571.72,
+   "end": 574.12,
+   "line": "Head up with the trout: green check."
+  },
+  {
+   "id": "c063",
+   "start": 574.12,
+   "end": 576.2,
+   "line": "The museum: a girl at the rail. ST. GEORGE, UTAH \u00b7 TODAY."
+  },
+  {
+   "id": "c064",
+   "start": 576.2,
+   "end": 579.3,
+   "line": "Close: her hand in the fossil footprint."
+  },
+  {
+   "id": "c065",
+   "start": 579.3,
+   "end": 581.16,
+   "line": "A fresh wet print by the river at dawn.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "c066",
+   "start": 581.16,
+   "end": 584.3,
+   "line": "Comment card: FISHER or HUNTER?"
+  },
+  {
+   "id": "c067",
+   "start": 584.3,
+   "end": 585.56,
+   "line": "Tell me in the comments: a comment being typed."
+  },
+  {
+   "id": "c068",
+   "start": 585.56,
+   "end": 587.66,
+   "line": "Poll card: NEXT."
+  },
+  {
+   "id": "c069",
+   "start": 587.66,
+   "end": 590.2,
+   "line": "Poll: ARGENTINOSAURUS vs MOSASAURUS \u00b7 vote in the poll."
+  },
+  {
+   "id": "c070",
+   "start": 590.2,
+   "end": 594.0,
+   "line": "Subscribe end card over the calm dawn river and the wet print."
+  }
+ ],
+ "music": [
+  {
+   "start": 441.4,
+   "end": 467.38,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 467.38,
+   "end": 487.38,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 487.38,
+   "end": 511.36,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 511.36,
+   "end": 529.94,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 529.94,
+   "end": 553.96,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 553.96,
+   "end": 563.2,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 563.2,
+   "end": 581.16,
+   "mood": "wonder",
+   "intensity": 0.5
+  },
+  {
+   "start": 581.16,
+   "end": 594.0,
+   "mood": "calm",
+   "intensity": 0.4
+  }
+ ]
+}

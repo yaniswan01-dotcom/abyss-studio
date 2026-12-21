@@ -1,0 +1,953 @@
+{
+ "shots": [
+  {
+   "id": "b001",
+   "start": 243.56,
+   "end": 244.64,
+   "line": "Studio board: the adult dilo breathing on cream. 'So are you weak?'",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b002",
+   "start": 244.64,
+   "end": 246.82,
+   "line": "Studio: a scientist with a clipboard beside the dilo."
+  },
+  {
+   "id": "b003",
+   "start": 246.82,
+   "end": 249.2,
+   "line": "Close on the jaws, tag JAWS: FLIMSY?"
+  },
+  {
+   "id": "b004",
+   "start": 249.2,
+   "end": 250.86,
+   "line": "Close on the crests, tag CRESTS: FRAGILE?"
+  },
+  {
+   "id": "b005",
+   "start": 250.86,
+   "end": 253.2,
+   "line": "Dark data card: 2020 \u00b7 A TEAM IN TEXAS, source Marsh & Rowe 2020.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b006",
+   "start": 253.2,
+   "end": 255.74,
+   "line": "Bone-white skeleton on a plinth, two scientists look again."
+  },
+  {
+   "id": "b007",
+   "start": 255.74,
+   "end": 258.0,
+   "line": "Studio close on the crest, tag REINFORCED."
+  },
+  {
+   "id": "b008",
+   "start": 258.0,
+   "end": 260.84,
+   "line": "Cutaway inside the crest: honeycomb of air pockets, tag AIR POCKETS."
+  },
+  {
+   "id": "b009",
+   "start": 260.84,
+   "end": 263.72,
+   "line": "Dilo bites on the studio board, tag A REAL BITE.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/tail_snap.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b010",
+   "start": 263.72,
+   "end": 265.16,
+   "line": "Score card FISHER 0 : 1 HUNTER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b011",
+   "start": 265.16,
+   "end": 266.92,
+   "line": "Museum hall, St. George Dinosaur Discovery Site."
+  },
+  {
+   "id": "b012",
+   "start": 266.92,
+   "end": 268.98,
+   "line": "Close on the swim-track scratch slab, tag SWIM TRACKS.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/brush.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b013",
+   "start": 268.98,
+   "end": 272.42,
+   "line": "Ancient lake: a dilo paddles, toes scratching the shallow bottom.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b014",
+   "start": 272.42,
+   "end": 274.48,
+   "line": "Aerial of the ancient lake, tag LAKE DIXIE.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b015",
+   "start": 274.48,
+   "end": 277.1,
+   "line": "Slab covered in fish fossils, THOUSANDS."
+  },
+  {
+   "id": "b016",
+   "start": 277.1,
+   "end": 280.38,
+   "line": "Big ancient fish glides in the lake, card UP TO ~4 FT.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b017",
+   "start": 280.38,
+   "end": 281.48,
+   "line": "Score card FISHER 1 : 1 HUNTER, dilo in the shallows.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b018",
+   "start": 281.48,
+   "end": 282.68,
+   "line": "Dilo in the shallows, small score pill 1:1.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b019",
+   "start": 282.68,
+   "end": 285.5,
+   "line": "Size stage: AGE 3 dilo beside the minivan, half a minivan long."
+  },
+  {
+   "id": "b020",
+   "start": 285.5,
+   "end": 286.96,
+   "line": "Dusk: the dilo climbs onto the ledge.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b021",
+   "start": 286.96,
+   "end": 288.44,
+   "line": "Old Crook waiting on the ledge.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b022",
+   "start": 288.44,
+   "end": 289.46,
+   "line": "Old Crook stamps, dust.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/hooves.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b023",
+   "start": 289.46,
+   "end": 290.5,
+   "line": "The dilo hisses, jaws open.",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b024",
+   "start": 290.5,
+   "end": 291.7,
+   "line": "Wide two-shot on the ledge, nobody moves, timer starts."
+  },
+  {
+   "id": "b025",
+   "start": 291.7,
+   "end": 292.74,
+   "line": "Timer runs to 1:00."
+  },
+  {
+   "id": "b026",
+   "start": 292.74,
+   "end": 294.62,
+   "line": "Old Crook turns.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/hooves.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b027",
+   "start": 294.62,
+   "end": 296.62,
+   "line": "Old Crook walks off slowly."
+  },
+  {
+   "id": "b028",
+   "start": 296.62,
+   "end": 297.88,
+   "line": "Dilo watches, orange stamp DRAW."
+  },
+  {
+   "id": "b029",
+   "start": 297.88,
+   "end": 299.26,
+   "line": "Ram strolls off, orange stamp WIN."
+  },
+  {
+   "id": "b030",
+   "start": 299.26,
+   "end": 300.8,
+   "line": "Museum building on an autumn day.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b031",
+   "start": 300.8,
+   "end": 302.88,
+   "line": "Inside the hall: Tessa's class at the rail."
+  },
+  {
+   "id": "b032",
+   "start": 302.88,
+   "end": 305.7,
+   "line": "Year 2000: a small loader moving dirt on a lot."
+  },
+  {
+   "id": "b033",
+   "start": 305.7,
+   "end": 307.94,
+   "line": "Closer: the loader driver, name tag SHELDON JOHNSON."
+  },
+  {
+   "id": "b034",
+   "start": 307.94,
+   "end": 309.68,
+   "line": "A slab of rock flips over.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b035",
+   "start": 309.68,
+   "end": 312.06,
+   "line": "The underside is covered in footprints."
+  },
+  {
+   "id": "b036",
+   "start": 312.06,
+   "end": 315.12,
+   "line": "The museum rises over the slab."
+  },
+  {
+   "id": "b037",
+   "start": 315.12,
+   "end": 317.58,
+   "line": "Hall: the rare trackway, tag EXTREMELY RARE."
+  },
+  {
+   "id": "b038",
+   "start": 317.58,
+   "end": 320.9,
+   "line": "Data card: about 198 million years ago."
+  },
+  {
+   "id": "b039",
+   "start": 320.9,
+   "end": 322.12,
+   "line": "Ancient lakeshore: a big meat-eater walks to the edge."
+  },
+  {
+   "id": "b040",
+   "start": 322.12,
+   "end": 323.78,
+   "line": "It sits down."
+  },
+  {
+   "id": "b041",
+   "start": 323.78,
+   "end": 325.2,
+   "line": "The sitting trace: tag HIPS."
+  },
+  {
+   "id": "b042",
+   "start": 325.2,
+   "end": 327.62,
+   "line": "The sitting trace: tag HANDS."
+  },
+  {
+   "id": "b043",
+   "start": 327.62,
+   "end": 329.94,
+   "line": "Wide on the trace, WHO MADE IT?"
+  },
+  {
+   "id": "b044",
+   "start": 329.94,
+   "end": 332.76,
+   "line": "Night by the river: the dilo in profile.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b045",
+   "start": 332.76,
+   "end": 335.78,
+   "line": "Tessa (9) watches the dilo settle by the river.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -26
+    }
+   ]
+  },
+  {
+   "id": "b046",
+   "start": 335.78,
+   "end": 336.86,
+   "line": "Hips first."
+  },
+  {
+   "id": "b047",
+   "start": 336.86,
+   "end": 338.26,
+   "line": "Then hands."
+  },
+  {
+   "id": "b048",
+   "start": 338.26,
+   "end": 339.98,
+   "line": "Match cut to the fossil trace, green stamp EXACTLY THE SAME."
+  },
+  {
+   "id": "b049",
+   "start": 339.98,
+   "end": 342.78,
+   "line": "Size stage: AGE 5, as long as the minivan."
+  },
+  {
+   "id": "b050",
+   "start": 342.78,
+   "end": 344.94,
+   "line": "Studio: the dilo against four Old Crooks, about four big rams."
+  },
+  {
+   "id": "b051",
+   "start": 344.94,
+   "end": 347.66,
+   "line": "The town at dusk, a neighbour looks."
+  },
+  {
+   "id": "b052",
+   "start": 347.66,
+   "end": 348.96,
+   "line": "Big prints in a dry wash."
+  },
+  {
+   "id": "b053",
+   "start": 348.96,
+   "end": 350.28,
+   "line": "Fish heads on the riverbank.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -28
+    }
+   ]
+  },
+  {
+   "id": "b054",
+   "start": 350.28,
+   "end": 351.92,
+   "line": "A backyard pool, float missing."
+  },
+  {
+   "id": "b055",
+   "start": 351.92,
+   "end": 353.42,
+   "line": "Tessa at fourteen walks with a fish."
+  },
+  {
+   "id": "b056",
+   "start": 353.42,
+   "end": 355.54,
+   "line": "She leaves fish behind the old orchard."
+  },
+  {
+   "id": "b057",
+   "start": 355.54,
+   "end": 357.32,
+   "line": "The dilo snaps at the river and misses.",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b058",
+   "start": 357.32,
+   "end": 359.14,
+   "line": "The dilo eats her fish by the orchard.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/tail_snap.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b059",
+   "start": 359.14,
+   "end": 362.18,
+   "line": "Score card FISHER 2 : 1 HUNTER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b060",
+   "start": 362.18,
+   "end": 364.6,
+   "line": "Dusk road: the dilo crosses, grandpa by his pickup."
+  },
+  {
+   "id": "b061",
+   "start": 364.6,
+   "end": 366.44,
+   "line": "Grandpa takes off his cap."
+  },
+  {
+   "id": "b062",
+   "start": 366.44,
+   "end": 368.62,
+   "line": "Orange stamp BIG EMU."
+  },
+  {
+   "id": "b063",
+   "start": 368.62,
+   "end": 370.94,
+   "line": "Winter rain on the river."
+  },
+  {
+   "id": "b064",
+   "start": 370.94,
+   "end": 373.0,
+   "line": "Warm rain on deep mountain snow."
+  },
+  {
+   "id": "b065",
+   "start": 373.0,
+   "end": 374.6,
+   "line": "The snow melts."
+  },
+  {
+   "id": "b066",
+   "start": 374.6,
+   "end": 377.08,
+   "line": "The river rises brown and fast.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b067",
+   "start": 377.08,
+   "end": 378.52,
+   "line": "Wide on the flooded valley."
+  },
+  {
+   "id": "b068",
+   "start": 378.52,
+   "end": 381.38,
+   "line": "BREAKING frame: Santa Clara River flood."
+  },
+  {
+   "id": "b069",
+   "start": 381.38,
+   "end": 384.34,
+   "line": "Data card: January 2005, Santa Clara River flood."
+  },
+  {
+   "id": "b070",
+   "start": 384.34,
+   "end": 386.32,
+   "line": "Count-up: about 30 homes lost."
+  },
+  {
+   "id": "b071",
+   "start": 386.32,
+   "end": 389.6,
+   "line": "The dilo on the bank in the rain, low angle.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b072",
+   "start": 389.6,
+   "end": 392.16,
+   "line": "The dilo runs from the rising water.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch1_steps.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b073",
+   "start": 392.16,
+   "end": 393.8,
+   "line": "The bank collapses.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/fence_crash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b074",
+   "start": 393.8,
+   "end": 395.34,
+   "line": "The current rolls the dilo over.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b075",
+   "start": 395.34,
+   "end": 397.22,
+   "line": "A cottonwood trunk swings past.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b076",
+   "start": 397.22,
+   "end": 399.46,
+   "line": "Claws hook into the trunk.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b077",
+   "start": 399.46,
+   "end": 401.16,
+   "line": "Everything pulls: shaking, debris.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b078",
+   "start": 401.16,
+   "end": 402.58,
+   "line": "The dilo holds on."
+  },
+  {
+   "id": "b079",
+   "start": 402.58,
+   "end": 404.54,
+   "line": "Flashback: the hatchling holding on, the first night."
+  },
+  {
+   "id": "b080",
+   "start": 404.54,
+   "end": 407.66,
+   "line": "Morning: the dilo crawls out a mile downstream.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b081",
+   "start": 407.66,
+   "end": 409.56,
+   "line": "The town safe on high ground."
+  },
+  {
+   "id": "b082",
+   "start": 409.56,
+   "end": 410.78,
+   "line": "Green stamp EVERYBODY'S SAFE."
+  },
+  {
+   "id": "b083",
+   "start": 410.78,
+   "end": 413.06,
+   "line": "The dilo shakes off, the only swimmer.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b084",
+   "start": 413.06,
+   "end": 415.48,
+   "line": "Size stage: AGE 8, fully grown."
+  },
+  {
+   "id": "b085",
+   "start": 415.48,
+   "end": 418.86,
+   "line": "Data card: SEVEN METRES \u00b7 ~400 KG."
+  },
+  {
+   "id": "b086",
+   "start": 418.86,
+   "end": 421.1,
+   "line": "Wider: a minivan and a half."
+  },
+  {
+   "id": "b087",
+   "start": 421.1,
+   "end": 423.4,
+   "line": "Dusk ledge: Old Crook again.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b088",
+   "start": 423.4,
+   "end": 425.4,
+   "line": "Close: Old Crook, older and slower."
+  },
+  {
+   "id": "b089",
+   "start": 425.4,
+   "end": 426.4,
+   "line": "He charges.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b090",
+   "start": 426.4,
+   "end": 427.38,
+   "line": "The charge, head-on.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/hooves.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b091",
+   "start": 427.38,
+   "end": 429.36,
+   "line": "Memory: age three on the edge."
+  },
+  {
+   "id": "b092",
+   "start": 429.36,
+   "end": 431.54,
+   "line": "This time the dilo steps aside."
+  },
+  {
+   "id": "b093",
+   "start": 431.54,
+   "end": 433.02,
+   "line": "Old Crook skids past, dust.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b094",
+   "start": 433.02,
+   "end": 434.2,
+   "line": "The dilo pins him.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b095",
+   "start": 434.2,
+   "end": 435.58,
+   "line": "Close on the three-fingered hands."
+  },
+  {
+   "id": "b096",
+   "start": 435.58,
+   "end": 437.46,
+   "line": "One bite would end it: jaws over the ram.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b097",
+   "start": 437.46,
+   "end": 439.02,
+   "line": "The dilo lets go; the ram trots off.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/hooves.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b098",
+   "start": 439.02,
+   "end": 441.4,
+   "line": "Score card HUNTER 2 : 2 FISHER.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  }
+ ],
+ "music": [
+  {
+   "start": 243.56,
+   "end": 265.16,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 265.16,
+   "end": 282.68,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 282.68,
+   "end": 299.26,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 299.26,
+   "end": 332.76,
+   "mood": "wonder",
+   "intensity": 0.35
+  },
+  {
+   "start": 332.76,
+   "end": 339.98,
+   "mood": "calm",
+   "intensity": 0.3
+  },
+  {
+   "start": 339.98,
+   "end": 368.62,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 368.62,
+   "end": 389.6,
+   "mood": "dark",
+   "intensity": 0.5
+  },
+  {
+   "start": 389.6,
+   "end": 404.54,
+   "mood": "action",
+   "intensity": 0.75
+  },
+  {
+   "start": 404.54,
+   "end": 413.06,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 413.06,
+   "end": 421.1,
+   "mood": "epic",
+   "intensity": 0.5
+  },
+  {
+   "start": 421.1,
+   "end": 437.46,
+   "mood": "tension",
+   "intensity": 0.6
+  },
+  {
+   "start": 437.46,
+   "end": 441.4,
+   "mood": "triumph",
+   "intensity": 0.5
+  }
+ ]
+}
