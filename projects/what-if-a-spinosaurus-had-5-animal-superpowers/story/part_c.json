@@ -1,0 +1,649 @@
+{
+ "music": [
+  {
+   "start": 500.8,
+   "end": 524.75,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "start": 524.75,
+   "end": 538.2,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "start": 538.2,
+   "end": 559.45,
+   "mood": "epic",
+   "intensity": 0.55
+  },
+  {
+   "start": 559.45,
+   "end": 582.75,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "start": 582.75,
+   "end": 598.05,
+   "mood": "hopeful",
+   "intensity": 0.6
+  },
+  {
+   "start": 598.05,
+   "end": 607.4,
+   "mood": "triumph",
+   "intensity": 0.6
+  }
+ ],
+ "shots": [
+  {
+   "id": "c01",
+   "start": 500.8,
+   "end": 502.05,
+   "line": "LaJuana filmed it.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "start": 502.05,
+   "end": 503.35,
+   "line": "She's 19 now.",
+   "sfx": []
+  },
+  {
+   "id": "c03",
+   "start": 503.35,
+   "end": 506.25,
+   "line": "She's kept your secret for nine years.",
+   "sfx": []
+  },
+  {
+   "id": "c04",
+   "start": 506.25,
+   "end": 508.2,
+   "line": "But if people don't see this, will anyone",
+   "sfx": []
+  },
+  {
+   "id": "c05",
+   "start": 508.2,
+   "end": 509.85,
+   "line": "protect this river?",
+   "sfx": []
+  },
+  {
+   "id": "c06",
+   "start": 509.85,
+   "end": 511.35,
+   "line": "She presses post.",
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "input/sfx/notif.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "start": 511.35,
+   "end": 514.35,
+   "line": "By morning, 40 million people have watched it.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.6,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "start": 514.35,
+   "end": 515.85,
+   "line": "Half of them say it's fake.",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.45,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.85,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "start": 515.85,
+   "end": 517.95,
+   "line": "Nice costume, says one.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "start": 517.95,
+   "end": 519.95,
+   "line": "Her uncle watches it four times.",
+   "sfx": []
+  },
+  {
+   "id": "c11",
+   "start": 519.95,
+   "end": 521.65,
+   "line": "He puts down the phone.",
+   "sfx": []
+  },
+  {
+   "id": "c12",
+   "start": 521.65,
+   "end": 524.75,
+   "line": "That stick, he says, got big.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "start": 524.75,
+   "end": 526.0,
+   "line": "Then the boats come.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "start": 526.0,
+   "end": 526.88,
+   "line": "Cameras,",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/shutter.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.45,
+     "name": "input/sfx/shutter.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "start": 526.88,
+   "end": 527.74,
+   "line": "scientists,",
+   "sfx": []
+  },
+  {
+   "id": "c16",
+   "start": 527.74,
+   "end": 528.72,
+   "line": "soldiers,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "start": 528.72,
+   "end": 530.02,
+   "line": "some want to catch you.",
+   "sfx": []
+  },
+  {
+   "id": "c18",
+   "start": 530.02,
+   "end": 531.75,
+   "line": "Some want to cage you.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "start": 531.75,
+   "end": 533.88,
+   "line": "The village parks its canoes across the",
+   "sfx": []
+  },
+  {
+   "id": "c20",
+   "start": 533.88,
+   "end": 535.62,
+   "line": "river, side by side,",
+   "sfx": []
+  },
+  {
+   "id": "c21",
+   "start": 535.62,
+   "end": 538.2,
+   "line": "and nobody gets through.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "start": 538.2,
+   "end": 540.15,
+   "line": "So, would you survive?",
+   "sfx": []
+  },
+  {
+   "id": "c23",
+   "start": 540.15,
+   "end": 541.05,
+   "line": "Yes,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "start": 541.05,
+   "end": 542.15,
+   "line": "but look at how close",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "start": 542.15,
+   "end": 543.15,
+   "line": "it was.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "start": 543.15,
+   "end": 544.75,
+   "line": "How long would you last?",
+   "sfx": []
+  },
+  {
+   "id": "c27",
+   "start": 544.75,
+   "end": 546.8,
+   "line": "10 years and still growing.",
+   "sfx": []
+  },
+  {
+   "id": "c28",
+   "start": 546.8,
+   "end": 550.6,
+   "line": "You're about 14 meters now. Two canoes and a bit more.",
+   "sfx": []
+  },
+  {
+   "id": "c29",
+   "start": 550.6,
+   "end": 552.25,
+   "line": "And which power failed?",
+   "sfx": []
+  },
+  {
+   "id": "c30",
+   "start": 552.25,
+   "end": 555.12,
+   "line": "The poison. If you guessed it, well done.",
+   "sfx": []
+  },
+  {
+   "id": "c31",
+   "start": 555.12,
+   "end": 557.5,
+   "line": "It failed because it was never really yours.",
+   "sfx": []
+  },
+  {
+   "id": "c32",
+   "start": 557.5,
+   "end": 559.45,
+   "line": "You had to eat the right food to keep it.",
+   "sfx": []
+  },
+  {
+   "id": "c33",
+   "start": 559.45,
+   "end": 561.42,
+   "line": "Now, the honest part.",
+   "sfx": []
+  },
+  {
+   "id": "c34",
+   "start": 561.42,
+   "end": 562.96,
+   "line": "Nobody can build you.",
+   "sfx": []
+  },
+  {
+   "id": "c35",
+   "start": 562.96,
+   "end": 565.38,
+   "line": "There's no dinosaur DNA left to start from,",
+   "sfx": []
+  },
+  {
+   "id": "c36",
+   "start": 565.38,
+   "end": 566.92,
+   "line": "and we don't know what color you were or",
+   "sfx": []
+  },
+  {
+   "id": "c37",
+   "start": 566.92,
+   "end": 568.7,
+   "line": "even how well you could swim.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c38",
+   "start": 568.7,
+   "end": 570.08,
+   "line": "But the eel is real.",
+   "sfx": []
+  },
+  {
+   "id": "c39",
+   "start": 570.08,
+   "end": 571.28,
+   "line": "So was the dolphin.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c40",
+   "start": 571.28,
+   "end": 572.42,
+   "line": "The fish with armor,",
+   "sfx": []
+  },
+  {
+   "id": "c41",
+   "start": 572.42,
+   "end": 573.05,
+   "line": "the frog, and",
+   "sfx": []
+  },
+  {
+   "id": "c42",
+   "start": 573.05,
+   "end": 574.72,
+   "line": "the shrimp are real too.",
+   "sfx": [
+    {
+     "at": 0.72,
+     "name": "input/sfx/swat.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c43",
+   "start": 574.72,
+   "end": 578.1,
+   "line": "Every one of your powers is alive right now.",
+   "sfx": []
+  },
+  {
+   "id": "c44",
+   "start": 578.1,
+   "end": 579.45,
+   "line": "Four of them live in the Amazon,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c45",
+   "start": 579.45,
+   "end": 582.75,
+   "line": "and some of those dolphins are running out of river.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c46",
+   "start": 582.75,
+   "end": 585.05,
+   "line": "Sunrise. The water is flat.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c47",
+   "start": 585.05,
+   "end": 586.55,
+   "line": "The mist is low.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c48",
+   "start": 586.55,
+   "end": 589.95,
+   "line": "On the Tapajos River in Brazil, a canoe stops moving.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c49",
+   "start": 589.95,
+   "end": 592.55,
+   "line": "A young woman leans over the side to look.",
+   "sfx": []
+  },
+  {
+   "id": "c50",
+   "start": 592.55,
+   "end": 595.25,
+   "line": "Something orange is rising beside her.",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/splash.wav",
+     "gain": -14
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c51",
+   "start": 595.25,
+   "end": 596.6,
+   "line": "She isn't afraid.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c52",
+   "start": 596.6,
+   "end": 598.05,
+   "line": "She's smiling.",
+   "sfx": []
+  },
+  {
+   "id": "c53",
+   "start": 598.05,
+   "end": 599.35,
+   "line": "Which power would you choose?",
+   "sfx": []
+  },
+  {
+   "id": "c54",
+   "start": 599.35,
+   "end": 600.85,
+   "line": "Tell me in the comments.",
+   "sfx": []
+  },
+  {
+   "id": "c55",
+   "start": 600.85,
+   "end": 602.05,
+   "line": "Next one's your call.",
+   "sfx": []
+  },
+  {
+   "id": "c56",
+   "start": 602.05,
+   "end": 602.9,
+   "line": "Mosasaurus or",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c57",
+   "start": 602.9,
+   "end": 604.35,
+   "line": "Quetzalcoatlus?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c58",
+   "start": 604.35,
+   "end": 607.4,
+   "line": "Vote in the poll and subscribe so you're here when the next one hatches.",
+   "sfx": []
+  }
+ ]
+}

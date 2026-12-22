@@ -1,0 +1,382 @@
+{
+ "title": "What If a Spinosaurus Had 5 Animal Superpowers?",
+ "duration": 607.4,
+ "music": [
+  {
+   "start": 0,
+   "end": 17.9,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 17.9,
+   "end": 28.5,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.5,
+   "end": 40.3,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 40.3,
+   "end": 57.8,
+   "mood": "epic",
+   "intensity": 0.45
+  },
+  {
+   "start": 57.8,
+   "end": 62.1,
+   "mood": "mystery",
+   "intensity": 0.3
+  }
+ ],
+ "sfx": [],
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 2.74,
+   "line": "Dawn: Luana paddles out of the mist; the canoe stops dead on \"stopped\".",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.55,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 2.74,
+   "end": 4.75,
+   "line": "From above: one canoe, alone in the middle of a huge dark river."
+  },
+  {
+   "id": "s3",
+   "start": 4.75,
+   "end": 6.98,
+   "line": "Water level: Luana looks over the side. Nothing there.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 6.98,
+   "end": 8.7,
+   "line": "Straight down: a shape twice as long as the canoe lies underneath it.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "start": 8.7,
+   "end": 11.3,
+   "line": "River wide; place tag.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "start": 11.3,
+   "end": 13.95,
+   "line": "Luana leaning, close.",
+   "sfx": []
+  },
+  {
+   "id": "p03",
+   "start": 13.95,
+   "end": 17.95,
+   "line": "Mirror water, mist.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "start": 17.95,
+   "end": 21.35,
+   "line": "Birds burst from the trees.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "start": 21.35,
+   "end": 24.0,
+   "line": "The sail rises behind her.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/river.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/gasp.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "start": 24.0,
+   "end": 26.5,
+   "line": "Along the sail to the head: it is you.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "start": 26.5,
+   "end": 28.5,
+   "line": "SPINOSAURUS name card.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "start": 28.5,
+   "end": 31.45,
+   "line": "90,000,000+ years.",
+   "sfx": []
+  },
+  {
+   "id": "p09",
+   "start": 31.45,
+   "end": 34.1,
+   "line": "A hatchling on the sand.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "start": 34.1,
+   "end": 35.4,
+   "line": "Would it survive? Red eyes.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "start": 35.4,
+   "end": 36.8,
+   "line": "How long would it last? Day counter.",
+   "sfx": []
+  },
+  {
+   "id": "p12",
+   "start": 36.8,
+   "end": 40.3,
+   "line": "Not ordinary: sparks under water.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "start": 40.3,
+   "end": 44.75,
+   "line": "Five powers board.",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.43999999999999995,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.53,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.62,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.71,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "start": 44.75,
+   "end": 45.6,
+   "line": "Eel.",
+   "sfx": []
+  },
+  {
+   "id": "p15",
+   "start": 45.6,
+   "end": 46.55,
+   "line": "Dolphin.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "start": 46.55,
+   "end": 47.3,
+   "line": "Arapaima.",
+   "sfx": []
+  },
+  {
+   "id": "p17",
+   "start": 47.3,
+   "end": 48.1,
+   "line": "Dart frog.",
+   "sfx": []
+  },
+  {
+   "id": "p18",
+   "start": 48.1,
+   "end": 49.6,
+   "line": "Pistol shrimp.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "start": 49.6,
+   "end": 55.0,
+   "line": "4 save you, 1 fails.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.75,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "start": 55.0,
+   "end": 57.8,
+   "line": "Make your guess.",
+   "sfx": []
+  },
+  {
+   "id": "p21",
+   "start": 57.8,
+   "end": 59.95,
+   "line": "Rewind ten years.",
+   "sfx": []
+  },
+  {
+   "id": "p22",
+   "start": 59.95,
+   "end": 62.1,
+   "line": "Night beach: the hatchling, tiny.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -20
+    }
+   ]
+  }
+ ]
+}

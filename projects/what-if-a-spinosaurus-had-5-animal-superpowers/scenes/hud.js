@@ -1,0 +1,20 @@
+// on-screen graphics: the five-power board and small cards
+import { E, ease, prog, clamp, text } from '/engine/core.js';
+export const POW = [['LIGHTNING', '#ffe26a'], ['SONAR', '#7fd6ff'], ['ARMOR', '#c9d2dc'], ['POISON', '#8dff8a'], ['SHOCKWAVE', '#ff9a5a']];
+export function icon(g, i, x, y, s, color) {
+  g.save(); g.translate(x, y); g.scale(s, s); g.fillStyle = g.strokeStyle = color; g.lineWidth = 7; g.lineCap = g.lineJoin = 'round'; g.beginPath();
+  if (i === 0) { g.moveTo(8, -50); g.lineTo(-26, 8); g.lineTo(-2, 8); g.lineTo(-10, 50); g.lineTo(28, -12); g.lineTo(4, -12); g.closePath(); g.fill(); }
+  else if (i === 1) { g.arc(-32, 0, 7, 0, 7); g.fill(); for (const r of [26, 46, 66]) { g.beginPath(); g.arc(-32, 0, r, -0.75, 0.75); g.stroke(); } }
+  else if (i === 2) { for (const [a, b] of [[-22, -20], [22, -20], [0, 14]]) { g.beginPath(); g.moveTo(a - 24, b - 12); g.quadraticCurveTo(a, b - 26, a + 24, b - 12); g.quadraticCurveTo(a + 22, b + 20, a, b + 30); g.quadraticCurveTo(a - 22, b + 20, a - 24, b - 12); g.stroke(); } }
+  else if (i === 3) { g.moveTo(0, -48); g.bezierCurveTo(14, -18, 34, 0, 34, 20); g.arc(0, 20, 34, 0, Math.PI); g.bezierCurveTo(-34, 0, -14, -18, 0, -48); g.fill(); g.fillStyle = '#0c1410'; for (const e of [-12, 12]) { g.beginPath(); g.arc(e, 14, 8, 0, 7); g.fill(); } g.fillRect(-12, 32, 24, 5); }
+  else { g.arc(0, 0, 13, 0, 7); g.fill(); for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6, r = k % 2 ? 40 : 52; g.beginPath(); g.moveTo(Math.cos(a) * 24, Math.sin(a) * 24); g.lineTo(Math.cos(a) * r, Math.sin(a) * r); g.stroke(); } }
+  g.restore();
+}
+// five tiles in a row. state(i) -> { on: 0..1 lit, mark: 'ok' | 'q' | 'x' | null, mk: 0..1 }
+export function board(g, t, state, { at = 0, y = E.H * 0.5, s = 1 } = {}) {
+  const w = 250 * s, gap = 34 * s, x0 = E.W / 2 - (w * 5 + gap * 4) / 2; POW.forEach(([n, c], i) => { const k = ease.outBack(prog(t, at + i * 0.09, at + i * 0.09 + 0.4)); if (k <= 0) return; const q = state(i), x = x0 + i * (w + gap) + w / 2, on = q.on ?? 1;
+    g.save(); g.translate(x, y + Math.sin(t * 1.6 + i) * 5); g.scale(k, k); g.globalAlpha = 0.35 + 0.65 * on; g.fillStyle = 'rgba(10,12,14,.82)'; g.strokeStyle = q.mark === 'x' ? '#ff4a3a' : c; g.lineWidth = 4; g.beginPath(); g.roundRect(-w / 2, -w * 0.62, w, w * 1.24, 22); g.fill(); g.stroke(); g.shadowColor = c; g.shadowBlur = 26 * on; icon(g, i, 0, -22 * s, 1.18 * s, c); g.shadowBlur = 0; text(g, n, 0, w * 0.47, { size: 31 * s, weight: 900, font: 'Nunito', color: '#fff', spacing: 1 }); g.restore();
+    if (q.mark && q.mk > 0) { const m = ease.outBack(clamp(q.mk)); g.save(); g.translate(x + w * 0.4, y - w * 0.55); g.scale(m, m); g.fillStyle = q.mark === 'ok' ? '#2fae5a' : q.mark === 'x' ? '#e2352b' : '#e8a020'; g.beginPath(); g.arc(0, 0, 36, 0, 7); g.fill(); text(g, q.mark === 'ok' ? '✓' : q.mark === 'x' ? '✕' : '?', 0, 3, { size: 50, weight: 900, font: 'Nunito', color: '#fff' }); g.restore(); } });
+}
+export function place(g, t, a, b = '', at = 0.3) { const k = ease.out(prog(t, at, at + 0.7)); if (k <= 0) return; g.save(); g.globalAlpha *= k; g.fillStyle = '#ff9a4a'; g.fillRect(90, E.H - 168, 6, 92 * k); g.restore(); text(g, a, 118 + 20 * (1 - k), E.H - 140, { size: 46, weight: 900, font: 'Nunito', align: 'left', color: '#fff', alpha: k, spacing: 3, glow: 20, glowColor: 'rgba(0,0,0,.8)' }); if (b) text(g, b, 118 + 20 * (1 - k), E.H - 94, { size: 27, weight: 800, font: 'Nunito', align: 'left', color: '#ffcf9a', alpha: k, spacing: 2, glow: 16, glowColor: 'rgba(0,0,0,.8)' }); }
+export function big(g, t, a, b, { at = 0.2, y = E.H * 0.24, size = 120, color = '#fff' } = {}) { const k = ease.outBack(prog(t, at, at + 0.4)); if (k <= 0) return; const z = 1 + 0.02 * (t - at); g.save(); g.translate(E.W / 2, y); g.scale(k * z, k * z); text(g, a, 0, 0, { size, weight: 900, font: 'Nunito', color, glow: 34, glowColor: 'rgba(0,0,0,.85)' }); if (b) text(g, b, 0, size * 0.78, { size: size * 0.34, weight: 800, font: 'Nunito', color: '#ffcf9a', spacing: 4, glow: 20, glowColor: 'rgba(0,0,0,.9)' }); g.restore(); }

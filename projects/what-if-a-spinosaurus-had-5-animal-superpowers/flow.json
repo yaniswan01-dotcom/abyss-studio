@@ -1,5 +1,5 @@
 {
- "stage": "waiting_for_voice",
+ "stage": "delivered 2026-12-22",
  "title": {
   "text": "What If a Spinosaurus Had 5 Animal Superpowers?",
   "place": "Tapajos River, Brazil"
@@ -11,7 +11,7 @@
   "fps": 24,
   "cta": "comment + vote + subscribe"
  },
- "voice": "user records in Google AI Studio (Charon)",
+ "voice": "input/aistudio_original.wav, 607.4 s, checked: no repeats or gaps; listen to 1:22, 5:07",
  "look": "APPROVED: scenes/river.js dawn look (look.mp4). To improve: tree variety + near palms/vines, stronger swim, ripples and foam at the skin",
  "hero": "Spinosaurus by FreddyFoxFreddy, CC BY, https://sketchfab.com/3d-models/4f2332ee93874d59a55fb60ed2873ec2 (static, needs rig)",
  "facts": [
@@ -58,7 +58,28 @@
   [
    "Lake Tefe 2023: 209 dolphins, 41 C",
    "https://news.mongabay.com/short-article/2025/12/the-amazons-lakes-are-heating-up-at-alarming-rate-research-finds/"
+  ],
+  [
+   "Bombardier beetle spray ~100 C, hundreds of pulses a second",
+   "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430"
+  ],
+  [
+   "Boas can stop blood flow (2015, tested on rats)",
+   "https://www.sciencenews.org/article/boa-suffocation-merely-myth"
+  ],
+  [
+   "Green anaconda heaviest snake",
+   "https://www.guinnessworldrecords.com/world-records/70277-heaviest-species-of-snake"
+  ],
+  [
+   "South American lungfish burrows, seals, leaves air holes",
+   "https://www.fishbase.org/summary/4511"
   ]
  ],
- "script": "approved (draft 1)"
+ "script": "approved draft 1, 5 powers (user chose 5 over the 7-power draft)",
+ "sample": "approved 10 s (s1-s5)",
+ "final": {
+  "folder": "/home/user/What If a Spinosaurus Had 5 Animal Superpowers",
+  "master": "build/full_master.mp4"
+ }
 }

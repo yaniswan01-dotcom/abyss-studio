@@ -1,20 +1,4575 @@
 {
  "title": "What If a Spinosaurus Had 5 Animal Superpowers?",
- "duration": 30,
- "music": [],
- "sfx": [],
- "shots": [
+ "duration": 607.4,
+ "music": [
   {
-   "id": "look1",
    "start": 0,
-   "end": 3,
-   "line": "look test"
+   "end": 17.9,
+   "mood": "mystery",
+   "intensity": 0.35
   },
   {
-   "id": "look2",
-   "start": 3,
-   "end": 6,
-   "line": "look test close"
+   "start": 17.9,
+   "end": 28.5,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 28.5,
+   "end": 40.3,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 40.3,
+   "end": 57.8,
+   "mood": "epic",
+   "intensity": 0.45
+  },
+  {
+   "start": 57.8,
+   "end": 62.1,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 62.1,
+   "end": 90,
+   "mood": "mystery",
+   "intensity": 0.3
+  },
+  {
+   "start": 90,
+   "end": 100.5,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 100.5,
+   "end": 114,
+   "mood": "triumph",
+   "intensity": 0.55
+  },
+  {
+   "start": 114,
+   "end": 128.1,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 128.1,
+   "end": 157.1,
+   "mood": "hopeful",
+   "intensity": 0.35
+  },
+  {
+   "start": 157.1,
+   "end": 168.5,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 168.5,
+   "end": 190,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 190,
+   "end": 205.3,
+   "mood": "dark",
+   "intensity": 0.55
+  },
+  {
+   "start": 205.3,
+   "end": 212,
+   "mood": "tension",
+   "intensity": 0.5
+  },
+  {
+   "start": 212,
+   "end": 219.6,
+   "mood": "action",
+   "intensity": 0.7
+  },
+  {
+   "start": 219.6,
+   "end": 225.6,
+   "mood": "triumph",
+   "intensity": 0.55
+  },
+  {
+   "start": 225.6,
+   "end": 236.5,
+   "mood": "playful",
+   "intensity": 0.35
+  },
+  {
+   "start": 236.5,
+   "end": 242.6,
+   "mood": "tension",
+   "intensity": 0.55
+  },
+  {
+   "start": 242.6,
+   "end": 251.2,
+   "mood": "calm",
+   "intensity": 0.35
+  },
+  {
+   "start": 251.2,
+   "end": 261.8,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 261.8,
+   "end": 272.05,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 272.05,
+   "end": 287.95,
+   "mood": "hopeful",
+   "intensity": 0.45
+  },
+  {
+   "start": 287.95,
+   "end": 299.9,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 299.9,
+   "end": 313.9,
+   "mood": "wonder",
+   "intensity": 0.45
+  },
+  {
+   "start": 313.9,
+   "end": 323.9,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 323.9,
+   "end": 347.2,
+   "mood": "mystery",
+   "intensity": 0.35
+  },
+  {
+   "start": 347.2,
+   "end": 351.8,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 351.8,
+   "end": 358.0,
+   "mood": "dark",
+   "intensity": 0.4
+  },
+  {
+   "start": 358.0,
+   "end": 380.7,
+   "mood": "action",
+   "intensity": 0.7
+  },
+  {
+   "start": 380.7,
+   "end": 386.9,
+   "mood": "tension",
+   "intensity": 0.45
+  },
+  {
+   "start": 386.9,
+   "end": 390.0,
+   "mood": "epic",
+   "intensity": 0.75
+  },
+  {
+   "start": 390.0,
+   "end": 406.3,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 406.3,
+   "end": 412.5,
+   "mood": "epic",
+   "intensity": 0.6
+  },
+  {
+   "start": 412.5,
+   "end": 425.7,
+   "mood": "calm",
+   "intensity": 0.25
+  },
+  {
+   "start": 425.7,
+   "end": 432.2,
+   "mood": "triumph",
+   "intensity": 0.4
+  },
+  {
+   "start": 432.2,
+   "end": 446.3,
+   "mood": "dark",
+   "intensity": 0.4
+  },
+  {
+   "start": 446.3,
+   "end": 461.3,
+   "mood": "sad",
+   "intensity": 0.35
+  },
+  {
+   "start": 461.3,
+   "end": 478.3,
+   "mood": "tension",
+   "intensity": 0.4
+  },
+  {
+   "start": 478.3,
+   "end": 492.2,
+   "mood": "action",
+   "intensity": 0.55
+  },
+  {
+   "start": 492.2,
+   "end": 500.8,
+   "mood": "triumph",
+   "intensity": 0.45
+  },
+  {
+   "start": 500.8,
+   "end": 524.75,
+   "mood": "wonder",
+   "intensity": 0.55
+  },
+  {
+   "start": 524.75,
+   "end": 538.2,
+   "mood": "tension",
+   "intensity": 0.7
+  },
+  {
+   "start": 538.2,
+   "end": 559.45,
+   "mood": "epic",
+   "intensity": 0.55
+  },
+  {
+   "start": 559.45,
+   "end": 582.75,
+   "mood": "calm",
+   "intensity": 0.5
+  },
+  {
+   "start": 582.75,
+   "end": 598.05,
+   "mood": "hopeful",
+   "intensity": 0.6
+  },
+  {
+   "start": 598.05,
+   "end": 607.4,
+   "mood": "triumph",
+   "intensity": 0.6
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "name": "input/sfx/ambience_bed.wav",
+   "gain": -6
+  }
+ ],
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 2.74,
+   "line": "Dawn: Luana paddles out of the mist; the canoe stops dead on \"stopped\".",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.55,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 2.74,
+   "end": 4.75,
+   "line": "From above: one canoe, alone in the middle of a huge dark river."
+  },
+  {
+   "id": "s3",
+   "start": 4.75,
+   "end": 6.98,
+   "line": "Water level: Luana looks over the side. Nothing there.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 6.98,
+   "end": 8.7,
+   "line": "Straight down: a shape twice as long as the canoe lies underneath it.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p01",
+   "start": 8.7,
+   "end": 11.3,
+   "line": "River wide; place tag.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "start": 11.3,
+   "end": 13.95,
+   "line": "Luana leaning, close.",
+   "sfx": []
+  },
+  {
+   "id": "p03",
+   "start": 13.95,
+   "end": 17.95,
+   "line": "Mirror water, mist.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "start": 17.95,
+   "end": 21.35,
+   "line": "Birds burst from the trees.",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "start": 21.35,
+   "end": 24.0,
+   "line": "The sail rises behind her.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/river.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/gasp.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "start": 24.0,
+   "end": 26.5,
+   "line": "Along the sail to the head: it is you.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "start": 26.5,
+   "end": 28.5,
+   "line": "SPINOSAURUS name card.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "start": 28.5,
+   "end": 31.45,
+   "line": "90,000,000+ years.",
+   "sfx": []
+  },
+  {
+   "id": "p09",
+   "start": 31.45,
+   "end": 34.1,
+   "line": "A hatchling on the sand.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "start": 34.1,
+   "end": 35.4,
+   "line": "Would it survive? Red eyes.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "start": 35.4,
+   "end": 36.8,
+   "line": "How long would it last? Day counter.",
+   "sfx": []
+  },
+  {
+   "id": "p12",
+   "start": 36.8,
+   "end": 40.3,
+   "line": "Not ordinary: sparks under water.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "start": 40.3,
+   "end": 44.75,
+   "line": "Five powers board.",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.43999999999999995,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.53,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.62,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.71,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "start": 44.75,
+   "end": 45.6,
+   "line": "Eel.",
+   "sfx": []
+  },
+  {
+   "id": "p15",
+   "start": 45.6,
+   "end": 46.55,
+   "line": "Dolphin.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "start": 46.55,
+   "end": 47.3,
+   "line": "Arapaima.",
+   "sfx": []
+  },
+  {
+   "id": "p17",
+   "start": 47.3,
+   "end": 48.1,
+   "line": "Dart frog.",
+   "sfx": []
+  },
+  {
+   "id": "p18",
+   "start": 48.1,
+   "end": 49.6,
+   "line": "Pistol shrimp.",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -6
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "start": 49.6,
+   "end": 55.0,
+   "line": "4 save you, 1 fails.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.75,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "start": 55.0,
+   "end": 57.8,
+   "line": "Make your guess.",
+   "sfx": []
+  },
+  {
+   "id": "p21",
+   "start": 57.8,
+   "end": 59.95,
+   "line": "Rewind ten years.",
+   "sfx": []
+  },
+  {
+   "id": "p22",
+   "start": 59.95,
+   "end": 62.1,
+   "line": "Night beach: the hatchling, tiny.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "a01",
+   "start": 62.1,
+   "end": 64.25,
+   "line": "Night beach: you, 45 cm, next to a measuring line",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a02",
+   "start": 64.25,
+   "end": 65.95,
+   "line": "Close on your back: the sail is only a bump",
+   "sfx": []
+  },
+  {
+   "id": "a03",
+   "start": 65.95,
+   "end": 68.8,
+   "line": "Wide: tiny you on the beach, fireflies, the forest awake",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/owl.wav",
+     "gain": -18.0
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "start": 68.8,
+   "end": 70.0,
+   "line": "Over your shoulder: the water you need",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "start": 70.0,
+   "end": 71.05,
+   "line": "You look at the ferns: cover",
+   "sfx": []
+  },
+  {
+   "id": "a06",
+   "start": 71.05,
+   "end": 72.9,
+   "line": "Close on your face: neither",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "start": 72.9,
+   "end": 75.1,
+   "line": "Two red eyes open at the waterline",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "start": 75.1,
+   "end": 76.75,
+   "line": "Extreme close-up: they shine red",
+   "sfx": []
+  },
+  {
+   "id": "a09",
+   "start": 76.75,
+   "end": 78.45,
+   "line": "The black caiman rises; name card",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "start": 78.45,
+   "end": 80.5,
+   "line": "Extreme close-up: the snapped front tooth",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "start": 80.5,
+   "end": 83.0,
+   "line": "Hold on the jaws: remember that tooth",
+   "sfx": []
+  },
+  {
+   "id": "a12",
+   "start": 83.0,
+   "end": 85.65,
+   "line": "Over your shoulder: he waits in the shallows",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "start": 85.65,
+   "end": 87.05,
+   "line": "He walks out of the water, side view",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "start": 87.05,
+   "end": 89.1,
+   "line": "A heavy front foot on the sand",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "start": 89.1,
+   "end": 90.3,
+   "line": "You back up",
+   "sfx": []
+  },
+  {
+   "id": "a16",
+   "start": 90.3,
+   "end": 91.25,
+   "line": "Tiny feet slip on sand",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a17",
+   "start": 91.25,
+   "end": 92.5,
+   "line": "A log behind you",
+   "sfx": []
+  },
+  {
+   "id": "a18",
+   "start": 92.5,
+   "end": 93.85,
+   "line": "Top view: trapped between log and jaws",
+   "sfx": []
+  },
+  {
+   "id": "a19",
+   "start": 93.85,
+   "end": 96.1,
+   "line": "Side view with a distance line: 3 m, 2 m",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a20",
+   "start": 96.1,
+   "end": 97.7,
+   "line": "Your view: his mouth opens",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/cougar_hiss.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "a21",
+   "start": 97.7,
+   "end": 99.6,
+   "line": "Extreme close-up on your eye",
+   "sfx": []
+  },
+  {
+   "id": "a22",
+   "start": 99.6,
+   "end": 100.95,
+   "line": "You bite his lip",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/swat.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "a23",
+   "start": 100.95,
+   "end": 103.25,
+   "line": "The whole beach flashes white",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -22.0
+    },
+    {
+     "at": 0.85,
+     "name": "input/sfx/swat.wav",
+     "gain": -9.0
+    },
+    {
+     "at": 0.85,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -12.0
+    }
+   ]
+  },
+  {
+   "id": "a24",
+   "start": 103.25,
+   "end": 104.98,
+   "line": "Power one: lightning icon and name",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    },
+    {
+     "at": 1.0,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "a25",
+   "start": 104.98,
+   "end": 106.35,
+   "line": "The electric eel, name card",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a26",
+   "start": 106.35,
+   "end": 108.15,
+   "line": "Close along the eel, 2019",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a27",
+   "start": 108.15,
+   "end": 110.5,
+   "line": "The counter runs to 860 volts",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "a28",
+   "start": 110.5,
+   "end": 113.4,
+   "line": "Seven US wall sockets",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.7,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a29",
+   "start": 113.4,
+   "end": 116.7,
+   "line": "Map: a pin lands on the Tapajos",
+   "sfx": [
+    {
+     "at": 1.6,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "a30",
+   "start": 116.7,
+   "end": 119.1,
+   "line": "Tiny you with tiny sparks",
+   "sfx": []
+  },
+  {
+   "id": "a31",
+   "start": 119.1,
+   "end": 120.2,
+   "line": "Close-up: your mouth opens, still ready",
+   "sfx": []
+  },
+  {
+   "id": "a32",
+   "start": 120.2,
+   "end": 122.4,
+   "line": "The caiman jerks back into the river",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/splash.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "a33",
+   "start": 122.4,
+   "end": 124.2,
+   "line": "Close: you shake",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a34",
+   "start": 124.2,
+   "end": 126.0,
+   "line": "From above: the charge bar runs empty",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/notif.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a35",
+   "start": 126.0,
+   "end": 128.1,
+   "line": "Two red eyes far out, then gone",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a36",
+   "start": 128.1,
+   "end": 130.95,
+   "line": "Sunrise: the canoe slides past behind you",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -18.0
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a37",
+   "start": 130.95,
+   "end": 132.4,
+   "line": "Side view: the canoe with a 6 m line",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a38",
+   "start": 132.4,
+   "end": 135.0,
+   "line": "Top view: the canoe as a ruler, 0 to 6",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a39",
+   "start": 135.0,
+   "end": 137.65,
+   "line": "Luana in the bow, name card, 10",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24.0
+    }
+   ]
+  },
+  {
+   "id": "a40",
+   "start": 137.65,
+   "end": 138.75,
+   "line": "She turns her head: she sees you",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/gasp.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a41",
+   "start": 138.75,
+   "end": 139.9,
+   "line": "You freeze among the driftwood",
+   "sfx": []
+  },
+  {
+   "id": "a42",
+   "start": 139.9,
+   "end": 141.9,
+   "line": "Over your shoulder: if she shouts, it's over",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -24.0
+    }
+   ]
+  },
+  {
+   "id": "a43",
+   "start": 141.9,
+   "end": 144.25,
+   "line": "Close: one finger to her lips",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -24.0
+    }
+   ]
+  },
+  {
+   "id": "a44",
+   "start": 144.25,
+   "end": 146.2,
+   "line": "Her uncle stops paddling",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "a45",
+   "start": 146.2,
+   "end": 147.75,
+   "line": "Close on the uncle, studying you",
+   "sfx": []
+  },
+  {
+   "id": "a46",
+   "start": 147.75,
+   "end": 149.2,
+   "line": "Close on you, not moving at all",
+   "sfx": []
+  },
+  {
+   "id": "a47",
+   "start": 149.2,
+   "end": 152.6,
+   "line": "Deadpan: you among sticks, stamp VERY UGLY STICK",
+   "sfx": [
+    {
+     "at": 1.95,
+     "name": "input/sfx/swat.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "a48",
+   "start": 152.6,
+   "end": 153.6,
+   "line": "Luana says nothing",
+   "sfx": []
+  },
+  {
+   "id": "a49",
+   "start": 153.6,
+   "end": 155.0,
+   "line": "Next morning: the canoe leaves, a fish lies on the beach",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "a50",
+   "start": 155.0,
+   "end": 157.1,
+   "line": "Close: you take the fish",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/sniff.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "b01",
+   "start": 157.1,
+   "end": 159.65,
+   "line": "Age one: you next to the canoe, 3 m, half a canoe",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "start": 159.65,
+   "end": 161.25,
+   "line": "Close on your head at the surface",
+   "sfx": []
+  },
+  {
+   "id": "b03",
+   "start": 161.25,
+   "end": 162.85,
+   "line": "Under water: the fish melts into the murk",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "start": 162.85,
+   "end": 165.1,
+   "line": "From high above: a river as brown as mud",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "start": 165.1,
+   "end": 167.7,
+   "line": "Your view in brown water: visibility 10 cm",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "start": 167.7,
+   "end": 170.0,
+   "line": "A hand next to a 10 cm bar",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "start": 170.0,
+   "end": 171.85,
+   "line": "Your head hangs in the soup",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "start": 171.85,
+   "end": 173.3,
+   "line": "Close on your throat",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "start": 173.3,
+   "end": 174.7,
+   "line": "Two clicks leave your head as rings",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10.0
+    },
+    {
+     "at": 0.7,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "start": 174.7,
+   "end": 176.0,
+   "line": "Third click, straight at the camera",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -9.0
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "start": 176.0,
+   "end": 177.95,
+   "line": "Power two: sonar icon and name",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    },
+    {
+     "at": 1.25,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "start": 177.95,
+   "end": 179.95,
+   "line": "Pink river dolphin, name card",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "start": 179.95,
+   "end": 181.95,
+   "line": "Click out, echo back from a fish",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    },
+    {
+     "at": 0.95,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "start": 181.95,
+   "end": 183.75,
+   "line": "The dark fills with glowing dots",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "start": 183.75,
+   "end": 184.6,
+   "line": "Echo picture: a root",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "start": 184.6,
+   "end": 185.4,
+   "line": "Echo picture: a stingray",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "start": 185.4,
+   "end": 187.15,
+   "line": "Echo picture: a fish turning left",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "start": 187.15,
+   "end": 188.55,
+   "line": "Behind you: you turn left too",
+   "sfx": []
+  },
+  {
+   "id": "b19",
+   "start": 188.55,
+   "end": 189.65,
+   "line": "Your jaws close on the fish",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -14.0
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "start": 189.65,
+   "end": 191.2,
+   "line": "You click again into empty dark",
+   "sfx": [
+    {
+     "at": 0.55,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12.0
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "start": 191.2,
+   "end": 192.85,
+   "line": "A ring comes back from below",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "b22",
+   "start": 192.85,
+   "end": 193.8,
+   "line": "Close on you: wrong",
+   "sfx": []
+  },
+  {
+   "id": "b23",
+   "start": 193.8,
+   "end": 195.8,
+   "line": "Slow track along something long and low",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "start": 195.8,
+   "end": 197.6,
+   "line": "The whole shape on the river bed, not moving",
+   "sfx": []
+  },
+  {
+   "id": "b25",
+   "start": 197.6,
+   "end": 199.6,
+   "line": "Its teeth, with one gap",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "start": 199.6,
+   "end": 201.75,
+   "line": "Side view: he lies right under you",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -12.0
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "start": 201.75,
+   "end": 203.4,
+   "line": "His red eye in the murk",
+   "sfx": []
+  },
+  {
+   "id": "b28",
+   "start": 203.4,
+   "end": 205.3,
+   "line": "You sweep away, a cloud of silt",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16.0
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "d01",
+   "start": 205.3,
+   "end": 207.45,
+   "line": "Age three: as long as the canoe, 6 m",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "d02",
+   "start": 207.45,
+   "end": 209.1,
+   "line": "Your head rises between leaves: tired of hiding",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "start": 209.1,
+   "end": 210.5,
+   "line": "The caiman charges at the surface",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/splash.wav",
+     "gain": -12.0
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "start": 210.5,
+   "end": 211.95,
+   "line": "You, fish in your mouth, not moving",
+   "sfx": []
+  },
+  {
+   "id": "d05",
+   "start": 211.95,
+   "end": 213.85,
+   "line": "His jaws close on your side",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/splash.wav",
+     "gain": -8.0
+    },
+    {
+     "at": 0.65,
+     "name": "input/sfx/swat.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "start": 213.85,
+   "end": 216.1,
+   "line": "Close on the bite, the frame darkens",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "d07",
+   "start": 216.1,
+   "end": 217.75,
+   "line": "The crack: a star breaks open on your scale",
+   "sfx": [
+    {
+     "at": 0.83,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -5.0
+    },
+    {
+     "at": 0.85,
+     "name": "input/sfx/swat.wav",
+     "gain": -12.0
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "start": 217.75,
+   "end": 219.6,
+   "line": "Stamp: not your bone",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "start": 219.6,
+   "end": 221.15,
+   "line": "Power three: armor icon and name",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    },
+    {
+     "at": 1.0,
+     "name": "input/sfx/swat.wav",
+     "gain": -16.0
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "start": 221.15,
+   "end": 223.1,
+   "line": "Arapaima, name card",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "start": 223.1,
+   "end": 225.65,
+   "line": "Piranhas circle the arapaima",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -22.0
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "start": 225.65,
+   "end": 227.35,
+   "line": "A scale cut open: hard outside",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "start": 227.35,
+   "end": 229.45,
+   "line": "The soft layers bend and stretch",
+   "sfx": []
+  },
+  {
+   "id": "d14",
+   "start": 229.45,
+   "end": 230.9,
+   "line": "A tooth presses, the outside cracks",
+   "sfx": [
+    {
+     "at": 0.78,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -8.0
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "start": 230.9,
+   "end": 233.05,
+   "line": "The crack turns sideways and stops",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/notif.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "start": 233.05,
+   "end": 234.65,
+   "line": "One whole scale turns edge-on",
+   "sfx": []
+  },
+  {
+   "id": "d17",
+   "start": 234.65,
+   "end": 236.5,
+   "line": "Rice grains next to the scale edge, 2 mm",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d18",
+   "start": 236.5,
+   "end": 237.75,
+   "line": "From above: he bites again",
+   "sfx": [
+    {
+     "at": 0.45,
+     "name": "input/sfx/splash.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "d19",
+   "start": 237.75,
+   "end": 239.05,
+   "line": "His teeth slide on the scales",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d20",
+   "start": 239.05,
+   "end": 241.0,
+   "line": "He lets go and looks at you",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "d21",
+   "start": 241.0,
+   "end": 242.65,
+   "line": "His eyes sink under",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "d22",
+   "start": 242.65,
+   "end": 243.95,
+   "line": "Wide dusk: nobody won",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "d23",
+   "start": 243.95,
+   "end": 245.5,
+   "line": "Along your side to the mark",
+   "sfx": []
+  },
+  {
+   "id": "d24",
+   "start": 245.5,
+   "end": 247.85,
+   "line": "Extreme close-up: the star-shaped scale",
+   "sfx": [
+    {
+     "at": 1.15,
+     "name": "input/sfx/notif.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "d25",
+   "start": 247.85,
+   "end": 250.0,
+   "line": "Luana, now 13, sees the star from the canoe",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "d26",
+   "start": 250.0,
+   "end": 251.15,
+   "line": "Close: she knows it is you",
+   "sfx": []
+  },
+  {
+   "id": "e01",
+   "start": 251.15,
+   "end": 254.3,
+   "line": "The real Spinosaurus turns on a cream board",
+   "sfx": []
+  },
+  {
+   "id": "e02",
+   "start": 254.3,
+   "end": 255.6,
+   "line": "1912: the map flies to Egypt",
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "start": 255.6,
+   "end": 257.75,
+   "line": "Tall-spined bones in the desert sand",
+   "sfx": []
+  },
+  {
+   "id": "e04",
+   "start": 257.75,
+   "end": 259.6,
+   "line": "A notebook: the name Ernst Stromer is written",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -24.0
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "start": 259.6,
+   "end": 261.75,
+   "line": "The 1915 plate: Spinosaurus aegyptiacus",
+   "sfx": []
+  },
+  {
+   "id": "e06",
+   "start": 261.75,
+   "end": 264.05,
+   "line": "Munich, April 1944: a museum front at night",
+   "sfx": []
+  },
+  {
+   "id": "e07",
+   "start": 264.05,
+   "end": 265.65,
+   "line": "The sky glows behind the roofs",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "start": 265.65,
+   "end": 267.7,
+   "line": "The bones fade into pencil lines",
+   "sfx": []
+  },
+  {
+   "id": "e09",
+   "start": 267.7,
+   "end": 269.6,
+   "line": "A pencil Spinosaurus turns on paper",
+   "sfx": []
+  },
+  {
+   "id": "e10",
+   "start": 269.6,
+   "end": 272.05,
+   "line": "Close on the drawn head: mostly drawings",
+   "sfx": [
+    {
+     "at": 1.15,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "start": 272.05,
+   "end": 273.45,
+   "line": "2020: the map flies to Morocco",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "start": 273.45,
+   "end": 275.05,
+   "line": "The tail, seen from the side",
+   "sfx": []
+  },
+  {
+   "id": "e13",
+   "start": 275.05,
+   "end": 277.75,
+   "line": "Normal tail against the real one",
+   "sfx": [
+    {
+     "at": 1.95,
+     "name": "input/sfx/notif.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "e14",
+   "start": 277.75,
+   "end": 279.5,
+   "line": "The tail sweeps underwater: a paddle",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "start": 279.5,
+   "end": 282.5,
+   "line": "Swimmer? He chases fish",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "e16",
+   "start": 282.5,
+   "end": 286.05,
+   "line": "Wader? He stands in the shallows by a heron",
+   "sfx": [
+    {
+     "at": 0.0,
+     "name": "input/sfx/river.wav",
+     "gain": -20.0
+    }
+   ]
+  },
+  {
+   "id": "e17",
+   "start": 286.05,
+   "end": 287.95,
+   "line": "Both ideas side by side, a question mark",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e18",
+   "start": 287.95,
+   "end": 290.5,
+   "line": "Map: Brazil has a cousin",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "input/sfx/swat.wav",
+     "gain": -18.0
+    }
+   ]
+  },
+  {
+   "id": "e19",
+   "start": 290.5,
+   "end": 293.35,
+   "line": "A fossil skull gets a white plaster nose",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "input/sfx/swat.wav",
+     "gain": -14.0
+    }
+   ]
+  },
+  {
+   "id": "e20",
+   "start": 293.35,
+   "end": 296.6,
+   "line": "The nose falls off; stamp: Irritator",
+   "sfx": [
+    {
+     "at": 0.95,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -12.0
+    },
+    {
+     "at": 2.43,
+     "name": "input/sfx/swat.wav",
+     "gain": -10.0
+    }
+   ]
+  },
+  {
+   "id": "e21",
+   "start": 296.6,
+   "end": 297.75,
+   "line": "Close: not a joke",
+   "sfx": []
+  },
+  {
+   "id": "e22",
+   "start": 297.75,
+   "end": 299.9,
+   "line": "The museum card with the real name",
+   "sfx": []
+  },
+  {
+   "id": "b001",
+   "start": 299.9,
+   "end": 301.95,
+   "line": "Age six at dusk: 11 m of you beside the 6 m canoe, two length lines",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b002",
+   "start": 301.95,
+   "end": 303.5,
+   "line": "Night: the blue stripes light up along your neck",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b003",
+   "start": 303.5,
+   "end": 305.3,
+   "line": "Blue stripes: tracking past head and neck",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b004",
+   "start": 305.3,
+   "end": 306.5,
+   "line": "Macro: wet stripes, bright as paint",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/splash.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b005",
+   "start": 306.5,
+   "end": 308.75,
+   "line": "Power four board, then the poison icon",
+   "sfx": [
+    {
+     "at": 0.45,
+     "name": "input/sfx/notif.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.05,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b006",
+   "start": 308.75,
+   "end": 311.0,
+   "line": "Poison dart frog on a mossy log",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b007",
+   "start": 311.0,
+   "end": 313.9,
+   "line": "The frog turns to the lens: DON'T",
+   "sfx": [
+    {
+     "at": 1.98,
+     "name": "input/sfx/swat.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b008",
+   "start": 313.9,
+   "end": 315.6,
+   "line": "A jaguar walks down the beach; you glow in the water behind",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b009",
+   "start": 315.6,
+   "end": 316.45,
+   "line": "The jaguar stops and stares",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/sniff.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b010",
+   "start": 316.45,
+   "end": 317.8,
+   "line": "It turns round and leaves",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b011",
+   "start": 317.8,
+   "end": 320.7,
+   "line": "Dawn: you sleep in the open, relaxed",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b012",
+   "start": 320.7,
+   "end": 322.4,
+   "line": "You stop checking the water: red eyes far behind you",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b013",
+   "start": 322.4,
+   "end": 323.9,
+   "line": "Closed eye; the sonar icon goes dark",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b014",
+   "start": 323.9,
+   "end": 325.6,
+   "line": "Behind you, something drifts closer: mistake number one",
+   "sfx": [
+    {
+     "at": 0.55,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b015",
+   "start": 325.6,
+   "end": 328.4,
+   "line": "Weeks go by: four skies in one framing, the blue fades",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b016",
+   "start": 328.4,
+   "end": 329.7,
+   "line": "Your eye opens, sees nothing wrong, closes again",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b017",
+   "start": 329.7,
+   "end": 331.1,
+   "line": "Luana sees the faded flank from the canoe",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b018",
+   "start": 331.1,
+   "end": 332.3,
+   "line": "Luana, 16, bent over a book",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b019",
+   "start": 332.3,
+   "end": 333.6,
+   "line": "The page: poison dart frogs",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/snow_steps.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b020",
+   "start": 333.6,
+   "end": 335.8,
+   "line": "The frog in profile: the poison is not homemade",
+   "sfx": [
+    {
+     "at": 1.0,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b021",
+   "start": 335.8,
+   "end": 337.7,
+   "line": "The frog snaps up an ant from the marching line",
+   "sfx": [
+    {
+     "at": 1.15,
+     "name": "input/sfx/swat.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b022",
+   "start": 337.7,
+   "end": 339.5,
+   "line": "Macro: ants and red mites on bark",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b023",
+   "start": 339.5,
+   "end": 341.35,
+   "line": "You as a hatchling, snapping at ants",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b024",
+   "start": 341.35,
+   "end": 343.4,
+   "line": "Crickets drop in, then fruit flies",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/crickets.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b025",
+   "start": 343.4,
+   "end": 345.3,
+   "line": "The poison vial drains to zero",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b026",
+   "start": 345.3,
+   "end": 347.2,
+   "line": "Head-on to you: what have you been eating?",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b027",
+   "start": 347.2,
+   "end": 348.2,
+   "line": "Fish.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.18,
+     "name": "input/sfx/splash.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b028",
+   "start": 348.2,
+   "end": 350.0,
+   "line": "Fish, fish, fish: three strikes, three years",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b029",
+   "start": 350.0,
+   "end": 351.8,
+   "line": "The last blue flickers out; poison gone",
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b030",
+   "start": 351.8,
+   "end": 355.0,
+   "line": "The dark river: two red eyes surface and slide closer",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/owl.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.6,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b031",
+   "start": 355.0,
+   "end": 356.1,
+   "line": "No moon: only stars over the black forest",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/owl.wav",
+     "gain": -22
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/crickets.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b032",
+   "start": 356.1,
+   "end": 357.9,
+   "line": "You asleep in the shallows; two red eyes glide in behind",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b033",
+   "start": 357.9,
+   "end": 359.7,
+   "line": "Underwater: jaws rise out of the dark and close on your foot",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.3,
+     "name": "input/sfx/swat.wav",
+     "gain": -10
+    },
+    {
+     "at": 1.35,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b034",
+   "start": 359.7,
+   "end": 360.6,
+   "line": "You are yanked under in a burst of water",
+   "sfx": [
+    {
+     "at": 0.15,
+     "name": "input/sfx/splash.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b035",
+   "start": 360.6,
+   "end": 361.6,
+   "line": "Dragged to the bottom: bubbles up, silt out",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.7,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b036",
+   "start": 361.6,
+   "end": 362.6,
+   "line": "Him: red eyes, the broken tooth",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b037",
+   "start": 362.6,
+   "end": 364.6,
+   "line": "The old caiman, enormous, locked on your leg",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b038",
+   "start": 364.6,
+   "end": 365.75,
+   "line": "You try the lightning",
+   "sfx": [
+    {
+     "at": 0.32,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.55,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b039",
+   "start": 365.75,
+   "end": 367.5,
+   "line": "Two thin sparks on his cheek; charge 4%",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b040",
+   "start": 367.5,
+   "end": 368.75,
+   "line": "You click into the dark",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.68,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.96,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b041",
+   "start": 368.75,
+   "end": 370.2,
+   "line": "Mud boils up everywhere",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b042",
+   "start": 370.2,
+   "end": 371.2,
+   "line": "Sonar view: six caimans, none of them sure",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.25,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.75,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b043",
+   "start": 371.2,
+   "end": 372.3,
+   "line": "Teeth grind on your scales; the armor holds",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b044",
+   "start": 372.3,
+   "end": 373.9,
+   "line": "Air pours out of your mouth; the gauge falls",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b045",
+   "start": 373.9,
+   "end": 375.9,
+   "line": "Close on his face: he is not even biting",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b046",
+   "start": 375.9,
+   "end": 377.5,
+   "line": "From above: he rolls and pins you to the bottom",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b047",
+   "start": 377.5,
+   "end": 378.7,
+   "line": "0:10",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b048",
+   "start": 378.7,
+   "end": 379.6,
+   "line": "0:30: your claws rake the mud",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b049",
+   "start": 379.6,
+   "end": 380.7,
+   "line": "1:00: your eye closes, the picture closing in",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b050",
+   "start": 380.7,
+   "end": 382.3,
+   "line": "One power left",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b051",
+   "start": 382.3,
+   "end": 383.6,
+   "line": "Your eye opens",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b052",
+   "start": 383.6,
+   "end": 385.0,
+   "line": "The claw closes; light gathers between the claws",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b053",
+   "start": 385.0,
+   "end": 386.2,
+   "line": "Locked",
+   "sfx": [
+    {
+     "at": 0.55,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b054",
+   "start": 386.2,
+   "end": 387.1,
+   "line": "The light shrinks to nothing. Silence. Then white",
+   "sfx": [
+    {
+     "at": 0.72,
+     "name": "input/sfx/swat.wav",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "b055",
+   "start": 387.1,
+   "end": 388.0,
+   "line": "The shock wave tears him off you",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -10
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -8
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b056",
+   "start": 388.0,
+   "end": 390.0,
+   "line": "The surface lifts in a dome of white water: power five",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/splash.wav",
+     "gain": -8
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b057",
+   "start": 390.0,
+   "end": 391.65,
+   "line": "Pistol shrimp on the sea floor, name card",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b058",
+   "start": 391.65,
+   "end": 394.1,
+   "line": "The shrimp along a ruler: one finger long",
+   "sfx": [
+    {
+     "at": 0.9,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b059",
+   "start": 394.1,
+   "end": 395.7,
+   "line": "Macro on the big claw: snap",
+   "sfx": [
+    {
+     "at": 1.2,
+     "name": "input/sfx/swat.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b060",
+   "start": 395.7,
+   "end": 398.8,
+   "line": "Slow motion: the jet shoots out, a bubble grows behind it",
+   "sfx": [
+    {
+     "at": 0.5,
+     "name": "input/sfx/splash.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.3,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b061",
+   "start": 398.8,
+   "end": 400.5,
+   "line": "The bubble collapses in a flash",
+   "sfx": [
+    {
+     "at": 0.92,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -8
+    },
+    {
+     "at": 0.92,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b062",
+   "start": 400.5,
+   "end": 402.5,
+   "line": "Sound rings race over the reef, the shoal scatters",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/swat.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b063",
+   "start": 402.5,
+   "end": 404.0,
+   "line": "The white-hot point left by the bubble",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b064",
+   "start": 404.0,
+   "end": 406.3,
+   "line": "The point beside the surface of the sun",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b065",
+   "start": 406.3,
+   "end": 407.55,
+   "line": "The shrimp claw, pushing in",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b066",
+   "start": 407.55,
+   "end": 409.3,
+   "line": "Match cut: your claw, light between the claws",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b067",
+   "start": 409.3,
+   "end": 410.6,
+   "line": "The whole river jumps; the canoe is thrown about",
+   "sfx": [
+    {
+     "at": 0.18,
+     "name": "input/sfx/splash.wav",
+     "gain": -8
+    },
+    {
+     "at": 0.18,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b068",
+   "start": 410.6,
+   "end": 412.5,
+   "line": "Every bird in the forest takes off",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b069",
+   "start": 412.5,
+   "end": 414.4,
+   "line": "Silence: settling rings, falling leaves",
+   "sfx": []
+  },
+  {
+   "id": "b070",
+   "start": 414.4,
+   "end": 416.6,
+   "line": "You break the surface and breathe",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/splash.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.75,
+     "name": "input/sfx/gasp.wav",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b071",
+   "start": 416.6,
+   "end": 418.7,
+   "line": "The caiman floats beside you, rolled on his side",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b072",
+   "start": 418.7,
+   "end": 420.6,
+   "line": "From above: stunned, helpless",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b073",
+   "start": 420.6,
+   "end": 422.6,
+   "line": "Your open jaws hang over him",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/hatch_breath.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b074",
+   "start": 422.6,
+   "end": 424.3,
+   "line": "Close: the broken tooth",
+   "sfx": []
+  },
+  {
+   "id": "b075",
+   "start": 424.3,
+   "end": 425.7,
+   "line": "You turn and swim away, he drifts behind",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b076",
+   "start": 425.7,
+   "end": 428.5,
+   "line": "Age nine: 13 m, the canoe beside you is a toy",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b077",
+   "start": 428.5,
+   "end": 430.85,
+   "line": "The old caiman gets out of your way",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/splash.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b078",
+   "start": 430.85,
+   "end": 432.25,
+   "line": "The river itself, low over the water",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b079",
+   "start": 432.25,
+   "end": 433.7,
+   "line": "The waterline slides back and leaves wet sand",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.2,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b080",
+   "start": 433.7,
+   "end": 437.2,
+   "line": "The river gauge: more than five metres down, every year",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -24
+    }
+   ]
+  },
+  {
+   "id": "b081",
+   "start": 437.2,
+   "end": 440.3,
+   "line": "This year it keeps falling, past the end of the scale",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.9,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b082",
+   "start": 440.3,
+   "end": 441.4,
+   "line": "From the air: sandbanks grow out of the river",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b083",
+   "start": 441.4,
+   "end": 442.6,
+   "line": "Channels close into separate pools",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b084",
+   "start": 442.6,
+   "end": 444.6,
+   "line": "Canoes on their sides on cracked mud",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b085",
+   "start": 444.6,
+   "end": 446.3,
+   "line": "An old photograph of the same thing",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/shutter.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b086",
+   "start": 446.3,
+   "end": 448.3,
+   "line": "2023",
+   "sfx": [
+    {
+     "at": 0.12,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b087",
+   "start": 448.3,
+   "end": 450.0,
+   "line": "The Amazon from the air, almost dry",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/grass_wind.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b088",
+   "start": 450.0,
+   "end": 453.2,
+   "line": "Lake Tef\u00e9: the thermometer climbs to 41 \u00b0C",
+   "sfx": [
+    {
+     "at": 0.6,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.9,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b089",
+   "start": 453.2,
+   "end": 455.4,
+   "line": "A steaming tub is cooler than the lake",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b090",
+   "start": 455.4,
+   "end": 459.3,
+   "line": "A quiet lake; the counter stops at 209",
+   "sfx": []
+  },
+  {
+   "id": "b091",
+   "start": 459.3,
+   "end": 461.4,
+   "line": "Now here: you in the last strip of deep water between sandbanks",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    },
+    {
+     "at": 0.3,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b092",
+   "start": 461.4,
+   "end": 463.3,
+   "line": "Click, click: rings reach your head",
+   "sfx": [
+    {
+     "at": 0.28,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.9,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b093",
+   "start": 463.3,
+   "end": 465.6,
+   "line": "Sonar view: eleven dolphins light up",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -16
+    },
+    {
+     "at": 0.9,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b094",
+   "start": 465.6,
+   "end": 468.7,
+   "line": "Eleven dolphins circle in a shrinking pool",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/splash.wav",
+     "gain": -22
+    },
+    {
+     "at": 1.4,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b095",
+   "start": 468.7,
+   "end": 470.5,
+   "line": "The wall of sand behind them",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b096",
+   "start": 470.5,
+   "end": 472.6,
+   "line": "From above: pool, sand, deep river",
+   "sfx": [
+    {
+     "at": 0.85,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b097",
+   "start": 472.6,
+   "end": 473.95,
+   "line": "Lightning does nothing to sand",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.75,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b098",
+   "start": 473.95,
+   "end": 475.7,
+   "line": "Neither does poison",
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "input/sfx/swat.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b099",
+   "start": 475.7,
+   "end": 478.3,
+   "line": "Seven tons drop into the water",
+   "sfx": [
+    {
+     "at": 1.08,
+     "name": "input/sfx/splash.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.08,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b100",
+   "start": 478.3,
+   "end": 480.75,
+   "line": "You click along the wall; the thin spot glows",
+   "sfx": [
+    {
+     "at": 0.35,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.65,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -14
+    },
+    {
+     "at": 1.15,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b101",
+   "start": 480.75,
+   "end": 483.4,
+   "line": "You lean in and push; grains roll down",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -16
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "b102",
+   "start": 483.4,
+   "end": 484.6,
+   "line": "Nothing",
+   "sfx": []
+  },
+  {
+   "id": "b103",
+   "start": 484.6,
+   "end": 486.9,
+   "line": "The claw closes and fires",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.65,
+     "name": "input/sfx/swat.wav",
+     "gain": -8
+    },
+    {
+     "at": 1.65,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b104",
+   "start": 486.9,
+   "end": 488.3,
+   "line": "Cracks race through the sand",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.15,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -12
+    },
+    {
+     "at": 0.5,
+     "name": "input/sfx/egg_crack.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b105",
+   "start": 488.3,
+   "end": 489.3,
+   "line": "A trickle",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/pebbles.wav",
+     "gain": -16
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "b106",
+   "start": 489.3,
+   "end": 490.3,
+   "line": "A stream",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "b107",
+   "start": 490.3,
+   "end": 492.3,
+   "line": "The wall gives way; the water tears through",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -8
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/patch_rumble.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/river.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "b108",
+   "start": 492.3,
+   "end": 494.2,
+   "line": "Under water: the dolphins slide past you one by one",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.4,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "b109",
+   "start": 494.2,
+   "end": 496.9,
+   "line": "All eleven, into the dark river",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -18
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "b110",
+   "start": 496.9,
+   "end": 498.7,
+   "line": "The last one turns and clicks at you",
+   "sfx": [
+    {
+     "at": 0.62,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.79,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "b111",
+   "start": 498.7,
+   "end": 500.8,
+   "line": "You click back; the rings meet",
+   "sfx": [
+    {
+     "at": 0.28,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.48,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.1,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c01",
+   "start": 500.8,
+   "end": 502.05,
+   "line": "LaJuana filmed it.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c02",
+   "start": 502.05,
+   "end": 503.35,
+   "line": "She's 19 now.",
+   "sfx": []
+  },
+  {
+   "id": "c03",
+   "start": 503.35,
+   "end": 506.25,
+   "line": "She's kept your secret for nine years.",
+   "sfx": []
+  },
+  {
+   "id": "c04",
+   "start": 506.25,
+   "end": 508.2,
+   "line": "But if people don't see this, will anyone",
+   "sfx": []
+  },
+  {
+   "id": "c05",
+   "start": 508.2,
+   "end": 509.85,
+   "line": "protect this river?",
+   "sfx": []
+  },
+  {
+   "id": "c06",
+   "start": 509.85,
+   "end": 511.35,
+   "line": "She presses post.",
+   "sfx": [
+    {
+     "at": 0.75,
+     "name": "input/sfx/notif.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c07",
+   "start": 511.35,
+   "end": 514.35,
+   "line": "By morning, 40 million people have watched it.",
+   "sfx": [
+    {
+     "at": 0.3,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    },
+    {
+     "at": 1.6,
+     "name": "input/sfx/notif.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c08",
+   "start": 514.35,
+   "end": 515.85,
+   "line": "Half of them say it's fake.",
+   "sfx": [
+    {
+     "at": 0.05,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.45,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    },
+    {
+     "at": 0.85,
+     "name": "input/sfx/notif.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c09",
+   "start": 515.85,
+   "end": 517.95,
+   "line": "Nice costume, says one.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -12
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "start": 517.95,
+   "end": 519.95,
+   "line": "Her uncle watches it four times.",
+   "sfx": []
+  },
+  {
+   "id": "c11",
+   "start": 519.95,
+   "end": 521.65,
+   "line": "He puts down the phone.",
+   "sfx": []
+  },
+  {
+   "id": "c12",
+   "start": 521.65,
+   "end": 524.75,
+   "line": "That stick, he says, got big.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/splash.wav",
+     "gain": -10
+    },
+    {
+     "at": 1.2,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "start": 524.75,
+   "end": 526.0,
+   "line": "Then the boats come.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "start": 526.0,
+   "end": 526.88,
+   "line": "Cameras,",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/shutter.wav",
+     "gain": -14
+    },
+    {
+     "at": 0.45,
+     "name": "input/sfx/shutter.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "start": 526.88,
+   "end": 527.74,
+   "line": "scientists,",
+   "sfx": []
+  },
+  {
+   "id": "c16",
+   "start": 527.74,
+   "end": 528.72,
+   "line": "soldiers,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "start": 528.72,
+   "end": 530.02,
+   "line": "some want to catch you.",
+   "sfx": []
+  },
+  {
+   "id": "c18",
+   "start": 530.02,
+   "end": 531.75,
+   "line": "Some want to cage you.",
+   "sfx": [
+    {
+     "at": 0.4,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "start": 531.75,
+   "end": 533.88,
+   "line": "The village parks its canoes across the",
+   "sfx": []
+  },
+  {
+   "id": "c20",
+   "start": 533.88,
+   "end": 535.62,
+   "line": "river, side by side,",
+   "sfx": []
+  },
+  {
+   "id": "c21",
+   "start": 535.62,
+   "end": 538.2,
+   "line": "and nobody gets through.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "start": 538.2,
+   "end": 540.15,
+   "line": "So, would you survive?",
+   "sfx": []
+  },
+  {
+   "id": "c23",
+   "start": 540.15,
+   "end": 541.05,
+   "line": "Yes,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -10
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "start": 541.05,
+   "end": 542.15,
+   "line": "but look at how close",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "start": 542.15,
+   "end": 543.15,
+   "line": "it was.",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/underwater_b.wav",
+     "gain": -8
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "start": 543.15,
+   "end": 544.75,
+   "line": "How long would you last?",
+   "sfx": []
+  },
+  {
+   "id": "c27",
+   "start": 544.75,
+   "end": 546.8,
+   "line": "10 years and still growing.",
+   "sfx": []
+  },
+  {
+   "id": "c28",
+   "start": 546.8,
+   "end": 550.6,
+   "line": "You're about 14 meters now. Two canoes and a bit more.",
+   "sfx": []
+  },
+  {
+   "id": "c29",
+   "start": 550.6,
+   "end": 552.25,
+   "line": "And which power failed?",
+   "sfx": []
+  },
+  {
+   "id": "c30",
+   "start": 552.25,
+   "end": 555.12,
+   "line": "The poison. If you guessed it, well done.",
+   "sfx": []
+  },
+  {
+   "id": "c31",
+   "start": 555.12,
+   "end": 557.5,
+   "line": "It failed because it was never really yours.",
+   "sfx": []
+  },
+  {
+   "id": "c32",
+   "start": 557.5,
+   "end": 559.45,
+   "line": "You had to eat the right food to keep it.",
+   "sfx": []
+  },
+  {
+   "id": "c33",
+   "start": 559.45,
+   "end": 561.42,
+   "line": "Now, the honest part.",
+   "sfx": []
+  },
+  {
+   "id": "c34",
+   "start": 561.42,
+   "end": 562.96,
+   "line": "Nobody can build you.",
+   "sfx": []
+  },
+  {
+   "id": "c35",
+   "start": 562.96,
+   "end": 565.38,
+   "line": "There's no dinosaur DNA left to start from,",
+   "sfx": []
+  },
+  {
+   "id": "c36",
+   "start": 565.38,
+   "end": 566.92,
+   "line": "and we don't know what color you were or",
+   "sfx": []
+  },
+  {
+   "id": "c37",
+   "start": 566.92,
+   "end": 568.7,
+   "line": "even how well you could swim.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c38",
+   "start": 568.7,
+   "end": 570.08,
+   "line": "But the eel is real.",
+   "sfx": []
+  },
+  {
+   "id": "c39",
+   "start": 570.08,
+   "end": 571.28,
+   "line": "So was the dolphin.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c40",
+   "start": 571.28,
+   "end": 572.42,
+   "line": "The fish with armor,",
+   "sfx": []
+  },
+  {
+   "id": "c41",
+   "start": 572.42,
+   "end": 573.05,
+   "line": "the frog, and",
+   "sfx": []
+  },
+  {
+   "id": "c42",
+   "start": 573.05,
+   "end": 574.72,
+   "line": "the shrimp are real too.",
+   "sfx": [
+    {
+     "at": 0.72,
+     "name": "input/sfx/swat.wav",
+     "gain": -10
+    },
+    {
+     "at": 0.8,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c43",
+   "start": 574.72,
+   "end": 578.1,
+   "line": "Every one of your powers is alive right now.",
+   "sfx": []
+  },
+  {
+   "id": "c44",
+   "start": 578.1,
+   "end": 579.45,
+   "line": "Four of them live in the Amazon,",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c45",
+   "start": 579.45,
+   "end": 582.75,
+   "line": "and some of those dolphins are running out of river.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c46",
+   "start": 582.75,
+   "end": 585.05,
+   "line": "Sunrise. The water is flat.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c47",
+   "start": 585.05,
+   "end": 586.55,
+   "line": "The mist is low.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c48",
+   "start": 586.55,
+   "end": 589.95,
+   "line": "On the Tapajos River in Brazil, a canoe stops moving.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -20
+    }
+   ]
+  },
+  {
+   "id": "c49",
+   "start": 589.95,
+   "end": 592.55,
+   "line": "A young woman leans over the side to look.",
+   "sfx": []
+  },
+  {
+   "id": "c50",
+   "start": 592.55,
+   "end": 595.25,
+   "line": "Something orange is rising beside her.",
+   "sfx": [
+    {
+     "at": 0.7,
+     "name": "input/sfx/splash.wav",
+     "gain": -14
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -18
+    }
+   ]
+  },
+  {
+   "id": "c51",
+   "start": 595.25,
+   "end": 596.6,
+   "line": "She isn't afraid.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/adult_breath.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c52",
+   "start": 596.6,
+   "end": 598.05,
+   "line": "She's smiling.",
+   "sfx": []
+  },
+  {
+   "id": "c53",
+   "start": 598.05,
+   "end": 599.35,
+   "line": "Which power would you choose?",
+   "sfx": []
+  },
+  {
+   "id": "c54",
+   "start": 599.35,
+   "end": 600.85,
+   "line": "Tell me in the comments.",
+   "sfx": []
+  },
+  {
+   "id": "c55",
+   "start": 600.85,
+   "end": 602.05,
+   "line": "Next one's your call.",
+   "sfx": []
+  },
+  {
+   "id": "c56",
+   "start": 602.05,
+   "end": 602.9,
+   "line": "Mosasaurus or",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "c57",
+   "start": 602.9,
+   "end": 604.35,
+   "line": "Quetzalcoatlus?",
+   "sfx": [
+    {
+     "at": 0.1,
+     "name": "input/sfx/big_roar.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "c58",
+   "start": 604.35,
+   "end": 607.4,
+   "line": "Vote in the poll and subscribe so you're here when the next one hatches.",
+   "sfx": []
   }
  ]
 }

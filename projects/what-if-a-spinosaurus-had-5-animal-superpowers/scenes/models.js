@@ -30,7 +30,7 @@ async function load(sp) {
       const c = (m.color || new THREE.Color(1, 1, 1)).clone().multiplyScalar(sp.bright || 1);
       // metalness 0: some files say metallic 1 and render black; alphaTest keeps cut-outs without sorting problems
       for (const k of ['normalMap', 'roughnessMap', 'aoMap']) if (m[k]) m[k].flipY = false;
-      return new THREE.MeshStandardMaterial({ map, color: c, roughness: sp.rough ?? (m.roughnessMap ? 1 : 0.82), metalness: 0, normalMap: m.normalMap || null, roughnessMap: sp.rough ? null : m.roughnessMap || null, aoMap: m.aoMap || null, side: THREE.DoubleSide, alphaTest: sp.alpha || (m.transparent || m.alphaTest ? 0.5 : 0), vertexColors: !!m.vertexColors });
+      return new THREE.MeshStandardMaterial({ name: m.name, map, color: c, roughness: sp.rough ?? (m.roughnessMap ? 1 : 0.82), metalness: 0, normalMap: m.normalMap || null, roughnessMap: sp.rough ? null : m.roughnessMap || null, aoMap: m.aoMap || null, side: THREE.DoubleSide, alphaTest: sp.alpha || (m.transparent || m.alphaTest ? 0.5 : 0), vertexColors: !!m.vertexColors });
     };
     o.material = Array.isArray(o.material) ? await Promise.all(o.material.map(fix)) : await fix(o.material);
     o.frustumCulled = false; o.castShadow = true;

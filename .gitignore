@@ -4,3 +4,4 @@ projects/*/out/
 *.mp4
 *.mov
 voice_silent.wav
+ambience_bed.wav

@@ -1,0 +1,93 @@
+{
+ "title": "What If a Spinosaurus Had 5 Animal Superpowers?",
+ "duration": 10,
+ "music": [
+  {
+   "start": 0,
+   "end": 10,
+   "mood": "mystery",
+   "intensity": 0.35
+  }
+ ],
+ "sfx": [],
+ "shots": [
+  {
+   "id": "s1",
+   "start": 0,
+   "end": 2.74,
+   "line": "Dawn: Luana paddles out of the mist; the canoe stops dead on \"stopped\".",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/river.wav",
+     "gain": -20
+    },
+    {
+     "at": 0,
+     "name": "input/sfx/dawn_birds.wav",
+     "gain": -24
+    },
+    {
+     "at": 1.5,
+     "name": "input/sfx/egg_knock.wav",
+     "gain": -12
+    },
+    {
+     "at": 1.55,
+     "name": "input/sfx/barn_creak.wav",
+     "gain": -16
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "start": 2.74,
+   "end": 4.75,
+   "line": "From above: one canoe, alone in the middle of a huge dark river."
+  },
+  {
+   "id": "s3",
+   "start": 4.75,
+   "end": 6.98,
+   "line": "Water level: Luana looks over the side. Nothing there.",
+   "sfx": [
+    {
+     "at": 0.2,
+     "name": "input/sfx/river.wav",
+     "gain": -22
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "start": 6.98,
+   "end": 8.55,
+   "line": "Straight down: a shape twice as long as the canoe lies underneath it.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/underwater_a.wav",
+     "gain": -14
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "start": 8.55,
+   "end": 10,
+   "line": "Behind her, an orange sail breaks the surface.",
+   "sfx": [
+    {
+     "at": 0,
+     "name": "input/sfx/splash.wav",
+     "gain": -13
+    },
+    {
+     "at": 0.1,
+     "name": "input/sfx/bubbles.wav",
+     "gain": -16
+    }
+   ]
+  }
+ ]
+}
