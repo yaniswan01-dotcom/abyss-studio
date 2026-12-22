@@ -81,5 +81,10 @@
  "final": {
   "folder": "/home/user/What If a Spinosaurus Had 5 Animal Superpowers",
   "master": "build/full_master.mp4"
+ },
+ "youtube": {
+  "url": "https://www.youtube.com/watch?v=7h0s8RVlZho",
+  "privacy": "unlisted",
+  "posted": "2026-12-22"
  }
 }
